@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-11-28T06:31:23-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-11-28T14:47:57-05:00",
+  "nuevos_en_esta_corrida": 9,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Ecuador suspende de manera temporal el paso por sus pasos fronterizos terrestres con Colombia debido a los comicios",
+        "url": "https://www.valoraanalitik.com/ecuador-cierra-temporalmente-sus-fronteras-terrestres-con-colombia-por-elecciones/",
+        "resumen": "La restricción, que irá hasta el 1 de diciembre, busca prevenir amenazas de seguridad durante los comicios locales del domingo.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Ecuador cierra temporalmente sus fronteras terrestres con Colombia por elecciones",
+        "capturado": "2026-11-28T14:47:57-05:00"
+      },
+      {
+        "titulo": "Ticketmaster vende más de dos millones de tiquetes y prevé un incremento porcentual de dos cifras para 2026",
+        "url": "https://www.valoraanalitik.com/ticketmaster-supera-2-millones-de-entradas-y-proyecta-crecimiento-de-doble-digito-en-2026/",
+        "resumen": "Estados Unidos, Ecuador y Venezuela fueron los principales mercados internacionales desde los que se compraron entradas para eventos en Colombia.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Ticketmaster supera 2 millones de entradas y proyecta crecimiento de doble dígito en 2026",
+        "capturado": "2026-11-28T14:47:57-05:00"
+      },
+      {
+        "titulo": "Las amenazas que señala XM para asegurar el suministro eléctrico colombiano en la época de escasez de lluvias",
+        "url": "https://www.valoraanalitik.com/riesgos-que-identifica-xm-para-garantizar-el-abastecimiento-de-energia-en-colombia/",
+        "resumen": "El operador identificó cuatro frentes que podrían comprometer la atención de la demanda y planteó medidas para mitigar posibles déficits.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Los riesgos que identifica XM para garantizar el abastecimiento de energía en Colombia durante la temporada seca",
+        "capturado": "2026-11-28T14:47:57-05:00"
+      },
+      {
+        "titulo": "El BID avisa sobre retraso y señala que el país requiere duplicar casi los recursos para obras viales",
+        "url": "https://www.valoraanalitik.com/colombia-necesita-invertir-casi-el-doble-en-infraestructura-bid-advierte-rezago/",
+        "resumen": "El país destina entre 1,8 % y 1,9 % del PIB a este sector, pese a que requiere cerca del 3,5 % para atender sus necesidades.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Colombia necesita invertir casi el doble en infraestructura: BID advierte rezago",
+        "capturado": "2026-11-28T14:47:57-05:00"
+      },
+      {
+        "titulo": "Ministerio de Vivienda lanzó postulación para brindar soluciones habitacionales a afectados por sismo",
+        "url": "https://www.valoraanalitik.com/minvivienda-abrio-convocatoria-para-ofertar-viviendas-a-damnificados-por-terremoto/",
+        "resumen": "La iniciativa busca ampliar la oferta de soluciones VIS y VIP en cinco departamentos. Los interesados podrán postular proyectos hasta el 10 de diciembre.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Minvivienda abrió convocatoria para ofertar viviendas a damnificados por terremoto",
+        "capturado": "2026-11-28T14:47:57-05:00"
+      },
+      {
+        "titulo": "Cinemark actualizará su fidelización en Colombia, modernizará cines y muestra sus metas para 2027",
+        "url": "https://www.valoraanalitik.com/cinemark-colombia-lealtad-planes-2027/",
+        "resumen": "Pablo Umaña, presidente en Colombia de Cinemark, reveló que no descartan nuevas aperturas, pero planteó un requisito clave para abrir más salas.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Exclusiva | Cinemark renovará programas de lealtad en Colombia, remodelará salas y anticipa sus planes para 2027",
+        "capturado": "2026-11-28T14:47:57-05:00"
+      },
+      {
+        "titulo": "Proyecciones de Itaú para la economía colombiana en 2027 sobre tasas, inflación y dólar",
+        "url": "https://www.valoraanalitik.com/que-le-espera-a-la-economia-colombiana-en-2027-itau-revela-sus-perspectivas-sobre-dolar-inflacion-y-tasas/",
+        "resumen": "Carolina Monzón, gerente de Investigaciones Económicas de Itaú Colombia, presentó las perspectivas económicas de la entidad para el próximo año.",
+        "autor": "",
+        "subseccion": "Bancarias",
+        "publicacion": "",
+        "titulo_fuente": "¿Qué le espera a la economía colombiana en 2027? Itaú revela sus perspectivas sobre dólar, inflación y tasas",
+        "capturado": "2026-11-28T14:47:57-05:00"
+      },
       {
         "titulo": "Movilidad regional: Bogotá y Cundinamarca prevén inversiones de $45,7 billones",
         "url": "https://www.valoraanalitik.com/bogota-y-cundinamarca-proyectan-inversiones-por-457-billones-para-transformar-la-movilidad-regional/",
@@ -533,79 +603,29 @@
         "publicacion": "",
         "titulo_fuente": "Relevante | Bogotá adjudicará contratos por $25 billones para el recaudo del Metro y Transmilenio",
         "capturado": "2026-11-25T19:08:56-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella adjudicará mini concesiones para vías devueltas y deterioradas",
-        "url": "https://www.valoraanalitik.com/asi-busca-el-gobierno-financiar-el-mantenimiento-de-vias-que-ya-no-estan-concesionadas/",
-        "resumen": "La ministra de Transporte anunció un esquema de miniconcesiones con plazos de tres a cinco años.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella contratará «mini concesiones» para vías que han vuelto al Estado y se han deteriorado",
-        "capturado": "2026-11-25T19:08:56-05:00"
-      },
-      {
-        "titulo": "El presupuesto de 2026 contará con $3,8 billones extra y así será su distribución",
-        "url": "https://www.valoraanalitik.com/presupuesto-de-2026-tendra-38-billones-adicionales/",
-        "resumen": "La Cámara aprobó la iniciativa que destina recursos a la reconstrucción de zonas afectadas por el sismo y los pagos de Colombia Mayor.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Presupuesto de 2026 tendrá $3,8 billones adicionales: así se repartirán",
-        "capturado": "2026-11-25T19:08:56-05:00"
-      },
-      {
-        "titulo": "Hernando Osorio queda como presidente encargado de AV Villas tras la salida de Gerardo Hernández",
-        "url": "https://www.valoraanalitik.com/hernando-osorio-asume-en-encargo-la-presidencia-de-av-villas/",
-        "resumen": "El directivo llega en medio de la transformación del banco, que espera cerrar 2026 con utilidades tras casi tres años de resultados negativos.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Hernando Osorio asume en encargo la presidencia de AV Villas tras salida de Gerardo Hernández",
-        "capturado": "2026-11-25T19:08:56-05:00"
-      },
-      {
-        "titulo": "Multinacional estrena megaobra de US$13 millones en el Valle del Cauca con nueva operación",
-        "url": "https://www.valoraanalitik.com/multinacional-inaugura-megaobra-de-us13-millones-en-valle-del-cauca-asi-es-su-nueva-operacion/",
-        "resumen": "La multinacional invirtió US$13 millones en una bodega en Yumbo que duplicará su capacidad en el Valle y fortalecerá la distribución de alimentos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Multinacional inaugura megaobra de US$13 millones en Valle del Cauca: así es su nueva operación",
-        "capturado": "2026-11-25T19:08:56-05:00"
-      },
-      {
-        "titulo": "CCI creará plataforma de datos para vigilar proyectos viales en Colombia y enlazar firmas",
-        "url": "https://www.valoraanalitik.com/cci-sistema-informacion-obras-colombia/",
-        "resumen": "Se hará en alianza con la CAF y permitirá consultar el avance de proyectos, además de enlazar a firmas para facilitar la ejecución de las obras.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "CCI lanzará sistema de información para monitorear obras de infraestructura en Colombia y conectar empresas",
-        "capturado": "2026-11-25T19:08:56-05:00"
-      },
-      {
-        "titulo": "Invías convoca concursos por $6,4 billones para arreglo y mejora de vías en el país",
-        "url": "https://www.valoraanalitik.com/invias-anuncia-licitaciones-por-64-billones-para-mantenimiento-y-rehabilitacion-de-carreteras-en-colombia/",
-        "resumen": "El objetivo es rehabilitar 5.000 kms en 29 corredores viales regionales.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Invías anuncia licitaciones por $6,4 billones para mantenimiento y rehabilitación de carreteras en Colombia",
-        "capturado": "2026-11-25T19:08:56-05:00"
-      },
-      {
-        "titulo": "Empresarios en Colombia perdieron confianza en octubre y la industria cayó de nuevo",
-        "url": "https://www.valoraanalitik.com/confianza-empresarial-en-colombia-cayo-en-octubre-la-industrial-volvio-a-terreno-negativo-tras-tres-meses-al-alza/",
-        "resumen": "La industria retornó a terreno negativo tras permanecer tres meses consecutivos por encima de 0 % (julio a septiembre).",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Confianza empresarial en Colombia cayó en octubre: la industrial volvió a terreno negativo tras tres meses al alza",
-        "capturado": "2026-11-25T19:08:56-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Ticketmaster supera 2 millones de tiquetes y prevé alza de doble dígito en 2026",
+        "url": "https://www.valoraanalitik.com/ticketmaster-supera-2-millones-de-entradas-y-proyecta-crecimiento-de-doble-digito-en-2026/",
+        "resumen": "Estados Unidos, Ecuador y Venezuela fueron los principales mercados internacionales desde los que se compraron entradas para eventos en Colombia.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Ticketmaster supera 2 millones de entradas y proyecta crecimiento de doble dígito en 2026",
+        "capturado": "2026-11-28T14:47:57-05:00"
+      },
+      {
+        "titulo": "Exclusiva | Cinemark actualizará su fidelización en Colombia, modernizará cines y avizora planes para 2027",
+        "url": "https://www.valoraanalitik.com/cinemark-colombia-lealtad-planes-2027/",
+        "resumen": "Pablo Umaña, presidente en Colombia de Cinemark, reveló que no descartan nuevas aperturas, pero planteó un requisito clave para abrir más salas.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Exclusiva | Cinemark renovará programas de lealtad en Colombia, remodelará salas y anticipa sus planes para 2027",
+        "capturado": "2026-11-28T14:47:57-05:00"
+      },
       {
         "titulo": "De la Espriella ordena estudios finales para el Tren del Caribe",
         "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-realizar-estudios-definitivos-construir-tren-del-caribe/",
@@ -1184,26 +1204,6 @@
         "subseccion": "Minería y energía",
         "publicacion": "",
         "titulo_fuente": "Air-e aclaró de cuánto será aumento en tarifas de energía en la costa Caribe para diciembre",
-        "capturado": "2026-11-23T20:33:36-05:00"
-      },
-      {
-        "titulo": "Mauricio Gómez Amín será ministro de las TIC ad hoc por pleito de Caracol y RCN en tribunal andino",
-        "url": "https://www.valoraanalitik.com/mauricio-gomez-amin-asumira-como-ministro-de-las-tic-ad-hoc-por-litigio-de-caracol-y-rcn-ante-tribunal-andino/",
-        "resumen": "Gómez Amín asumirá las competencias de la ministra de las TIC exclusivamente para las actuaciones relacionadas con el análisis y cumplimiento de la sentencia.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Mauricio Gómez Amín asumirá como ministro de las TIC ad hoc por litigio de Caracol y RCN ante tribunal andino",
-        "capturado": "2026-11-23T20:33:36-05:00"
-      },
-      {
-        "titulo": "Firma colombiana de automatización inmobiliaria llega a México y Perú",
-        "url": "https://www.valoraanalitik.com/empresa-colombiana-que-automatiza-la-compra-y-venta-de-viviendas-se-expande-a-mexico-y-peru/",
-        "resumen": "Vuun cerró una ronda pre-seed por US$525.000 con tres fondos de inversión para acelerar su crecimiento regional.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Empresa colombiana que automatiza la compra y venta de viviendas se expande a México y Perú",
         "capturado": "2026-11-23T20:33:36-05:00"
       }
     ]
