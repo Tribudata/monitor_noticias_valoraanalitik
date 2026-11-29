@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-11-28T14:47:57-05:00",
-  "nuevos_en_esta_corrida": 9,
+  "actualizado": "2026-11-28T20:06:59-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Concejo de Bogotá discute presupuesto de $42,65 billones para 2027: en qué se gastaría",
+        "url": "https://www.valoraanalitik.com/concejo-de-bogota-debate-presupuesto-de-4265-billones-para-2027/",
+        "resumen": "El Concejo inició el primer debate del proyecto, que destinaría cerca de $78 de cada $100 a inversión.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Concejo de Bogotá debate presupuesto de $42,65 billones para 2027: ¿en qué se gastaría?",
+        "capturado": "2026-11-28T20:06:59-05:00"
+      },
+      {
+        "titulo": "Universidades de Bogotá brindan becas de hasta el 100 % para estudiar en 2027: estos son los requisitos",
+        "url": "https://www.valoraanalitik.com/universidades-de-bogota-ofrecen-becas-de-hasta-el-100-para-estudiar-en-2027-estos-son-los-requisitos/",
+        "resumen": "Varias universidades de Bogotá ofrecen becas y descuentos para pregrados y posgrados en 2027. Conozca cómo postularse.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Universidades de Bogotá ofrecen becas de hasta el 100 % para estudiar en 2027: estos son los requisitos",
+        "capturado": "2026-11-28T20:06:59-05:00"
+      },
+      {
+        "titulo": "Menos colombianos ganan un salario mínimo: Oviedo pide al DANE revisar esta cifra para el debate",
+        "url": "https://www.valoraanalitik.com/menos-colombianos-ganan-un-salario-minimo/",
+        "resumen": "El exdirector advierte posibles limitaciones en la medición de ingresos y plantea verificar los datos antes de la negociación salarial de 2027.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "¿Menos colombianos ganan un salario mínimo? Oviedo pide al DANE revisar esta cifra para la discusión",
+        "capturado": "2026-11-28T20:06:59-05:00"
+      },
       {
         "titulo": "Ecuador suspende de manera temporal el paso por sus pasos fronterizos terrestres con Colombia debido a los comicios",
         "url": "https://www.valoraanalitik.com/ecuador-cierra-temporalmente-sus-fronteras-terrestres-con-colombia-por-elecciones/",
@@ -573,36 +603,6 @@
         "publicacion": "",
         "titulo_fuente": "Metro de Bogotá: Galán reconoce retrasos en estaciones y falta de personal",
         "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Colombia pretende agilizar sus proyectos viales mayores y estas son las iniciativas",
-        "url": "https://www.valoraanalitik.com/conclusiones-clave-del-congreso-nacional-de-infraestructura-2026/",
-        "resumen": "Alcaldes y Gobierno presentaron proyectos de movilidad, transporte intermodal y conectividad rural durante el Congreso Nacional de Infraestructura.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Colombia busca acelerar sus grandes obras de infraestructura: estas son las apuestas",
-        "capturado": "2026-11-26T03:46:53-05:00"
-      },
-      {
-        "titulo": "Proyecto de salvamento financiero: bancada contraria propone texto alterno para captar $18,1 billones",
-        "url": "https://www.valoraanalitik.com/oposicion-presenta-ponencia-alternativa-a-la-ley-de-rescate-economico/",
-        "resumen": "La iniciativa plantea mantener recursos del SENA, el ICBF y las cajas de compensación, además de eliminar el IVA a insumos agrícolas.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Ley de rescate económico: oposición presenta ponencia alternativa para recaudar $18,1 billones",
-        "capturado": "2026-11-26T03:46:53-05:00"
-      },
-      {
-        "titulo": "Bogotá entregará contratos por $25 billones para el cobro del Metro y Transmilenio",
-        "url": "https://www.valoraanalitik.com/bogota-adjudicara-contratos-por-25-billones/",
-        "resumen": "El alcalde Carlos Fernando Galán reveló el plan de adjudicaciones de las próximas líneas del metro de la capital del país.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Bogotá adjudicará contratos por $25 billones para el recaudo del Metro y Transmilenio",
-        "capturado": "2026-11-25T19:08:56-05:00"
       }
     ],
     "Empresariales": [
