@@ -1,9 +1,69 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-11-29T04:15:01-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-11-29T13:07:45-05:00",
+  "nuevos_en_esta_corrida": 9,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Petición de títulos de Ecopetrol llegó a su punto más alto en un lustro",
+        "url": "https://www.valoraanalitik.com/demanda-por-bonos-de-ecopetrol-alcanzo-su-nivel-mas-alto-en-cinco-anos/",
+        "resumen": "La petrolera colocó US$2.000 millones en títulos de deuda, con órdenes 3,5 veces superiores a la oferta y participación de más de 235 inversionistas.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Demanda por bonos de Ecopetrol alcanzó su nivel más alto en cinco años",
+        "capturado": "2026-11-29T13:07:45-05:00"
+      },
+      {
+        "titulo": "Nivel hidrológico de noviembre reportó los aportes hídricos más bajos para ese mes desde 1982",
+        "url": "https://www.valoraanalitik.com/embalses-recibieron-en-noviembre-los-menores-aportes-de-agua-para-ese-mes-desde-1982/",
+        "resumen": "Según Minenergía, las lluvias aportaron menos de la mitad del volumen habitual y llevaron las reservas hídricas al 75,98 % de su capacidad.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Embalses recibieron en noviembre los menores aportes de agua para ese mes desde 1982",
+        "capturado": "2026-11-29T13:07:45-05:00"
+      },
+      {
+        "titulo": "OXXO prevé inaugurar un local cada dos días en el país con servicios y cambios adicionales",
+        "url": "https://www.valoraanalitik.com/oxxo-apuntaria-abrir-una-tienda-cada-dos-dias-en-colombia/",
+        "resumen": "OXXO busca acelerar el despliegue de la marca en distintas regiones del país.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "OXXO apuntaría abrir una tienda cada dos días en Colombia: Aplicaría nuevos servicios y más transformaciones",
+        "capturado": "2026-11-29T13:07:45-05:00"
+      },
+      {
+        "titulo": "Megacárceles propuestas por De la Espriella no muestran progreso en presupuesto ni diseño",
+        "url": "https://www.valoraanalitik.com/megacarceles-de-de-la-espriella-no-han-avanzado-en-planeacion-y-en-financiamiento/",
+        "resumen": "Expertos advierten que megacárceles prometidas por Abelardo de la Espriella no estarían listas para 2030.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Megacárceles de De la Espriella no han avanzado en planeación y en financiamiento",
+        "capturado": "2026-11-29T13:07:45-05:00"
+      },
+      {
+        "titulo": "Alerta fiscal en Colombia: Fitch y Oxford avisan riesgos en nota soberana y endeudamiento",
+        "url": "https://www.valoraanalitik.com/borrador-automatico-3encrucijada-fiscal-en-colombia-fitch-y-oxford-advierten-riesgos-en-la-calificacion-soberana-y-la-deuda-publica/",
+        "resumen": "Entre un camino legislativo incierto y la exigencia de contener el gasto público, Colombia afronta la consolidación fiscal más compleja de América Latina.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Encrucijada fiscal en Colombia: Fitch y Oxford advierten riesgos en la calificación soberana y la deuda pública",
+        "capturado": "2026-11-29T13:07:45-05:00"
+      },
+      {
+        "titulo": "Entrevista | Dr. Simi planea gran expansión en Colombia: abrirá más de 500 farmacias y evaluaría alianzas con EPS",
+        "url": "https://www.valoraanalitik.com/entrevista-dr-simi-prepara-una-fuerte-expansion-en-colombia-abrira-mas-de-500-droguerias-y-no-descarta-alianzas-con-eps/",
+        "resumen": "En entrevista con Valora Analitik, Hugo Silva, gerente general de Dr. Simi, reveló los planes de expansión, inversión y posibles alianzas con EPS.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Dr. Simi prepara una fuerte expansión en Colombia: abrirá más de 500 droguerías y no descarta alianzas con EPS",
+        "capturado": "2026-11-29T13:07:45-05:00"
+      },
       {
         "titulo": "Concejo de Bogotá discute presupuesto de $42,65 billones para 2027: en qué se gastaría",
         "url": "https://www.valoraanalitik.com/concejo-de-bogota-debate-presupuesto-de-4265-billones-para-2027/",
@@ -543,69 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Gobierno De la Espriella entrega cárcel de $362.974 millones en Colombia: tendrá capacidad para 1.722 internos",
         "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Entrevista | Itaú: Colombia sobresale en la región al adoptar medidas anticipadas para su déficit fiscal",
-        "url": "https://www.valoraanalitik.com/entrevista-itau-colombia-destaca-en-america-latina-al-tomar-decisiones-tempranas-para-corregir-su-desbalance-fiscal/",
-        "resumen": "Andrés Pérez, economista jefe para América Latina de Itaú, analizó las perspectivas macroeconómicas de la región y resaltó el desempeño de Colombia.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Entrevista | Itaú: Colombia destaca en América Latina al tomar decisiones tempranas para corregir su desbalance fiscal",
-        "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Permiso de conducción en Colombia: Corte Constitucional conserva norma esencial para millones de choferes",
-        "url": "https://www.valoraanalitik.com/licencia-de-conduccion-en-colombia-corte-constitucional-mantiene-regla-clave-que-afecta-a-millones-de-conductores/",
-        "resumen": "La Corte Constitucional ratificó los periodos de renovación de la licencia de conducción según la edad y el tipo de servicio del vehículo.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Licencia de conducción en Colombia: Corte Constitucional mantiene regla clave que afecta a millones de conductores",
-        "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Indicador de productividad frenaría el alza del salario básico en Colombia: la PTF sumó solo 0,15 pp",
-        "url": "https://www.valoraanalitik.com/dato-de-productividad-limitaria-el-aumento-del-salario-minimo-en-colombia-la-ptf-apenas-aporto-015-pp/",
-        "resumen": "Con una inflación acumulada del 5,94 % y un aporte marginal de la productividad, la mesa de concertación inicia negociaciones con un margen estrecho.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Dato de productividad limitaría el aumento del salario mínimo en Colombia: la PTF apenas aportó 0,15 pp",
-        "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Dólar en Colombia inicia cayendo a $3.534 en sesión Next Day por el día de Acción de Gracias en EE. UU.",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-a-la-baja-en-3-534-en-jornada-next-day-por-el-festivo-de-accion-de-gracias-en-ee-uu/",
-        "resumen": "La divisa estadounidense abrió hoy con un retroceso de $21 hasta los $3.534, acompañando el respiro técnico del dólar a nivel global.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia abre a la baja en $3.534 en jornada Next Day por el festivo de Acción de Gracias en EE. UU.",
-        "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Cuatro acciones locales con gran potencial según las selecciones de Cibest Capital para noviembre 2026",
-        "url": "https://www.valoraanalitik.com/actualizacion-top-picks-de-cibest-capital-estas-son-cuatro-acciones-con-mayor-potencial-de-crecimiento-en-el-mercado-colombiano/",
-        "resumen": "Los Top Picks de Cibest Capital registraron una valorización de 23,54 % en lo corrido del año, incluidos dividendos, frente al 18,76 % del MSCI Colcap.",
-        "autor": "",
-        "subseccion": "Bolsa de valores",
-        "publicacion": "",
-        "titulo_fuente": "Top Picks de Cibest Capital noviembre 2026: estas son cuatro acciones con mayor potencial de crecimiento en el mercado colombiano",
-        "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Alcalde Galán admite demoras de personal y en obras de estaciones del sistema Metro de Bogotá",
-        "url": "https://www.valoraanalitik.com/metro-de-bogota-galan-reconoce-retrasos-en-estaciones-y-falta-de-personal/",
-        "resumen": "El alcalde también se refirió a los preparativos para integrar el sistema de pago de la primera línea del metro con el de TransMilenio.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Metro de Bogotá: Galán reconoce retrasos en estaciones y falta de personal",
-        "capturado": "2026-11-26T13:54:21-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "El apetito por los títulos valores de Ecopetrol llegó a su punto máximo en un lustro",
+        "url": "https://www.valoraanalitik.com/demanda-por-bonos-de-ecopetrol-alcanzo-su-nivel-mas-alto-en-cinco-anos/",
+        "resumen": "La petrolera colocó US$2.000 millones en títulos de deuda, con órdenes 3,5 veces superiores a la oferta y participación de más de 235 inversionistas.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Demanda por bonos de Ecopetrol alcanzó su nivel más alto en cinco años",
+        "capturado": "2026-11-29T13:07:45-05:00"
+      },
+      {
+        "titulo": "OXXO proyecta inaugurar un local cada cuarenta y ocho horas en Colombia con innovación",
+        "url": "https://www.valoraanalitik.com/oxxo-apuntaria-abrir-una-tienda-cada-dos-dias-en-colombia/",
+        "resumen": "OXXO busca acelerar el despliegue de la marca en distintas regiones del país.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "OXXO apuntaría abrir una tienda cada dos días en Colombia: Aplicaría nuevos servicios y más transformaciones",
+        "capturado": "2026-11-29T13:07:45-05:00"
+      },
+      {
+        "titulo": "Dr. Simi alista masiva expansión en Colombia con quinientas farmacias y posibles alianzas con EPS",
+        "url": "https://www.valoraanalitik.com/entrevista-dr-simi-prepara-una-fuerte-expansion-en-colombia-abrira-mas-de-500-droguerias-y-no-descarta-alianzas-con-eps/",
+        "resumen": "En entrevista con Valora Analitik, Hugo Silva, gerente general de Dr. Simi, reveló los planes de expansión, inversión y posibles alianzas con EPS.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Dr. Simi prepara una fuerte expansión en Colombia: abrirá más de 500 droguerías y no descarta alianzas con EPS",
+        "capturado": "2026-11-29T13:07:45-05:00"
+      },
       {
         "titulo": "Ticketmaster supera 2 millones de tiquetes y prevé alza de doble dígito en 2026",
         "url": "https://www.valoraanalitik.com/ticketmaster-supera-2-millones-de-entradas-y-proyecta-crecimiento-de-doble-digito-en-2026/",
@@ -1175,36 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Amazon abrió en Bogotá su primer centro de datos en Colombia: empresas podrán procesar y guardar información en el país",
         "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Detalles de la denuncia sobre las anomalías en la elección de la nueva Junta de la CCB",
-        "url": "https://www.valoraanalitik.com/irregularidades-nueva-junta-camara-bogota/",
-        "resumen": "Guillermo Botero, expresidente de Fenalco, consideró como “llamativo” el crecimiento de afiliados a la CCB en municipios de Cundinamarca y el sur de Bogotá.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "¿Qué hay detrás de las irregularidades para elegir nueva Junta en la Cámara de Comercio de Bogotá? Detalles de la denuncia",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Comfandi convoca a directivos y especialistas para debatir sobre el bienestar laboral y su impacto productivo",
-        "url": "https://www.valoraanalitik.com/comfandi-reunira-a-empresarios-y-expertos-para-conversar-sobre-como-la-armonia-de-los-trabajadores-impulsa-la-productividad-empresarial/",
-        "resumen": "La programación también contempla una macrorrueda de negocios para conectar compradores y vendedores del ámbito local y nacional.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Comfandi reunirá a empresarios y expertos para conversar sobre cómo la armonía de los trabajadores impulsa la productividad empresarial",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Air-e indicó el valor del alza en las tarifas de energía para diciembre en la costa Caribe",
-        "url": "https://www.valoraanalitik.com/air-e-aclara-aumento-en-tarifas-de-energia/",
-        "resumen": "La empresa explicó que el incremento responde al componente de restricciones del sistema eléctrico, asociado al mayor uso de generación térmica por El Niño.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Air-e aclaró de cuánto será aumento en tarifas de energía en la costa Caribe para diciembre",
-        "capturado": "2026-11-23T20:33:36-05:00"
       }
     ]
   }
