@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-11-29T13:07:45-05:00",
-  "nuevos_en_esta_corrida": 9,
+  "actualizado": "2026-11-29T19:38:30-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "El PP se impone en los comicios generales y España bascula hacia la derecha",
+        "url": "https://www.valoraanalitik.com/espana-gira-a-la-derecha-el-pp-gana-las-elecciones-generales/",
+        "resumen": "Con el respaldo parlamentario de Vox, el PP alcanza una mayoría que podría poner fin al Gobierno de Pedro Sánchez, tras una participación histórica.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "España gira a la derecha: el PP gana las elecciones generales",
+        "capturado": "2026-11-29T19:38:30-05:00"
+      },
+      {
+        "titulo": "Por esta razón, clientes costeños afrontan peligro de apagones el 7 de diciembre",
+        "url": "https://www.valoraanalitik.com/usuarios-del-caribe-en-riesgo-de-cortes-de-energia-para-la-noche-de-velitas/",
+        "resumen": "Las deudas de Afinia con el mercado mayorista llevaron a XM a ejecutar una garantía cercana a $140.000 millones.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Usuarios del Caribe, en riesgo de cortes de energía para la Noche de Velitas: esta es la razón",
+        "capturado": "2026-11-29T19:38:30-05:00"
+      },
+      {
+        "titulo": "Centros de datos: la movida digital que hoy rebasa los capitales de hidrocarburos",
+        "url": "https://www.valoraanalitik.com/centros-de-datos-la-apuesta-tecnologica-que-ya-supera-las-inversiones-en-petroleo-y-gas/",
+        "resumen": "El auge de la inteligencia artificial y la computación en la nube impulsa la expansión de esta infraestructura, que también gana terreno en Colombia.",
+        "autor": "",
+        "subseccion": "Ultimas tecnologia",
+        "publicacion": "",
+        "titulo_fuente": "Centros de datos: la apuesta tecnológica que ya supera las inversiones en petróleo y gas",
+        "capturado": "2026-11-29T19:38:30-05:00"
+      },
       {
         "titulo": "Petición de títulos de Ecopetrol llegó a su punto más alto en un lustro",
         "url": "https://www.valoraanalitik.com/demanda-por-bonos-de-ecopetrol-alcanzo-su-nivel-mas-alto-en-cinco-anos/",
@@ -573,39 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Bogotá alcanzó máximo histórico de vivienda nueva en 2026: registró 52.076 unidades, VIS siguen liderando",
         "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella reactivará subsidios habitacionales en Colombia desde 2027",
-        "url": "https://www.valoraanalitik.com/atencion-gobierno-de-la-espriella-reactivara-los-subsidios-de-vivienda-en-colombia-desde-2027/",
-        "resumen": "La estrategia de vivienda del Gobierno De la Espriella proyecta movilizar $20 billones durante el cuatrienio a través de distintas fuentes de financiación.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Gobierno De la Espriella reactivará los subsidios de vivienda en Colombia desde 2027",
-        "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella fija fecha para borrador de términos sobre fracking",
-        "url": "https://www.valoraanalitik.com/exclusiva-gobierno-de-la-espriella-tiene-fecha-para-publicar-borrador-de-terminos-de-referencia-para-hacer-fracking/",
-        "resumen": "La ANLA también prepara cambios en la consulta previa, las sustracciones y la compensación ambiental para acortar los tiempos de licenciamiento.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Exclusiva | Gobierno De la Espriella tiene fecha para publicar borrador de términos de referencia para hacer fracking",
-        "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella entrega cárcel de $362.974 millones en Colombia: cupo para 1.722 presos",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-entrega-carcel-de-362-974-millones-en-colombia-tendra-capacidad-para-1-722-internos/",
-        "resumen": "La nueva cárcel de Riohacha entregada por el gobierno De la Espriella cuenta con espacios para mujeres y población wayuu.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella entrega cárcel de $362.974 millones en Colombia: tendrá capacidad para 1.722 internos",
-        "capturado": "2026-11-26T13:54:21-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "ChocoShow 2026 integra a cultivadores de cacao de regiones impactadas por la violencia",
+        "url": "https://www.valoraanalitik.com/chocoshow-2026-abre-espacio-a-productores-de-cacao-de-zonas-afectadas-por-el-conflicto/",
+        "resumen": "Las organizaciones provienen de municipios PDET y ZOMAC y buscan abrir mercado para sus productos con el acompañamiento del Gobierno.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "ChocoShow 2026 abre espacio a productores de cacao de zonas afectadas por el conflicto",
+        "capturado": "2026-11-29T19:38:30-05:00"
+      },
+      {
+        "titulo": "Claro empresas presenta feria virtual sin costo para avivar negocios colombianos en diciembre",
+        "url": "https://www.valoraanalitik.com/claro-empresas-lanza-feria-virtual-gratuita-para-impulsar-emprendimientos-en-colombia-durante-fin-de-ano/",
+        "resumen": "La convocatoria estará abierta del 25 de noviembre al 15 de diciembre para emprendimientos y negocios de diferentes sectores a nivel nacional.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Claro empresas lanza feria virtual gratuita para impulsar emprendimientos en Colombia durante fin de año",
+        "capturado": "2026-11-29T19:38:30-05:00"
+      },
+      {
+        "titulo": "Centros de datos: el proyecto digital que ya rebasa los capitales en petróleo y gas",
+        "url": "https://www.valoraanalitik.com/centros-de-datos-la-apuesta-tecnologica-que-ya-supera-las-inversiones-en-petroleo-y-gas/",
+        "resumen": "El auge de la inteligencia artificial y la computación en la nube impulsa la expansión de esta infraestructura, que también gana terreno en Colombia.",
+        "autor": "",
+        "subseccion": "Ultimas tecnologia",
+        "publicacion": "",
+        "titulo_fuente": "Centros de datos: la apuesta tecnológica que ya supera las inversiones en petróleo y gas",
+        "capturado": "2026-11-29T19:38:30-05:00"
+      },
       {
         "titulo": "El apetito por los títulos valores de Ecopetrol llegó a su punto máximo en un lustro",
         "url": "https://www.valoraanalitik.com/demanda-por-bonos-de-ecopetrol-alcanzo-su-nivel-mas-alto-en-cinco-anos/",
@@ -1174,36 +1204,6 @@
         "subseccion": "Emprendedores",
         "publicacion": "",
         "titulo_fuente": "Gobierno y Mercado Libre lanzan convocatoria para digitalizar 12.000 negocios",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Puerto Progreso de Urabá despierta interés de inversión por US$2.200 millones en Nueva York",
-        "url": "https://www.valoraanalitik.com/puerto-progreso-de-uraba-atrae-interes-de-inversion-por-us2-200-millones-en-nueva-york/",
-        "resumen": "Puerto Progreso contempla la participación de cuatro comunidades locales como accionistas de la concesión.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Puerto Progreso de Urabá atrae interés de inversión por US$2.200 millones en Nueva York",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "BMW, MINI y BMW Motorrad inauguran dos puntos en Colombia y presentan estos vehículos",
-        "url": "https://www.valoraanalitik.com/bmw-mini-y-bmw-motorrad-estrenan-dos-sedes-en-colombia-llegan-con-estos-modelos/",
-        "resumen": "El crecimiento de vehículos eléctricos e híbridos impulsa la apuesta de marcas prémium. Autogermana abrió nuevas sedes con modelos de BMW, MINI y Motorrad.",
-        "autor": "",
-        "subseccion": "Vehiculos motores",
-        "publicacion": "",
-        "titulo_fuente": "BMW, MINI y BMW Motorrad estrenan dos sedes en Colombia: llegan con estos modelos",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Amazon inaugura en Bogotá su primer centro de datos local para procesar y almacenar información",
-        "url": "https://www.valoraanalitik.com/amazon-abrio-en-bogota-su-primer-centro-de-datos-en-colombia-empresas-podran-procesar-y-guardar-informacion-en-el-pais/",
-        "resumen": "La infraestructura del datacenter promete latencias de menos de 10 milisegundos y ya la usan Bancolombia, Datacenter Colombia y Casa Toro",
-        "autor": "",
-        "subseccion": "Ultimas tecnologia",
-        "publicacion": "",
-        "titulo_fuente": "Amazon abrió en Bogotá su primer centro de datos en Colombia: empresas podrán procesar y guardar información en el país",
         "capturado": "2026-11-24T17:41:34-05:00"
       }
     ]
