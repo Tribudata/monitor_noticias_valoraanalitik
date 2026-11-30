@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-11-30T04:39:42-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-11-30T18:13:56-05:00",
+  "nuevos_en_esta_corrida": 17,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Megaproyecto de ampliación del aeropuerto de Barranquilla prevé inversión por US$350 millones",
+        "url": "https://www.valoraanalitik.com/aeropuerto-de-barranquilla-tendria-inversion-de-us350-millones-con-megaproyecto-de-ampliacion-asi-quedaria-la-terminal/",
+        "resumen": "Nueva concesión del aeropuerto de Barranquilla proyecta US$350 millones y un centro de mantenimiento de aviones.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Aeropuerto de Barranquilla tendría inversión de US$350 millones con megaproyecto de ampliación: así quedaría la terminal",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "De La Espriella lidera hoy en Barranquilla negociaciones para destrabar reforma tributaria en el Congreso",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-asume-negociacion-para-destrabar-reforma-tributaria-en-el-congreso-habra-reunion-hoy-en-barranquilla/",
+        "resumen": "Sin mayores consensos concluyó la jornada de este lunes entre los viceministros de Hacienda y los ponentes del proyecto de ley de rescate económico.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "De La Espriella asume negociación para destrabar reforma tributaria en el Congreso: habrá reunión hoy en Barranquilla",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Nequi proyecta cerca de 30 millones de usuarios al finalizar 2026 y prepara nuevas inversiones para 2027",
+        "url": "https://www.valoraanalitik.com/nequi-cerrara-el-2026-con-casi-30-millones-de-usuarios-y-anuncia-mas-lanzamientos-e-inversion-para-2027/",
+        "resumen": "Nequi reporta cerca de 23 millones de usuarios que transaccionan al mes y apuesta por fortalecer el crédito y los pagos para negocios durante 2027.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Nequi cerrará el 2026 con casi 30 millones de usuarios y anuncia más lanzamientos e inversión para 2027",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Banco de la República ratifica en su Junta Directiva el objetivo inflacionario del 3 por ciento",
+        "url": "https://www.valoraanalitik.com/junta-directiva-del-banco-de-la-republica-reitera-la-meta-de-inflacion-del-3/",
+        "resumen": "La JDBR reitera la meta de inflación del 3 % como guía y objetivo de su política.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Junta Directiva del Banco de la República reitera la meta de inflación del 3 %",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Ejecutivo aclara que tributaria no impondrá gravamen a la renta a sueldos desde tres millones y medio",
+        "url": "https://www.valoraanalitik.com/gobierno-dice-que-no-se-cobrara-impuesto-de-renta-a-salarios-desde-los-35-millones-en-la-tributaria/",
+        "resumen": "La propuesta descartada planteaba que los trabajadores con ingresos superiores a $3,5 millones mensuales comenzaran a pagar el impuesto de renta.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno dice que no se cobrará impuesto de renta a salarios desde los $3,5 millones en la tributaria",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Antioquia prepara iniciativas por 3,3 billones para acueducto de Urabá y primera etapa del Tren de Cercanías",
+        "url": "https://www.valoraanalitik.com/antioquia-alista-proyectos-por-33-billones-para-construir-acueducto-de-uraba-y-primera-fase-del-tren-de-cercanias/",
+        "resumen": "Así avanzan megaproyectos del departamento de Antioquia de miras a licitaciones para 2027.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Antioquia alista proyectos por $3,3 billones para construir acueducto de Urabá y primera fase del Tren de Cercanías",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Grupo Ethuss progresa en megaproyectos: estado de Accesos Norte II, Puerto Antioquia y terminal de Cartagena",
+        "url": "https://www.valoraanalitik.com/grupo-ethuss-avanza-con-megaproyectos-asi-van-accesos-norte-ii-puerto-antioquia-y-aeropuerto-de-cartagena/",
+        "resumen": "La empresaria identificó varios aspectos que necesitan ajustes para fortalecer la inversión en infraestructura en Colombia.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Ethuss avanza con megaproyectos: así van Accesos Norte II, Puerto Antioquia y aeropuerto de Cartagena",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Exhiben absolución de Luis Fernando Andrade, exdirector de la ANI, por escándalo Odebrecht y Ruta del Sol II",
+        "url": "https://www.valoraanalitik.com/luis-fernando-andrade-expresidente-de-la-ani-fue-absuelto-por-caso-odebrecht-y-ruta-del-sol-ii/",
+        "resumen": "Justicia absuelve a Luis Fernando Andrade, exdirector de la ANI, por escándalo de Odebrecht asociado a la Ruta del Sol II.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Luis Fernando Andrade, expresidente de la ANI, fue absuelto por caso Odebrecht y Ruta del Sol II",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Perspectivas para inversionistas Colfondos: factores y peligros que definirán las inversiones en 2027 en el país",
+        "url": "https://www.valoraanalitik.com/insights-investors-colfondos-inversion-2027/",
+        "resumen": "Expertos recomiendan estar atentos a la desaceleración económica, la persistencia de la inflación y el panorama fiscal dentro de las estrategias de inversión.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Insights for Investors Colfondos: Oportunidades y riesgos que marcarán las inversiones en 2027 en Colombia",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Texto de la reforma tributaria se presentaría este lunes para arrancar su discusión en el transcurso de la semana",
+        "url": "https://www.valoraanalitik.com/ponencia-de-la-reforma-tributaria-seria-radicada-este-lunes-para-iniciar-su-debate-durante-la-semana/",
+        "resumen": "El Gobierno y los congresistas ponentes quieren concluir la articulación de la ponencia este lunes para proceder a su radicación inmediata.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Ponencia de la reforma tributaria sería radicada este lunes para iniciar su debate durante la semana",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Fondo Milagro junta 15 billones de pesos para reconstruir y apunta a 58 billones en colocaciones",
+        "url": "https://www.valoraanalitik.com/fondo-milagro-reune-15-billones-para-la-reconstruccion-y-busca-llegar-a-58-billones-en-inversiones/",
+        "resumen": "El gerente indicó que el Fondo cuenta con cerca de $15 billones en recursos e inversiones movilizados para avanzar en la reconstrucción.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Fondo Milagro reúne $15 billones para la reconstrucción y busca llegar a $58 billones en inversiones",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Grupo Energía Bogotá emitirá hasta 450 millones de títulos tras aval de la asamblea",
+        "url": "https://www.valoraanalitik.com/grupo-energia-bogota-colocara-acciones-adr/",
+        "resumen": "Esta decisión hace parte del proceso del GEB para listar sus acciones en la Bolsa de Nueva York, a través de un programa de ADR.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Grupo Energía Bogotá colocará hasta 450 millones de acciones, tras aprobación de los accionistas",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
       {
         "titulo": "El PP se impone en los comicios generales y España bascula hacia la derecha",
         "url": "https://www.valoraanalitik.com/espana-gira-a-la-derecha-el-pp-gana-las-elecciones-generales/",
@@ -483,129 +603,59 @@
         "publicacion": "",
         "titulo_fuente": "Peajes de la vía Bogotá-Girardot subirán tarifas en diciembre tras finalizar obras: así quedaron",
         "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Colombia expuso ante la OCDE su estrategia para mudar el modelo productivo al 2030",
-        "url": "https://www.valoraanalitik.com/colombia-presento-ante-la-ocde-su-plan-para-transformar-la-economia-al-2030/",
-        "resumen": "La hoja de ruta plantea elevar la inversión al 25 % del PIB e impulsar sectores como la agroindustria, la bioeconomía y los minerales estratégicos.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Colombia presentó ante la OCDE su plan para transformar la economía al 2030",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Pasajes de vuelo de Wingo se adquirirán desde ahora mediante Addi por cuotas",
-        "url": "https://www.valoraanalitik.com/tiquetes-aereos-de-wingo-se-podran-comprar-ahora-con-addi-a-cuotas/",
-        "resumen": "La aerolínea también anunció descuentos en vuelos nacionales e internacionales para viajar en 2027.",
-        "autor": "",
-        "subseccion": "Aerolineas colombia",
-        "publicacion": "",
-        "titulo_fuente": "Tiquetes aéreos de Wingo se podrán comprar ahora con Addi a cuotas",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Gobierno colombiano enfrenta riesgo en su credibilidad fiscal por ausencia de acciones de ajuste",
-        "url": "https://www.valoraanalitik.com/credibilidad-fiscal-del-gobierno-colombiano-esta-en-riesgo-ante-la-falta-de-medidas-concretas-de-ajuste/",
-        "resumen": "Rafael Molina, director de Research en Renta 4 Global Fiduciaria, se refirió a las presiones inflacionarias, las tasas de interés y las perspectivas del dólar.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Credibilidad fiscal del Gobierno colombiano está en riesgo ante la falta de medidas concretas de ajuste",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Histórico: acción externa regresa a la Bolsa de Colombia tras 15 años",
-        "url": "https://www.valoraanalitik.com/accion-empresa-extranjera-bolsa-de-colombia/",
-        "resumen": "El último doble listado de un emisor extranjero en el mercado accionario local fue Tuscany International Drilling, también canadiense.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Después de 15 años, la acción de una empresa extranjera se lista en la Bolsa de Colombia",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio del dólar cerró a $3.549,70 en rueda Next Day debido a festividad estadounidense",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-en-3-54970-en-sesion-next-day-por-festivo-en-ee-uu/",
-        "resumen": "De acuerdo con el Banco de Occidente, la divisa abrió en $3.534 y osciló durante la jornada en un rango entre $3.485 y $3.547.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia cierra en $3.549,70 en sesión Next Day por festivo en EE. UU.",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Remuneración básica en Colombia apuntaría a un incremento de $130.000 hacia 2027",
-        "url": "https://www.valoraanalitik.com/salario-minimo-en-colombia-estaria-mas-cerca-de-subir-130-000-para-2027/",
-        "resumen": "La productividad laboral, clave para el dato del salario mínimo en Colombia, subió bastante menos de lo esperado",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo en Colombia estaría más cerca de subir $130.000 para 2027",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Supersalud fija nuevas normas para hospitales y clínicas que exigen permiso previo",
-        "url": "https://www.valoraanalitik.com/supersalud-establece-nuevas-reglas-para-clinicas-y-hospitales-estos-cambios-requeriran-autorizacion-previa/",
-        "resumen": "La Supersalud fijó nuevas condiciones para que las clínicas y hospitales tengan en cuenta antes de tomar determinadas decisiones.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Supersalud establece nuevas reglas para clínicas y hospitales: estos cambios requerirán autorización previa",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella anuncia nuevos megaproyectos viales muy esperados en el país",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-destapa-nueva-ola-de-megaproyectos-carreteras-esperadas-hace-anos/",
-        "resumen": "El presidente de la ANI, Ricardo Ayerbe, entregó detalles de las obras que se buscarán ejecutar en nuevo programa de concesiones.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella destapa nueva ola de megaproyectos: se construirán carreteras esperadas hace años en Colombia",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Empieza negociación del salario mínimo 2027 con datos de productividad por hora",
-        "url": "https://www.valoraanalitik.com/salario-minimo-2027-comienza-concertacion-con-indicadores-que-muestran-avances-en-productividad-por-hora/",
-        "resumen": "Estos tres resultados serán analizados por los diferentes sectores durante las próximas sesiones.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo 2027: comienza concertación con indicadores que muestran avances en productividad por hora",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Aerocivil evaluará slots en El Dorado con nuevo esquema del Gobierno",
-        "url": "https://www.valoraanalitik.com/aerocivil-revisara-slots-en-aeropuerto-el-dorado/",
-        "resumen": "La terminal aérea cuenta actualmente con una capacidad de 74 operaciones por hora en sus dos pistas.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Aerocivil revisará slots en aeropuerto El Dorado: así es el nuevo esquema que alista el Gobierno",
-        "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Camacol avisa que subsidios habitacionales nacionales faltarían en 2027 y ve retos para repuntar",
-        "url": "https://www.valoraanalitik.com/camacol-advierte-que-subsidios-de-vivienda-nacionales-no-llegarian-en-2027-y-senala-retos-para-reactivar-el-mercado/",
-        "resumen": "Chiriví señaló que los programas de subsidios distritales y de las cajas de compensación serán fundamentales para mantener el movimiento del mercado.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Camacol advierte que subsidios de vivienda nacionales no llegarían en 2027 y señala retos para reactivar el mercado",
-        "capturado": "2026-11-26T13:54:21-05:00"
-      },
-      {
-        "titulo": "Bogotá llegó a tope récord de vivienda nueva en 2026 con 52.076 unidades y liderazgo VIS",
-        "url": "https://www.valoraanalitik.com/bogota-alcanzo-maximo-historico-de-vivienda-nueva-en-2026-registro-52-076-unidades-vis-siguen-liderando/",
-        "resumen": "La inversión de los hogares en vivienda nueva en Bogotá alcanzó los $18,2 billones en 2026, un crecimiento de 10 % frente al año anterior.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Bogotá alcanzó máximo histórico de vivienda nueva en 2026: registró 52.076 unidades, VIS siguen liderando",
-        "capturado": "2026-11-26T13:54:21-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Changan Universe vendió 1.220 carros y finalizó el Salón del Automóvil",
+        "url": "https://www.valoraanalitik.com/changan-universe-cerro-el-salon-del-automovil-con-1-220-vehiculos-vendidos/",
+        "resumen": "AVATR, Deepal, NEVO y Changan convirtieron su participación en cuatro territorios que conectaron producto, tecnología, diseño y estilos de vida.",
+        "autor": "",
+        "subseccion": "Vehiculos motores",
+        "publicacion": "",
+        "titulo_fuente": "De exhibir carros a crear experiencias: Changan Universe cerró el Salón del Automóvil con 1.220 vehículos vendidos",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Nequi proyecta 30 millones de usuarios al terminar 2026 y alista inversión para 2027",
+        "url": "https://www.valoraanalitik.com/nequi-cerrara-el-2026-con-casi-30-millones-de-usuarios-y-anuncia-mas-lanzamientos-e-inversion-para-2027/",
+        "resumen": "Nequi reporta cerca de 23 millones de usuarios que transaccionan al mes y apuesta por fortalecer el crédito y los pagos para negocios durante 2027.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Nequi cerrará el 2026 con casi 30 millones de usuarios y anuncia más lanzamientos e inversión para 2027",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "GHL introduce el primer AC Hotels a Cartagena, marca de diseño de Marriott",
+        "url": "https://www.valoraanalitik.com/ghl-trae-el-primer-ac-hotels-a-cartagena/",
+        "resumen": "El hotel cuenta con 140 habitaciones, acceso a playa, piscina y gimnasio.",
+        "autor": "",
+        "subseccion": "Turismo",
+        "publicacion": "",
+        "titulo_fuente": "GHL trae el primer AC Hotels a Cartagena: marca de diseño sofisticado de Marriott",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "Internet fijo de estratos 1, 2 y 3 continuaría sin IVA por modificaciones a la ley",
+        "url": "https://www.valoraanalitik.com/internet-fijo-de-estratos-1-2-y-3-seguiria-exento-de-iva-tras-cambios-al-proyecto-de-ley-de-rescate/",
+        "resumen": "Las propuestas se conocen en medio de los cuestionamientos a los nuevos gravámenes que contempla el proyecto de Ley de Rescate Económico.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Internet fijo de estratos 1, 2 y 3 seguiría exento de IVA tras cambios al proyecto de Ley de Rescate",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
+      {
+        "titulo": "UBS aconseja rentar liquidez ante la inestabilidad y señala mercados recomendados",
+        "url": "https://www.valoraanalitik.com/ubs-sugiere-rentar-la-liquidez-pese-a-la-volatilidad/",
+        "resumen": "El jefe de la Oficina de Inversiones de UBS plantea que, aunque el instinto sea refugiarse en efectivo, quedarse en caja puede salir caro.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "UBS sugiere rentar la liquidez pese a la volatilidad: estos son los mercados que recomienda",
+        "capturado": "2026-11-30T18:13:56-05:00"
+      },
       {
         "titulo": "ChocoShow 2026 integra a cultivadores de cacao de regiones impactadas por la violencia",
         "url": "https://www.valoraanalitik.com/chocoshow-2026-abre-espacio-a-productores-de-cacao-de-zonas-afectadas-por-el-conflicto/",
@@ -1154,56 +1204,6 @@
         "subseccion": "",
         "publicacion": "",
         "titulo_fuente": "La IA necesita energía: el reto de preparar a Colombia para la próxima generación de centros de datos",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Modificación empresarial en el país por la iniciativa legislativa de la administración De la Espriella",
-        "url": "https://www.valoraanalitik.com/cambio-que-tendrian-empresas-en-colombia-con-proyecto-de-ley-que-busca-el-gobierno-de-la-espriella/",
-        "resumen": "Las empresas tendrían serias afectaciones si incumplen con norma clave que busca el Gobierno De la Espriella con Ley de Rescate.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Cambio que tendrían empresas en Colombia con proyecto de ley que busca el Gobierno De la Espriella",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Firma óptica de España prepara crecimiento en el país y revela su estrategia para 2027",
-        "url": "https://www.valoraanalitik.com/cadena-de-opticas-espanola-alista-expansion-en-colombia-para-2027/",
-        "resumen": "La cadena de ópticas española prepara su expansión en Colombia para 2027 y apuesta por ciudades intermedias, mientras advierte sobre los retos del sector.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Cadena de ópticas española alista expansión en Colombia: estos son sus planes para 2027",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Alquería destinó más de 700 millones de pesos a iniciativas ecológicas para la ganadería",
-        "url": "https://www.valoraanalitik.com/alqueria-invirtio-700-millones-en-soluciones-para-la-sostenibilidad-de-los-sistemas-ganaderos/",
-        "resumen": "Los productores participantes aumentaron 18 % su producción total de leche.",
-        "autor": "",
-        "subseccion": "Sostenibilidad",
-        "publicacion": "",
-        "titulo_fuente": "Alquería invirtió más de $700 millones en soluciones para mejorar la sostenibilidad de los sistemas ganaderos",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Desde diciembre, Andrés Orozco Álvarez tomará las riendas de la gerencia general de Roa Florhuila",
-        "url": "https://www.valoraanalitik.com/andres-orozco-nuevo-gerente-roa-florhuila/",
-        "resumen": "Reemplazará a Jaime Alberto Rojas Díaz. Llega desde Celema y cuenta con más de 20 años de experiencia en consumo masivo.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Andrés Orozco Álvarez asumirá la gerencia general de Roa Florhuila desde diciembre",
-        "capturado": "2026-11-24T17:41:34-05:00"
-      },
-      {
-        "titulo": "Ejecutivo y Mercado Libre abren programa para digitalizar 12.000 comercios",
-        "url": "https://www.valoraanalitik.com/gobierno-y-mercado-libre-lanzan-convocatoria-para-digitalizar-12-000-negocios/",
-        "resumen": "Los seleccionados tendrán tres meses sin comisión por ventas, acceso a herramientas de publicidad y capacitaciones para fortalecer sus negocios.",
-        "autor": "",
-        "subseccion": "Emprendedores",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno y Mercado Libre lanzan convocatoria para digitalizar 12.000 negocios",
         "capturado": "2026-11-24T17:41:34-05:00"
       }
     ]
