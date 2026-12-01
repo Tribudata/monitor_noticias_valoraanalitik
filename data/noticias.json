@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-11-30T18:13:56-05:00",
-  "nuevos_en_esta_corrida": 17,
+  "actualizado": "2026-12-01T07:02:29-05:00",
+  "nuevos_en_esta_corrida": 10,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Cayó aún más la producción de petróleo y gas en Colombia, con compras externas récord y sísmica frenada",
+        "url": "https://www.valoraanalitik.com/se-profundizo-caida-de-produccion-de-petroleo-y-gas-en-colombia-importaciones-de-gas-en-record-y-la-sismica-detenida/",
+        "resumen": "La producción colombiana no repunta, mientras se desploma la contratación de sísmica que es la base de la búsqueda de petróleo y gas,",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Se profundizó caída de producción de petróleo y gas en Colombia; importaciones de gas en récord y la sísmica detenida",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
+      {
+        "titulo": "Premercado | Mercados miran IPC europeo y prevén incremento de tasas por parte de la Reserva Federal",
+        "url": "https://www.valoraanalitik.com/premercado-inversores-atentos-a-ipc-de-eurozona-mientras-anticipan-subida-de-tasas-de-la-fed/",
+        "resumen": "Los economistas esperan que la inflación general se modere ligeramente hasta el 3,8 % interanual desde el 4 % de octubre.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Inversores atentos a IPC de eurozona mientras anticipan subida de tasas de la FED",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
+      {
+        "titulo": "El valor que lograría un incremento mayor al previsto en el salario mínimo para Colombia",
+        "url": "https://www.valoraanalitik.com/la-cifra-que-podria-hacer-que-el-salario-minimo-en-colombia-crezca-mas-de-lo-esperado/",
+        "resumen": "El incremento del salario mínimo en Colombia se va a definir con base en la inflación pero también con foco en otras mediciones",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "La cifra que podría hacer que el salario mínimo en Colombia crezca más de lo esperado",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella definió si enajenará acciones de Ecopetrol e ISA usando la Ley Rescate",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-tomo-decision-definitiva-sobre-si-vendera-parte-de-ecopetrol-e-isa-con-la-ley-rescate/",
+        "resumen": "La propuesta de vender más participación del Estado en Ecopetrol e ISA fue dada a conocer por el Centro Democrático al gobierno De la Espriella",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella tomó decisión definitiva sobre si venderá parte de Ecopetrol e ISA con la Ley Rescate",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
+      {
+        "titulo": "Relevante | Existiría pacto para reforma tributaria de Ley Rescate y el gobierno no tocaría estos tributos",
+        "url": "https://www.valoraanalitik.com/relevante-habria-acuerdo-para-la-reforma-tributaria-de-la-ley-rescate-estos-impuestos-no-los-tendria-en-cuenta-el-gobierno-de-la-espriella/",
+        "resumen": "Se espera que en las próximas horas se conozca la ponencia de la reforma tributaria que incluye la Ley Rescate",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Habría acuerdo para la reforma tributaria de la Ley Rescate: Estos impuestos no los tendría en cuenta el gobierno De la Espriella",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
+      {
+        "titulo": "Alcaldía de Cali y Tiendas Ara respaldarán a 3000 hogares damnificados por el sismo en Colombia",
+        "url": "https://www.valoraanalitik.com/alcaldia-cali-ara-apoyo-terremoto-colombia/",
+        "resumen": "La alianza contempla $2.160 millones para entregar apoyos mensuales de $120.000 durante seis meses, redimibles en alimentos y productos de aseo.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Alcaldía de Cali y Tiendas Ara darán apoyo a 3.000 familias afectadas por el terremoto en Colombia",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
+      {
+        "titulo": "Bolsa de Colombia lidera el alza regional a pesar del desplome registrado en noviembre",
+        "url": "https://www.valoraanalitik.com/bolsa-de-colombia-mas-crece-en-la-region/",
+        "resumen": "El mercado local se ha valorizado 16,98 % entre enero y noviembre, siendo la más destacada de América Latina y por encima de Wall Street.",
+        "autor": "",
+        "subseccion": "Bolsa de valores",
+        "publicacion": "",
+        "titulo_fuente": "Bolsa de Colombia es la que más crece en la región, pese a fuerte caída en noviembre",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
       {
         "titulo": "Megaproyecto de ampliación del aeropuerto de Barranquilla prevé inversión por US$350 millones",
         "url": "https://www.valoraanalitik.com/aeropuerto-de-barranquilla-tendria-inversion-de-us350-millones-con-megaproyecto-de-ampliacion-asi-quedaria-la-terminal/",
@@ -533,79 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "DIAN ya puso sobre la mesa el aumento de la UVT para 2027: así impactaría impuestos y obligaciones tributarias",
         "capturado": "2026-11-27T15:11:26-05:00"
-      },
-      {
-        "titulo": "Alza del salario mínimo requiere ajustarse a inflación y productividad para cuidar el empleo: BanRep",
-        "url": "https://www.valoraanalitik.com/incremento-del-minimo-debe-alinearse-con-inflacion-y-productividad-para-no-deteriorar-el-empleo-codirectora-banrep/",
-        "resumen": "Olga Lucía Acosta recomendó a los hogares reducir el consumo y alertó sobre la gravedad de la crisis fiscal.",
-        "autor": "",
-        "subseccion": "Banco de la republica",
-        "publicacion": "",
-        "titulo_fuente": "Incremento del mínimo debe alinearse con inflación y productividad para no deteriorar el empleo: Codirectora BanRep",
-        "capturado": "2026-11-27T15:11:26-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio inicia con retroceso a $3.515 por festivo estadounidense y mayor precio del petróleo",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-reabre-a-la-baja-en-3-515-tras-el-festivo-en-ee-uu-apoyado-por-el-repunte-del-petroleo/",
-        "resumen": "La divisa se mantiene apenas sobre el soporte de los $3.500, profundizando la corrección iniciada tras el rechazo registrado en la zona de techo.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia reabre a la baja en $3.515 tras el festivo en EE. UU., apoyado por el repunte del petróleo",
-        "capturado": "2026-11-27T15:11:26-05:00"
-      },
-      {
-        "titulo": "Alza en la edad de jubilación en Colombia aplicaría de forma paulatina y sin inmediatez",
-        "url": "https://www.valoraanalitik.com/propuesta-para-subir-la-edad-de-pension-en-colombia-no-seria-inmediata-se-priorizaria-la-gradualidad/",
-        "resumen": "La edad de pensión en Colombia debe subir. dicen organismos como la OCDE. En esto debería quedar.",
-        "autor": "",
-        "subseccion": "Reforma pensional",
-        "publicacion": "",
-        "titulo_fuente": "Propuesta para subir la edad de pensión en Colombia no sería inmediata: Se priorizaría la gradualidad",
-        "capturado": "2026-11-27T06:15:52-05:00"
-      },
-      {
-        "titulo": "Mayor capital y tecnología requiere la infraestructura colombiana según el Congreso CCI 2026",
-        "url": "https://www.valoraanalitik.com/temas-clave-en-el-segundo-dia-del-congreso-de-la-cci-2026/",
-        "resumen": "El sector enfrenta brechas de financiación, dificultades regulatorias y retos técnicos que limitan su competitividad.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Colombia necesita más inversión y tecnología para transformar su infraestructura: temas clave en el segundo día del Congreso de la CCI 2026",
-        "capturado": "2026-11-27T06:15:52-05:00"
-      },
-      {
-        "titulo": "Terminal aérea de Cartagena progresa en actualización tras pactos para destrabar trabajos",
-        "url": "https://www.valoraanalitik.com/aeropuerto-de-cartagena-avanza-en-su-modernizacion-tras-acuerdos-para-destrabar-obras/",
-        "resumen": "La ANI, el Gobierno y la concesión definieron compromisos sobre terrenos, vías y espacio público. Las obras registran un avance del 11 %.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Aeropuerto de Cartagena avanza en su modernización tras acuerdos para destrabar obras",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Modificaciones en Tiendas Ísimo: Andrés Escobar dimitió a la gerencia ejecutiva",
-        "url": "https://www.valoraanalitik.com/andres-escobar-renuncio-a-la-gerencia-ejecutiva-de-tiendas-isimo/",
-        "resumen": "El directivo deja la cadena por motivos personales, tras un año en el que la compañía superó los $900.000 millones en ventas y alcanzó 310 tiendas.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Cambios en Tiendas Ísimo: Andrés Escobar renunció a la gerencia ejecutiva",
-        "capturado": "2026-11-26T21:04:58-05:00"
-      },
-      {
-        "titulo": "Cobros del corredor Bogotá-Girardot aumentarán en diciembre al concluir obras: así quedaron",
-        "url": "https://www.valoraanalitik.com/peajes-de-chusaca-y-chinauta-tendran-nuevas-tarifas-en-diciembre/",
-        "resumen": "El ajuste comenzará a regir el 1 de diciembre en la vía Bogotá-Girardot. Uno de los peajes cuenta con una tarifa diferencial para ciertos usuarios.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Peajes de la vía Bogotá-Girardot subirán tarifas en diciembre tras finalizar obras: así quedaron",
-        "capturado": "2026-11-26T21:04:58-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Cayó más la producción de petróleo y gas en Colombia con récord de importaciones de gas y sismica detenida",
+        "url": "https://www.valoraanalitik.com/se-profundizo-caida-de-produccion-de-petroleo-y-gas-en-colombia-importaciones-de-gas-en-record-y-la-sismica-detenida/",
+        "resumen": "La producción colombiana no repunta, mientras se desploma la contratación de sísmica que es la base de la búsqueda de petróleo y gas,",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Se profundizó caída de producción de petróleo y gas en Colombia; importaciones de gas en récord y la sísmica detenida",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
+      {
+        "titulo": "Aspectos que las empresas en Colombia deben revisar para el cierre contable 2026",
+        "url": "https://www.valoraanalitik.com/cierre-contable-2026-estos-son-los-aspectos-que-deben-revisar-las-empresas-en-colombia/",
+        "resumen": "La revisión anticipada de la información financiera se convierte en una herramienta para detectar inconsistencias.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Cierre contable 2026: estos son los aspectos que deben revisar las empresas en Colombia",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
+      {
+        "titulo": "Alcaldía de Cali y Tiendas Ara apoyarán a tres mil familias afectadas por el terremoto en Colombia",
+        "url": "https://www.valoraanalitik.com/alcaldia-cali-ara-apoyo-terremoto-colombia/",
+        "resumen": "La alianza contempla $2.160 millones para entregar apoyos mensuales de $120.000 durante seis meses, redimibles en alimentos y productos de aseo.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Alcaldía de Cali y Tiendas Ara darán apoyo a 3.000 familias afectadas por el terremoto en Colombia",
+        "capturado": "2026-12-01T07:02:29-05:00"
+      },
       {
         "titulo": "Changan Universe vendió 1.220 carros y finalizó el Salón del Automóvil",
         "url": "https://www.valoraanalitik.com/changan-universe-cerro-el-salon-del-automovil-con-1-220-vehiculos-vendidos/",
@@ -1175,36 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Grupo QBCo anuncia salida de Bernardo Serna y nombra director interino",
         "capturado": "2026-11-25T00:18:41-05:00"
-      },
-      {
-        "titulo": "Mineros pagará US$58,1 millones por concepto de dividendos extraordinarios",
-        "url": "https://www.valoraanalitik.com/mineros-repartira-us581-millones-en-dividendos-extraordinarios/",
-        "resumen": "La compañía aprobó un pago único de US$0,20 por acción, adicional al dividendo ordinario de US$0,10 autorizado en marzo.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Mineros repartirá US$58,1 millones en dividendos extraordinarios",
-        "capturado": "2026-11-25T00:18:41-05:00"
-      },
-      {
-        "titulo": "Este es el proyecto comercial y habitacional con entrada directa al Metro de Medellín",
-        "url": "https://www.valoraanalitik.com/asi-sera-el-macroproyecto-que-tendra-acceso-directo-al-metro-de-medellin/",
-        "resumen": "El desarrollo contempla 1.122 viviendas y un mall comercial de más de 60 locales. Se construirá junto a la estación Envigado, en alianza con AR Construcciones.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Así será el macroproyecto de comercio y vivienda que tendrá acceso directo al Metro de Medellín",
-        "capturado": "2026-11-25T00:18:41-05:00"
-      },
-      {
-        "titulo": "El consumo energético de la IA desafía la adaptación del país hacia nuevos centros de datos",
-        "url": "https://www.valoraanalitik.com/la-ia-necesita-energia-el-reto-de-preparar-a-colombia-para-la-proxima-generacion-de-centros-de-datos/",
-        "resumen": "Según la IEA, los centros de datos consumieron cerca de 415 TWh de electricidad en 2024, alrededor del 1,5 % de la demanda eléctrica mundial.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "La IA necesita energía: el reto de preparar a Colombia para la próxima generación de centros de datos",
-        "capturado": "2026-11-24T17:41:34-05:00"
       }
     ]
   }
