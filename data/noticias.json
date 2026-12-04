@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-04T03:28:56-05:00",
-  "nuevos_en_esta_corrida": 24,
+  "actualizado": "2026-12-04T12:21:27-05:00",
+  "nuevos_en_esta_corrida": 16,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Una célebre aerolínea global renueva su imagen tras 22 años y modifica su denominación y aeronaves",
+        "url": "https://www.valoraanalitik.com/una-de-las-aerolineas-mas-famosas-del-mundo-cambia-de-identidad-tras-22-anos-asi-cambiara-su-nombre-y-aviones/",
+        "resumen": "Tras más de dos décadas, el grupo detrás de una de las aerolíneas más reconocidas del mundo prepara una transformación que también llega a sus aviones.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Una de las aerolíneas más famosas del mundo cambia de identidad tras 22 años: así cambiará su nombre y aviones",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Deutsche Bank proyecta dólar cerca de $4.000 y menores tasas a 2027 en Colombia con riesgos fiscales",
+        "url": "https://www.valoraanalitik.com/deutsche-bank-dolar-tasas-2027-colombia/",
+        "resumen": "El banco proyecta una depreciación gradual del peso y recortes de tasas desde junio, pero advierte que el ajuste fiscal podría quedarse corto.",
+        "autor": "",
+        "subseccion": "Monedas",
+        "publicacion": "",
+        "titulo_fuente": "Deutsche Bank ve dólar cerca de $4.000 y tasas a la baja en 2027 en Colombia; advierte riesgos para ajuste fiscal",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Nuevo gravamen a la cerveza en Colombia: este sería el incremento en lata o botella de 330 ml",
+        "url": "https://www.valoraanalitik.com/nuevo-impuesto-a-la-cerveza-en-colombia-asi-subiria-de-precio-una-botella-o-lata-de-330-ml/",
+        "resumen": "Una cerveza de 330 ml, presentación más consumida en Colombia, subiría de precio para los ciudadanos. Estas son las cuentas.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Nuevo impuesto a la cerveza en Colombia: así subiría de precio una botella o lata de 330 ml",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella redacta decreto para asegurar traslado de usuarios si una EPS se retira",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-prepara-decreto-para-garantizar-traslado-de-afiliados-cuando-una-eps-salga-del-sistema/",
+        "resumen": "El proyecto de decreto establece nuevas reglas para asignar usuarios de EPS que se retiren del mercado.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella prepara decreto para garantizar traslado de afiliados cuando una EPS salga del sistema",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "El flamante tributo que regiría en Colombia desde el primer día de enero del año 2027",
+        "url": "https://www.valoraanalitik.com/el-nuevo-impuesto-que-se-pagaria-en-colombia-a-partir-del-1-de-enero-de-2027/",
+        "resumen": "La reforma tributaria incluye un nuevo impuesto que podría encarecer algunos servicios para los colombianos y que comenzaría a regir desde el 1 de enero.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "El nuevo impuesto que se pagaría en Colombia a partir del 1 de enero de 2027",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Incertidumbre elevada por el panorama de riesgo cambiario en el país",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-genera-fuerte-incertidumbre-por-este-escenario-de-riesgo/",
+        "resumen": "El dólar en Colombia volvió a subir con fuerza durante noviembre. Esto es lo que viene para la tasa de cambio",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia genera fuerte incertidumbre por este escenario de riesgo",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Gustavo Gómez asume la presidencia ejecutiva de Riopaila Castilla tras ocho años como CFO",
+        "url": "https://www.valoraanalitik.com/gustavo-gomez-presidente-riopaila-castilla/",
+        "resumen": "Gómez se ha desempeñado como gerente financiero y administrativo durante los últimos ocho años. Reemplazará en la posición a Pedro Cardona.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Gustavo Gómez es el nuevo presidente ejecutivo de Riopaila Castilla, luego de 8 años como su CFO",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Impuestos aprobados, eliminados y añadidos en el primer debate de la reforma tributaria",
+        "url": "https://www.valoraanalitik.com/relevante-los-impuestos-que-se-aprobaron-los-que-se-eliminaron-y-los-que-se-incluyeron-tras-primer-debate-de-la-reforma-tributaria/",
+        "resumen": "El gobierno de Abelardo de la Espriella continúa liderando la propuesta de nuevos impuestos que tendrán que pagar los colombianos para 2027.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Los impuestos que se aprobaron, los que se eliminaron y los que se incluyeron tras primer debate de la reforma tributaria",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Alza en la divisa estadounidense en Colombia al aprobarse la tributaria de De la Espriella",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-tras-aprobacion-en-primer-debate-de-la-tributaria-del-gobierno-de-la-espriella/",
+        "resumen": "Esto mueve al dólar en Colombia al inicio de la jornada de este 4 de diciembre",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia arranca al alza tras aprobación en primer debate de la tributaria del gobierno De la Espriella",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Gran transformación para la salud en Colombia por iniciativa del gobierno De la Espriella",
+        "url": "https://www.valoraanalitik.com/sector-salud-en-colombia-tendra-revolcon-con-importante-proyecto-del-gobierno-de-la-espriella/",
+        "resumen": "El sector salud en Colombia es uno de los más afectados por la crisis fiscal del Estado, dice el Gobierno.",
+        "autor": "",
+        "subseccion": "Reforma a la salud colombia",
+        "publicacion": "",
+        "titulo_fuente": "Sector salud en Colombia tendrá revolcón con importante proyecto del gobierno De la Espriella",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Desacuerdo en el Congreso luego del visto bueno inicial a la reforma tributaria de De la Espriella",
+        "url": "https://www.valoraanalitik.com/division-en-el-congreso-tras-aprobacion-en-primer-debate-de-la-reforma-tributaria-del-gobierno-de-la-espriella/",
+        "resumen": "La oposición critica las cargas a la clase media y la intocabilidad de las exenciones para altos funcionarios.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "División en el Congreso tras aprobación en primer debate de la reforma tributaria del Gobierno De la Espriella",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Premercado | Mercados mundiales bajan por incertidumbre en IA y atención en reporte de EE. UU.",
+        "url": "https://www.valoraanalitik.com/premercado-bolsas-globales-caen-por-dudas-sobre-rentabilidad-de-inversiones-en-ia-foco-en-informe-de-ee-uu/",
+        "resumen": "La renovada debilidad refleja las crecientes dudas sobre si las cuantiosas inversiones que sustentan el auge de la IA pueden generar rendimientos suficientes.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Bolsas globales caen por dudas sobre rentabilidad de inversiones en IA: foco en informe de EE. UU.",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
       {
         "titulo": "Comisiones económicas avalan 80 % de la tributaria, con renta desde $5,3 millones, en transmisión en vivo",
         "url": "https://www.valoraanalitik.com/en-vivo-arranca-primer-debate-de-la-reforma-tributaria-del-gobierno-de-la-espriella/",
@@ -483,129 +603,49 @@
         "publicacion": "",
         "titulo_fuente": "Gobierno dice que no se cobrará impuesto de renta a salarios desde los $3,5 millones en la tributaria",
         "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Antioquia prepara iniciativas por 3,3 billones para acueducto de Urabá y primera etapa del Tren de Cercanías",
-        "url": "https://www.valoraanalitik.com/antioquia-alista-proyectos-por-33-billones-para-construir-acueducto-de-uraba-y-primera-fase-del-tren-de-cercanias/",
-        "resumen": "Así avanzan megaproyectos del departamento de Antioquia de miras a licitaciones para 2027.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Antioquia alista proyectos por $3,3 billones para construir acueducto de Urabá y primera fase del Tren de Cercanías",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Grupo Ethuss progresa en megaproyectos: estado de Accesos Norte II, Puerto Antioquia y terminal de Cartagena",
-        "url": "https://www.valoraanalitik.com/grupo-ethuss-avanza-con-megaproyectos-asi-van-accesos-norte-ii-puerto-antioquia-y-aeropuerto-de-cartagena/",
-        "resumen": "La empresaria identificó varios aspectos que necesitan ajustes para fortalecer la inversión en infraestructura en Colombia.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Grupo Ethuss avanza con megaproyectos: así van Accesos Norte II, Puerto Antioquia y aeropuerto de Cartagena",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Exhiben absolución de Luis Fernando Andrade, exdirector de la ANI, por escándalo Odebrecht y Ruta del Sol II",
-        "url": "https://www.valoraanalitik.com/luis-fernando-andrade-expresidente-de-la-ani-fue-absuelto-por-caso-odebrecht-y-ruta-del-sol-ii/",
-        "resumen": "Justicia absuelve a Luis Fernando Andrade, exdirector de la ANI, por escándalo de Odebrecht asociado a la Ruta del Sol II.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Luis Fernando Andrade, expresidente de la ANI, fue absuelto por caso Odebrecht y Ruta del Sol II",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Perspectivas para inversionistas Colfondos: factores y peligros que definirán las inversiones en 2027 en el país",
-        "url": "https://www.valoraanalitik.com/insights-investors-colfondos-inversion-2027/",
-        "resumen": "Expertos recomiendan estar atentos a la desaceleración económica, la persistencia de la inflación y el panorama fiscal dentro de las estrategias de inversión.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Insights for Investors Colfondos: Oportunidades y riesgos que marcarán las inversiones en 2027 en Colombia",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Texto de la reforma tributaria se presentaría este lunes para arrancar su discusión en el transcurso de la semana",
-        "url": "https://www.valoraanalitik.com/ponencia-de-la-reforma-tributaria-seria-radicada-este-lunes-para-iniciar-su-debate-durante-la-semana/",
-        "resumen": "El Gobierno y los congresistas ponentes quieren concluir la articulación de la ponencia este lunes para proceder a su radicación inmediata.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Ponencia de la reforma tributaria sería radicada este lunes para iniciar su debate durante la semana",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Fondo Milagro junta 15 billones de pesos para reconstruir y apunta a 58 billones en colocaciones",
-        "url": "https://www.valoraanalitik.com/fondo-milagro-reune-15-billones-para-la-reconstruccion-y-busca-llegar-a-58-billones-en-inversiones/",
-        "resumen": "El gerente indicó que el Fondo cuenta con cerca de $15 billones en recursos e inversiones movilizados para avanzar en la reconstrucción.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Fondo Milagro reúne $15 billones para la reconstrucción y busca llegar a $58 billones en inversiones",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Grupo Energía Bogotá emitirá hasta 450 millones de títulos tras aval de la asamblea",
-        "url": "https://www.valoraanalitik.com/grupo-energia-bogota-colocara-acciones-adr/",
-        "resumen": "Esta decisión hace parte del proceso del GEB para listar sus acciones en la Bolsa de Nueva York, a través de un programa de ADR.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Grupo Energía Bogotá colocará hasta 450 millones de acciones, tras aprobación de los accionistas",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "El PP se impone en los comicios generales y España bascula hacia la derecha",
-        "url": "https://www.valoraanalitik.com/espana-gira-a-la-derecha-el-pp-gana-las-elecciones-generales/",
-        "resumen": "Con el respaldo parlamentario de Vox, el PP alcanza una mayoría que podría poner fin al Gobierno de Pedro Sánchez, tras una participación histórica.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "España gira a la derecha: el PP gana las elecciones generales",
-        "capturado": "2026-11-29T19:38:30-05:00"
-      },
-      {
-        "titulo": "Por esta razón, clientes costeños afrontan peligro de apagones el 7 de diciembre",
-        "url": "https://www.valoraanalitik.com/usuarios-del-caribe-en-riesgo-de-cortes-de-energia-para-la-noche-de-velitas/",
-        "resumen": "Las deudas de Afinia con el mercado mayorista llevaron a XM a ejecutar una garantía cercana a $140.000 millones.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Usuarios del Caribe, en riesgo de cortes de energía para la Noche de Velitas: esta es la razón",
-        "capturado": "2026-11-29T19:38:30-05:00"
-      },
-      {
-        "titulo": "Centros de datos: la movida digital que hoy rebasa los capitales de hidrocarburos",
-        "url": "https://www.valoraanalitik.com/centros-de-datos-la-apuesta-tecnologica-que-ya-supera-las-inversiones-en-petroleo-y-gas/",
-        "resumen": "El auge de la inteligencia artificial y la computación en la nube impulsa la expansión de esta infraestructura, que también gana terreno en Colombia.",
-        "autor": "",
-        "subseccion": "Ultimas tecnologia",
-        "publicacion": "",
-        "titulo_fuente": "Centros de datos: la apuesta tecnológica que ya supera las inversiones en petróleo y gas",
-        "capturado": "2026-11-29T19:38:30-05:00"
-      },
-      {
-        "titulo": "Petición de títulos de Ecopetrol llegó a su punto más alto en un lustro",
-        "url": "https://www.valoraanalitik.com/demanda-por-bonos-de-ecopetrol-alcanzo-su-nivel-mas-alto-en-cinco-anos/",
-        "resumen": "La petrolera colocó US$2.000 millones en títulos de deuda, con órdenes 3,5 veces superiores a la oferta y participación de más de 235 inversionistas.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Demanda por bonos de Ecopetrol alcanzó su nivel más alto en cinco años",
-        "capturado": "2026-11-29T13:07:45-05:00"
-      },
-      {
-        "titulo": "Nivel hidrológico de noviembre reportó los aportes hídricos más bajos para ese mes desde 1982",
-        "url": "https://www.valoraanalitik.com/embalses-recibieron-en-noviembre-los-menores-aportes-de-agua-para-ese-mes-desde-1982/",
-        "resumen": "Según Minenergía, las lluvias aportaron menos de la mitad del volumen habitual y llevaron las reservas hídricas al 75,98 % de su capacidad.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Embalses recibieron en noviembre los menores aportes de agua para ese mes desde 1982",
-        "capturado": "2026-11-29T13:07:45-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Reconocida aerolínea modifica su imagen luego de 22 años y muestra su nuevo nombre y aeronaves",
+        "url": "https://www.valoraanalitik.com/una-de-las-aerolineas-mas-famosas-del-mundo-cambia-de-identidad-tras-22-anos-asi-cambiara-su-nombre-y-aviones/",
+        "resumen": "Tras más de dos décadas, el grupo detrás de una de las aerolíneas más reconocidas del mundo prepara una transformación que también llega a sus aviones.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Una de las aerolíneas más famosas del mundo cambia de identidad tras 22 años: así cambiará su nombre y aviones",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Grupo Argos, Eafit, EIA y CES otorgan becas universitarias en Antioquia mediante Generación A",
+        "url": "https://www.valoraanalitik.com/grupo-argos-eafit-eia-y-ces-entregaron-becas-de-pregrado-a-jovenes-de-antioquia-con-generacion-a/",
+        "resumen": "Los nuevos becarios provienen de Apartadó, Bello, El Carmen de Viboral, Girardota, Medellín, Santa Bárbara y Támesis.",
+        "autor": "",
+        "subseccion": "Grupo argos",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Argos, Eafit, EIA y CES entregaron becas de pregrado a jóvenes de Antioquia con Generación A",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Gustavo Gómez asume la presidencia ejecutiva de Riopaila Castilla tras ser CFO durante 8 años",
+        "url": "https://www.valoraanalitik.com/gustavo-gomez-presidente-riopaila-castilla/",
+        "resumen": "Gómez se ha desempeñado como gerente financiero y administrativo durante los últimos ocho años. Reemplazará en la posición a Pedro Cardona.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Gustavo Gómez es el nuevo presidente ejecutivo de Riopaila Castilla, luego de 8 años como su CFO",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
+      {
+        "titulo": "Grupo Trinity llega a Estados Unidos e inaugura el club de pádel y pickleball más grande de Texas",
+        "url": "https://www.valoraanalitik.com/grupo-trinity-estados-unidos-padel-texas/",
+        "resumen": "Con su llegada a EE. UU. el conglomerado colombiano suma un nuevo mercado a su portafolio que ya abarca España, Canadá y Costa Rica.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Trinity expande su operación a Estados Unidos y abre el club más grande de pádel y pickleball en Texas",
+        "capturado": "2026-12-04T12:21:27-05:00"
+      },
       {
         "titulo": "Créditos empresariales con garantía de finca raíz crecen y Key Capital registra más peticiones",
         "url": "https://www.valoraanalitik.com/financiamiento-empresas-key-capital/",
@@ -1165,46 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Gerente del Banco de la República revela qué hace falta para que las tasas vuelvan a bajar en Colombia",
         "capturado": "2026-11-27T21:53:53-05:00"
-      },
-      {
-        "titulo": "Alberto Mario Vergara es el nuevo presidente de Fiduprevisora",
-        "url": "https://www.valoraanalitik.com/fiduprevisora-tiene-nuevo-presidente-alberto-mario-vergara-asumira-la-direccion/",
-        "resumen": "El nombramiento se oficializó mediante decreto, en medio de la transición de la entidad tras el fin del contrato para administrar el Fomag.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Fiduprevisora tiene nuevo presidente: Alberto Mario Vergara asumirá la dirección",
-        "capturado": "2026-11-27T21:53:53-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella sellará en semanas pacto con EE. UU. para quitar aranceles y tratado con Japón",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-firmara-acuerdo-ee-uu-eliminar-aranceles-convenio-japon/",
-        "resumen": "Mauricio Gómez, ministro de Comercio, entregó detalles de las negociaciones comerciales que se vienen para Colombia.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Gobierno De la Espriella firmará en “próximas semanas” acuerdo con EE. UU. para eliminar aranceles y convenio comercial con Japón",
-        "capturado": "2026-11-27T21:53:53-05:00"
-      },
-      {
-        "titulo": "Es oficial: Andrés Puyo asume la presidencia del Banco Agrario",
-        "url": "https://www.valoraanalitik.com/andres-puyo-es-el-nuevo-presidente-del-banco-agrario/",
-        "resumen": "El directivo cuenta con más de 30 años de experiencia en el sector financiero, en especial en labores de gestión.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Confirmado: Andrés Puyo es el nuevo presidente del Banco Agrario",
-        "capturado": "2026-11-27T21:53:53-05:00"
-      },
-      {
-        "titulo": "Vicepresidente dice que decreto de licencia ambiental y consulta previa simultáneas saldrá pronto",
-        "url": "https://www.valoraanalitik.com/decreto-tramitar-consulta-previa-licencia-ambiental-a-la-par-salio-saldra-proximos-dias/",
-        "resumen": "José Manuel Restrepo destacó que la iniciativa busca destrabar grandes proyectos en Colombia.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Decreto para tramitar consulta previa y licencia ambiental a la par «ya salió o saldrá en próximos días»: Vicepresidente",
-        "capturado": "2026-11-27T15:11:26-05:00"
       }
     ]
   }
