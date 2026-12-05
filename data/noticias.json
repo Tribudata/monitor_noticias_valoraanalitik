@@ -1,9 +1,59 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-05T12:25:37-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-05T18:25:11-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Tributo nuevo a espectáculos en Colombia elevaría costo de las entradas",
+        "url": "https://www.valoraanalitik.com/conciertos-en-colombia-tendrian-nuevo-impuesto-asi-subiria-el-precio-de-las-boletas/",
+        "resumen": "Los conciertos en Colombia podrían enfrentar cambios que encarecerían la boletería. Voceros del sector entretenimiento expresaron su preocupación.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Conciertos en Colombia tendrían nuevo impuesto: así subiría el precio de las boletas",
+        "capturado": "2026-12-05T18:25:11-05:00"
+      },
+      {
+        "titulo": "Alza del diésel en Colombia: Gobierno De la Espriella contesta a protestas de transportadores",
+        "url": "https://www.valoraanalitik.com/precio-del-diesel-en-colombia-gobierno-de-la-espriella-responde-a-reclamos-de-camioneros/",
+        "resumen": "El gremio de camioneros rechaza los cambios en el precio del diésel que se discuten en el Congreso y piden al Gobierno de De la Espriella una negociación.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Precio del diésel en Colombia: Gobierno De la Espriella responde a reclamos de camioneros",
+        "capturado": "2026-12-05T18:25:11-05:00"
+      },
+      {
+        "titulo": "Comercio de carros híbridos y eléctricos en Colombia: red de concesionarios sugiere solución frente a IVA del 19 por ciento",
+        "url": "https://www.valoraanalitik.com/ventas-de-vehiculos-hibridos-y-electricos-en-colombia-concesionarios-proponen-alternativa-para-evitar-iva-del-19/",
+        "resumen": "El mercado de vehículos híbridos y eléctricos vive un auge en Colombia, pero una propuesta del Gobierno elevaría el precio de estos carros.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Ventas de vehículos híbridos y eléctricos en Colombia: concesionarios proponen alternativa para evitar IVA del 19 %",
+        "capturado": "2026-12-05T18:25:11-05:00"
+      },
+      {
+        "titulo": "Expansión económica de Colombia se desaceleraría y el BanRep conservaría los tipos estables todo el año",
+        "url": "https://www.valoraanalitik.com/crecimiento-economico-de-colombia-se-moderaria-y-el-banrep-mantendria-las-tasas-inalteradas-lo-que-queda-del-ano/",
+        "resumen": "Las tres principales mediciones del mercado discrepan en la trayectoria de la inflación para 2027 y la velocidad del PIB.",
+        "autor": "",
+        "subseccion": "Inflación",
+        "publicacion": "",
+        "titulo_fuente": "Crecimiento económico de Colombia se moderaría y el BanRep mantendría las tasas inalteradas lo que queda del año",
+        "capturado": "2026-12-05T18:25:11-05:00"
+      },
+      {
+        "titulo": "Colombia sella pacto para impulsar ventas externas de mipymes hacia México, Perú y Chile",
+        "url": "https://www.valoraanalitik.com/colombia-firma-acuerdo-para-facilitar-las-exportaciones-de-mipymes-a-chile-mexico-y-peru/",
+        "resumen": "El Gobierno de De la Espriella firmó un acuerdo para facilitar que las mipymes colombianas lleguen a nuevos mercados y amplíen sus exportaciones.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Colombia firma acuerdo para facilitar las exportaciones de mipymes a Chile, México y Perú",
+        "capturado": "2026-12-05T18:25:11-05:00"
+      },
       {
         "titulo": "Precio del SOAT para motos crecería en $250.000 o más por propuesta del Gobierno de De la Espriella",
         "url": "https://www.valoraanalitik.com/soat-para-motos-subiria-250-000-o-mas-con-reforma-del-gobierno-de-de-la-espriella-estos-serian-los-precios/",
@@ -553,59 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Se aplaza radicación de ponencia de reforma tributaria",
         "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Jorge Londoño de la Cuesta toma el mando temporal de Invamer tras anuncio de cambio directivo",
-        "url": "https://www.valoraanalitik.com/invamer-anuncia-relevo-en-su-gerencia-general-jorge-londono-de-la-cuesta-asume-como-encargado/",
-        "resumen": "El ejecutivo ya había sido gerente de Invamer durante 27 años y reemplaza a Martín Orozco.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Invamer anuncia relevo en su gerencia general: Jorge Londoño de la Cuesta asume como encargado",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "EPM proyecta alza del 26 % en su presupuesto a 2027 por 37,8 billones y prioriza obras de Hidroituango",
-        "url": "https://www.valoraanalitik.com/presupuesto-epm-crecera-2027-hidroituango/",
-        "resumen": "Solo en inversión se destinarán $13,5 billones en 2027; se enfocará en infraestructura, ampliar cobertura y transición energética",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Presupuesto de EPM crecerá 26 % a $37,8 billones en 2027; obras de Hidroituango priorizadas",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Nuevas exigencias para cobrar el SOAT entran en vigor hoy en el territorio colombiano",
-        "url": "https://www.valoraanalitik.com/soat-cambia-desde-hoy-en-colombia-estos-son-los-nuevos-requisitos-para-hacer-reclamaciones/",
-        "resumen": "Desde el 1 de diciembre, hay nuevos requisitos para reportar las reclamaciones del SOAT. Estos son los cambios en el trámite.",
-        "autor": "",
-        "subseccion": "Soat",
-        "publicacion": "",
-        "titulo_fuente": "SOAT cambia desde hoy en Colombia: estos son los nuevos requisitos para hacer reclamaciones",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Parex recibe cobertura de Grupo Cibest con previsión de alto incremento bursátil y de bombeo",
-        "url": "https://www.valoraanalitik.com/grupo-cibest-cobertura-parex-bolsa-colombia/",
-        "resumen": "Al inicio de este seguimiento, el precio objetivo planteado es de $65.660 por acción para 2027.",
-        "autor": "",
-        "subseccion": "Bolsa de valores",
-        "publicacion": "",
-        "titulo_fuente": "Grupo Cibest (Bancolombia) inicia cobertura sobre Parex: estima fuerte repunte en la acción y aumento de producción",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Avianca lidera como única aerolínea latina la flamante terminal 6 del aeropuerto JFK de Nueva York",
-        "url": "https://www.valoraanalitik.com/aeropuerto-jfk-de-nueva-york-abre-nueva-terminal-6-con-avianca-como-mayor-operador/",
-        "resumen": "El proyecto representó una inversión de US$ 4.200 millones. El desembarco de la aerolínea está previsto para inicios de 2027.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Aeropuerto JFK de Nueva York abre nueva terminal 6 con Avianca como mayor operador y única firma de América Latina",
-        "capturado": "2026-12-02T06:09:11-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Nuevo gravamen a espectáculos en Colombia elevaría costo de entradas",
+        "url": "https://www.valoraanalitik.com/conciertos-en-colombia-tendrian-nuevo-impuesto-asi-subiria-el-precio-de-las-boletas/",
+        "resumen": "Los conciertos en Colombia podrían enfrentar cambios que encarecerían la boletería. Voceros del sector entretenimiento expresaron su preocupación.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Conciertos en Colombia tendrían nuevo impuesto: así subiría el precio de las boletas",
+        "capturado": "2026-12-05T18:25:11-05:00"
+      },
+      {
+        "titulo": "Aspectos geopolíticos a seguir por compañías colombianas en 2027 y sus opciones",
+        "url": "https://www.valoraanalitik.com/factores-geopoliticos-que-deberan-vigilar-las-empresas-colombianas-en-2027-oportunidades-que-tiene-el-pais/",
+        "resumen": "En 2027, las decisiones comerciales y económicas estarán cada vez más influenciadas por la competencia entre las principales potencias.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Factores geopolíticos que deberán vigilar las empresas colombianas en 2027: oportunidades que tiene el país",
+        "capturado": "2026-12-05T18:25:11-05:00"
+      },
+      {
+        "titulo": "Colombia sella pacto para impulsar ventas externas de mipymes hacia Chile México y Perú",
+        "url": "https://www.valoraanalitik.com/colombia-firma-acuerdo-para-facilitar-las-exportaciones-de-mipymes-a-chile-mexico-y-peru/",
+        "resumen": "El Gobierno de De la Espriella firmó un acuerdo para facilitar que las mipymes colombianas lleguen a nuevos mercados y amplíen sus exportaciones.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Colombia firma acuerdo para facilitar las exportaciones de mipymes a Chile, México y Perú",
+        "capturado": "2026-12-05T18:25:11-05:00"
+      },
       {
         "titulo": "Primicia | La pizzería más destacada de Colombia entra al mercado de cerveza artesanal y alista locales",
         "url": "https://www.valoraanalitik.com/mejor-pizzeria-colombia-cerveza-pizzardi/",
@@ -1175,36 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Claro empresas lanza feria virtual gratuita para impulsar emprendimientos en Colombia durante fin de año",
         "capturado": "2026-11-29T19:38:30-05:00"
-      },
-      {
-        "titulo": "Centros de datos: el proyecto digital que ya rebasa los capitales en petróleo y gas",
-        "url": "https://www.valoraanalitik.com/centros-de-datos-la-apuesta-tecnologica-que-ya-supera-las-inversiones-en-petroleo-y-gas/",
-        "resumen": "El auge de la inteligencia artificial y la computación en la nube impulsa la expansión de esta infraestructura, que también gana terreno en Colombia.",
-        "autor": "",
-        "subseccion": "Ultimas tecnologia",
-        "publicacion": "",
-        "titulo_fuente": "Centros de datos: la apuesta tecnológica que ya supera las inversiones en petróleo y gas",
-        "capturado": "2026-11-29T19:38:30-05:00"
-      },
-      {
-        "titulo": "El apetito por los títulos valores de Ecopetrol llegó a su punto máximo en un lustro",
-        "url": "https://www.valoraanalitik.com/demanda-por-bonos-de-ecopetrol-alcanzo-su-nivel-mas-alto-en-cinco-anos/",
-        "resumen": "La petrolera colocó US$2.000 millones en títulos de deuda, con órdenes 3,5 veces superiores a la oferta y participación de más de 235 inversionistas.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Demanda por bonos de Ecopetrol alcanzó su nivel más alto en cinco años",
-        "capturado": "2026-11-29T13:07:45-05:00"
-      },
-      {
-        "titulo": "OXXO proyecta inaugurar un local cada cuarenta y ocho horas en Colombia con innovación",
-        "url": "https://www.valoraanalitik.com/oxxo-apuntaria-abrir-una-tienda-cada-dos-dias-en-colombia/",
-        "resumen": "OXXO busca acelerar el despliegue de la marca en distintas regiones del país.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "OXXO apuntaría abrir una tienda cada dos días en Colombia: Aplicaría nuevos servicios y más transformaciones",
-        "capturado": "2026-11-29T13:07:45-05:00"
       }
     ]
   }
