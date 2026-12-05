@@ -1,9 +1,99 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-04T12:21:27-05:00",
-  "nuevos_en_esta_corrida": 16,
+  "actualizado": "2026-12-04T19:03:57-05:00",
+  "nuevos_en_esta_corrida": 14,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Terpel comprará los activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
+        "url": "https://www.valoraanalitik.com/terpel-adquirira-activos-de-21-estaciones-de-servicio-de-almacenes-exito-en-colombia/",
+        "resumen": "La materialización del negocio de Terpel y Éxito está pendiente del cumplimiento de condiciones habituales en este tipo de operaciones.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Terpel adquirirá activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Reforma tributaria: así variarán gravámenes a empresas, cerveza y diésel; senadora anuncia demanda",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-asi-cambiarian-los-impuestos-a-empresas-cerveza-y-diesel-senadora-anuncia-demanda/",
+        "resumen": "Congresistas advierten impacto al bolsillo para los colombianos clase media y critican beneficios para empresas.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria: así cambiarían los impuestos a empresas, cerveza y diésel; senadora anuncia demanda",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "OCDE prevé que la economía mundial suba más del 3 %, pero en Colombia sea 2 % antes de bajar",
+        "url": "https://www.valoraanalitik.com/economia-global-creceria-por-encima-del-3-pero-en-colombia-llegaria-al-2-antes-de-descender-ocde/",
+        "resumen": "El organismo elevó sus proyecciones de crecimiento del Producto Interno Bruto (PIB) mundial al 3,2 % para 2026.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Economía global crecería por encima del 3 %, pero en Colombia llegaría al 2 % antes de descender: OCDE",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella alista decreto para que firmas paguen menor impuesto de renta en estos casos",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-prepara-decreto-para-que-empresas-puedan-pagar-menos-impuesto-de-renta/",
+        "resumen": "El borrador de decreto establece condiciones para que nuevas inversiones empresariales accedan a beneficios tributarios. Estos son los sectores y requisitos.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella prepara decreto para que empresas puedan pagar menos impuesto de renta en estos casos",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "¿Cómo se gravan CDT e inversiones tras aval a Ley de Rescate en primer debate? analistas opinan",
+        "url": "https://www.valoraanalitik.com/impuestos-cdt-inversiones-ley-de-rescate/",
+        "resumen": "Aunque en primer debate se eliminó un artículo que buscaban retirar los beneficios, otro sigue en el proyecto. Será discutido en las plenarias.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "¿Cómo quedan los impuestos a CDT e inversiones tras votación de Ley de Rescate en primer debate? expertos opinan",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Estudio inédito muestra cuántos empleados subieron su paga en 2026 en Colombia",
+        "url": "https://www.valoraanalitik.com/salario-de-los-colombianos-nuevo-estudio-revela-cuantos-trabajadores-mejoraron-ingresos-en-2026/",
+        "resumen": "Aumentos de salario, ascensos y primeros empleos hacen parte del estudio que también anticipa qué habilidades podrían abrir nuevas oportunidades en 2027.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Salario de los colombianos: nuevo estudio revela cuántos trabajadores mejoraron sus ingresos en 2026",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Deudas con ISA y Transelca causan embargo a Air-e por 260924 millones de pesos",
+        "url": "https://www.valoraanalitik.com/air-e-embargo-judicial-deudas-isa-transelca/",
+        "resumen": "La decisión significa que Air-e dejará de recibir una parte de los pagos que le hacen otras empresas del sector eléctrico por utilizar sus redes.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Air-e enfrenta embargo judicial de $260.924 millones por deudas con ISA y Transelca",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Dólar baja y termina la semana en 3500 pesos tras aval inicial a la reforma tributaria",
+        "url": "https://www.valoraanalitik.com/dolar-retrocede-y-cierra-la-semana-justo-en-3-500-tras-aprobacion-en-primer-debate-de-la-reforma-tributaria/",
+        "resumen": "En el balance semanal, la divisa estadounidense registró un avance de $12 frente al cierre del viernes anterior ($3.488).",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar retrocede y cierra la semana justo en $3.500 tras aprobación en primer debate de la reforma tributaria",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Verano Energy recibe inversión de Brookfield al cederle su control mayoritario",
+        "url": "https://www.valoraanalitik.com/brookfield-adquiere-participacion-mayoritaria-en-verano-energy-y-respaldara-inversiones-en-latinoamerica/",
+        "resumen": "La operación se produce en un contexto de crecimiento de la demanda eléctrica regional y de mayores necesidades de flexibilidad en los sistemas de energía.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Brookfield adquiere participación mayoritaria en Verano Energy y respaldará inversiones en Latinoamérica",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
       {
         "titulo": "Una célebre aerolínea global renueva su imagen tras 22 años y modifica su denominación y aeronaves",
         "url": "https://www.valoraanalitik.com/una-de-las-aerolineas-mas-famosas-del-mundo-cambia-de-identidad-tras-22-anos-asi-cambiara-su-nombre-y-aviones/",
@@ -513,99 +603,59 @@
         "publicacion": "",
         "titulo_fuente": "La cifra que podría hacer que el salario mínimo en Colombia crezca más de lo esperado",
         "capturado": "2026-12-01T07:02:29-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella definió si enajenará acciones de Ecopetrol e ISA usando la Ley Rescate",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-tomo-decision-definitiva-sobre-si-vendera-parte-de-ecopetrol-e-isa-con-la-ley-rescate/",
-        "resumen": "La propuesta de vender más participación del Estado en Ecopetrol e ISA fue dada a conocer por el Centro Democrático al gobierno De la Espriella",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella tomó decisión definitiva sobre si venderá parte de Ecopetrol e ISA con la Ley Rescate",
-        "capturado": "2026-12-01T07:02:29-05:00"
-      },
-      {
-        "titulo": "Relevante | Existiría pacto para reforma tributaria de Ley Rescate y el gobierno no tocaría estos tributos",
-        "url": "https://www.valoraanalitik.com/relevante-habria-acuerdo-para-la-reforma-tributaria-de-la-ley-rescate-estos-impuestos-no-los-tendria-en-cuenta-el-gobierno-de-la-espriella/",
-        "resumen": "Se espera que en las próximas horas se conozca la ponencia de la reforma tributaria que incluye la Ley Rescate",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Habría acuerdo para la reforma tributaria de la Ley Rescate: Estos impuestos no los tendría en cuenta el gobierno De la Espriella",
-        "capturado": "2026-12-01T07:02:29-05:00"
-      },
-      {
-        "titulo": "Alcaldía de Cali y Tiendas Ara respaldarán a 3000 hogares damnificados por el sismo en Colombia",
-        "url": "https://www.valoraanalitik.com/alcaldia-cali-ara-apoyo-terremoto-colombia/",
-        "resumen": "La alianza contempla $2.160 millones para entregar apoyos mensuales de $120.000 durante seis meses, redimibles en alimentos y productos de aseo.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Alcaldía de Cali y Tiendas Ara darán apoyo a 3.000 familias afectadas por el terremoto en Colombia",
-        "capturado": "2026-12-01T07:02:29-05:00"
-      },
-      {
-        "titulo": "Bolsa de Colombia lidera el alza regional a pesar del desplome registrado en noviembre",
-        "url": "https://www.valoraanalitik.com/bolsa-de-colombia-mas-crece-en-la-region/",
-        "resumen": "El mercado local se ha valorizado 16,98 % entre enero y noviembre, siendo la más destacada de América Latina y por encima de Wall Street.",
-        "autor": "",
-        "subseccion": "Bolsa de valores",
-        "publicacion": "",
-        "titulo_fuente": "Bolsa de Colombia es la que más crece en la región, pese a fuerte caída en noviembre",
-        "capturado": "2026-12-01T07:02:29-05:00"
-      },
-      {
-        "titulo": "Megaproyecto de ampliación del aeropuerto de Barranquilla prevé inversión por US$350 millones",
-        "url": "https://www.valoraanalitik.com/aeropuerto-de-barranquilla-tendria-inversion-de-us350-millones-con-megaproyecto-de-ampliacion-asi-quedaria-la-terminal/",
-        "resumen": "Nueva concesión del aeropuerto de Barranquilla proyecta US$350 millones y un centro de mantenimiento de aviones.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Aeropuerto de Barranquilla tendría inversión de US$350 millones con megaproyecto de ampliación: así quedaría la terminal",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "De La Espriella lidera hoy en Barranquilla negociaciones para destrabar reforma tributaria en el Congreso",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-asume-negociacion-para-destrabar-reforma-tributaria-en-el-congreso-habra-reunion-hoy-en-barranquilla/",
-        "resumen": "Sin mayores consensos concluyó la jornada de este lunes entre los viceministros de Hacienda y los ponentes del proyecto de ley de rescate económico.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "De La Espriella asume negociación para destrabar reforma tributaria en el Congreso: habrá reunión hoy en Barranquilla",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Nequi proyecta cerca de 30 millones de usuarios al finalizar 2026 y prepara nuevas inversiones para 2027",
-        "url": "https://www.valoraanalitik.com/nequi-cerrara-el-2026-con-casi-30-millones-de-usuarios-y-anuncia-mas-lanzamientos-e-inversion-para-2027/",
-        "resumen": "Nequi reporta cerca de 23 millones de usuarios que transaccionan al mes y apuesta por fortalecer el crédito y los pagos para negocios durante 2027.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Nequi cerrará el 2026 con casi 30 millones de usuarios y anuncia más lanzamientos e inversión para 2027",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Banco de la República ratifica en su Junta Directiva el objetivo inflacionario del 3 por ciento",
-        "url": "https://www.valoraanalitik.com/junta-directiva-del-banco-de-la-republica-reitera-la-meta-de-inflacion-del-3/",
-        "resumen": "La JDBR reitera la meta de inflación del 3 % como guía y objetivo de su política.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Junta Directiva del Banco de la República reitera la meta de inflación del 3 %",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Ejecutivo aclara que tributaria no impondrá gravamen a la renta a sueldos desde tres millones y medio",
-        "url": "https://www.valoraanalitik.com/gobierno-dice-que-no-se-cobrara-impuesto-de-renta-a-salarios-desde-los-35-millones-en-la-tributaria/",
-        "resumen": "La propuesta descartada planteaba que los trabajadores con ingresos superiores a $3,5 millones mensuales comenzaran a pagar el impuesto de renta.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno dice que no se cobrará impuesto de renta a salarios desde los $3,5 millones en la tributaria",
-        "capturado": "2026-11-30T18:13:56-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Terpel comprará activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
+        "url": "https://www.valoraanalitik.com/terpel-adquirira-activos-de-21-estaciones-de-servicio-de-almacenes-exito-en-colombia/",
+        "resumen": "La materialización del negocio de Terpel y Éxito está pendiente del cumplimiento de condiciones habituales en este tipo de operaciones.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Terpel adquirirá activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Reforma tributaria: así variarán tributos a empresas, cerveza y diésel; senadora anuncia demanda",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-asi-cambiarian-los-impuestos-a-empresas-cerveza-y-diesel-senadora-anuncia-demanda/",
+        "resumen": "Congresistas advierten impacto al bolsillo para los colombianos clase media y critican beneficios para empresas.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria: así cambiarían los impuestos a empresas, cerveza y diésel; senadora anuncia demanda",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Sueldo de los colombianos: nuevo estudio muestra cuántos empleados elevaron sus entradas en 2026",
+        "url": "https://www.valoraanalitik.com/salario-de-los-colombianos-nuevo-estudio-revela-cuantos-trabajadores-mejoraron-ingresos-en-2026/",
+        "resumen": "Aumentos de salario, ascensos y primeros empleos hacen parte del estudio que también anticipa qué habilidades podrían abrir nuevas oportunidades en 2027.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Salario de los colombianos: nuevo estudio revela cuántos trabajadores mejoraron sus ingresos en 2026",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Air-e sufre embargo judicial de $260.924 millones por pasivos con ISA y Transelca",
+        "url": "https://www.valoraanalitik.com/air-e-embargo-judicial-deudas-isa-transelca/",
+        "resumen": "La decisión significa que Air-e dejará de recibir una parte de los pagos que le hacen otras empresas del sector eléctrico por utilizar sus redes.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Air-e enfrenta embargo judicial de $260.924 millones por deudas con ISA y Transelca",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
+      {
+        "titulo": "Brookfield compra control mayoritario en Verano Energy y apoyará inversiones en Latinoamérica",
+        "url": "https://www.valoraanalitik.com/brookfield-adquiere-participacion-mayoritaria-en-verano-energy-y-respaldara-inversiones-en-latinoamerica/",
+        "resumen": "La operación se produce en un contexto de crecimiento de la demanda eléctrica regional y de mayores necesidades de flexibilidad en los sistemas de energía.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Brookfield adquiere participación mayoritaria en Verano Energy y respaldará inversiones en Latinoamérica",
+        "capturado": "2026-12-04T19:03:57-05:00"
+      },
       {
         "titulo": "Reconocida aerolínea modifica su imagen luego de 22 años y muestra su nuevo nombre y aeronaves",
         "url": "https://www.valoraanalitik.com/una-de-las-aerolineas-mas-famosas-del-mundo-cambia-de-identidad-tras-22-anos-asi-cambiara-su-nombre-y-aviones/",
@@ -1155,56 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Ticketmaster supera 2 millones de entradas y proyecta crecimiento de doble dígito en 2026",
         "capturado": "2026-11-28T14:47:57-05:00"
-      },
-      {
-        "titulo": "Exclusiva | Cinemark actualizará su fidelización en Colombia, modernizará cines y avizora planes para 2027",
-        "url": "https://www.valoraanalitik.com/cinemark-colombia-lealtad-planes-2027/",
-        "resumen": "Pablo Umaña, presidente en Colombia de Cinemark, reveló que no descartan nuevas aperturas, pero planteó un requisito clave para abrir más salas.",
-        "autor": "",
-        "subseccion": "Estilo de vida",
-        "publicacion": "",
-        "titulo_fuente": "Exclusiva | Cinemark renovará programas de lealtad en Colombia, remodelará salas y anticipa sus planes para 2027",
-        "capturado": "2026-11-28T14:47:57-05:00"
-      },
-      {
-        "titulo": "De la Espriella ordena estudios finales para el Tren del Caribe",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-realizar-estudios-definitivos-construir-tren-del-caribe/",
-        "resumen": "El presidente pidió llevar el megaproyecto a factibilidad y extenderlo a regiones en La Guajira e incluso conectarlo con el ferrocarril La Dorada – Chiriguaná.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Atención | De la Espriella ordena realizar estudios definitivos para construir el Tren del Caribe",
-        "capturado": "2026-11-27T21:53:53-05:00"
-      },
-      {
-        "titulo": "Gobierno planteará alargar plazos de concesiones en Plan de Desarrollo",
-        "url": "https://www.valoraanalitik.com/gobierno-propondra-en-plan-de-desarrollo-aumentar-plazos-de-concesiones-en-colombia/",
-        "resumen": "La propuesta también contempla elevar del 20 % al 50 % el tope de adiciones con recursos públicos para contratos de concesión vigentes.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno propondrá en Plan de Desarrollo aumentar plazos de concesiones en Colombia",
-        "capturado": "2026-11-27T21:53:53-05:00"
-      },
-      {
-        "titulo": "Corte apoya a Canacol y rechaza apelación en su reestructuración",
-        "url": "https://www.valoraanalitik.com/corte-favorece-canacol-reestructuracion-canada/",
-        "resumen": "Con la decisión del tribunal canadiense, parte del proceso queda en manos de la Superintendencia de Sociedades.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Corte favorece a Canacol en medio de reestructuración; niegan apelación a empresas colombianas",
-        "capturado": "2026-11-27T21:53:53-05:00"
-      },
-      {
-        "titulo": "Gerente del Banco de la República indica requisitos para bajar tasas",
-        "url": "https://www.valoraanalitik.com/gerente-del-banco-de-la-republica-revela-que-hace-falta-para-que-las-tasas-vuelvan-a-bajar-en-colombia/",
-        "resumen": "Itaú Colombia realizó en Bogotá la séptima edición de Macrovision Itaú, un espacio para el análisis de las perspectivas económicas del país y la región.",
-        "autor": "",
-        "subseccion": "Bancarias",
-        "publicacion": "",
-        "titulo_fuente": "Gerente del Banco de la República revela qué hace falta para que las tasas vuelvan a bajar en Colombia",
-        "capturado": "2026-11-27T21:53:53-05:00"
       }
     ]
   }
