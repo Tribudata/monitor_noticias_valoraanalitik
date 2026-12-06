@@ -1,9 +1,89 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-06T08:50:54-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-06T16:42:20-05:00",
+  "nuevos_en_esta_corrida": 12,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Sucroal avisa que la entrada de ácido cítrico de China amenaza su funcionamiento en el país",
+        "url": "https://www.valoraanalitik.com/sucroal-advierte-que-importaciones-de-acido-citrico-chino-ponen-en-riesgo-su-operacion-en-colombia/",
+        "resumen": "La compañía, único productor nacional de este insumo, alerta sobre un posible cierre ante la competencia de productos importados desde China.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Sucroal advierte que importaciones de ácido cítrico chino ponen en riesgo su operación en Colombia",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Emisor informa sobre la subida ideal del salario mínimo y la fecha de baja en tasas",
+        "url": "https://www.valoraanalitik.com/banco-de-la-republica-se-destapa-revela-de-cuanto-debe-ser-el-aumento-del-salario-minimo-y-cuando-bajarian-las-tasas-de-interes/",
+        "resumen": "Leonardo Villar explicó qué criterios deberían orientar el aumento del mínimo y bajo qué condiciones el Banco de la República reduciría las tasas de interés.",
+        "autor": "",
+        "subseccion": "Banco de la republica",
+        "publicacion": "",
+        "titulo_fuente": "Banco de la República se destapa: revela de cuánto debe ser el aumento del salario mínimo y cuándo bajarían las tasas de interés",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Cámaras de comercio se preparan para renovar juntas con más de mil quinientos candidatos",
+        "url": "https://www.valoraanalitik.com/camaras-de-comercio-elegiran-juntas/",
+        "resumen": "La SuperSociedades ha aplazado 12 votaciones, incluida la Cámara de Comercio de Bogotá, que registra irregularidades en el censo.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Cámaras de comercio se alistan para elegir sus juntas directivas; hay más de 1.500 aspirantes",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Tesla baja precios en Colombia y dueños sufren desvalorización de hasta el 15 por ciento",
+        "url": "https://www.valoraanalitik.com/tesla-rebaja-el-precio-de-sus-carros-en-colombia-y-propietarios-enfrentan-perdida-de-valor-de-hasta-15-esto-quedaron-valiendo/",
+        "resumen": "Tesla acelera sus ventas en Colombia, pero los bonos de diciembre y los descuentos a modelos 2026 están presionando el valor de sus carros.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Tesla rebaja el precio de sus carros en Colombia y propietarios enfrentan pérdida de valor de hasta 15 %: esto quedaron valiendo",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Reforma pensional transforma fondos privados y Skandia anticipa el futuro de inversiones",
+        "url": "https://www.valoraanalitik.com/reforma-pensional-cambia-el-negocio-de-los-fondos-privados-presidente-de-skandia-revela-panorama/",
+        "resumen": "En diálogo con Valora Analitik, Santiago García, presidente de Skandia, explica los impactos de la reforma pensional y qué pasará con el ahorro e inversiones.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Reforma pensional cambia el negocio de los fondos privados: presidente de Skandia revela qué viene para las inversiones en 2027",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Choque fuerte entre Gobierno De la Espriella y congresistas por alza del diésel y subsidio al ACPM",
+        "url": "https://www.valoraanalitik.com/subsidio-al-acpm-duro-choque-entre-gobierno-de-la-espriella-y-congresistas-por-posible-incremento-al-precio-del-diesel/",
+        "resumen": "El posible aumento del diésel por cambios al subsidio del ACPM desató un choque entre la ministra Elsa Noguera y congresistas por el origen de la decisión.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Subsidio al ACPM: Duro choque entre Gobierno De la Espriella y congresistas por posible incremento al precio del diésel",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Gabriel Oliva, CEO de Avianca, ratifica inversiones y plan de crecimiento al cumplir la aerolínea 107 años",
+        "url": "https://www.valoraanalitik.com/avianca-entrevista-gabriel-oliva-ceo-plan-inversiones-crecimiento/",
+        "resumen": "En exclusiva con Valora Analitik, el CEO de Avianca analiza los desafíos de infraestructura aeroportuaria que enfrenta Colombia y los próximos pasos que darán.",
+        "autor": "",
+        "subseccion": "Aerolineas colombia",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Avianca cumple 107 años de historia: Gabriel Oliva, CEO de la aerolínea, reafirma inversiones y fuerte plan de crecimiento",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Analistas prevén un ajuste fiscal menor y que la reforma tributaria llegará debilitada a plenarias",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-llegara-debilitada-a-las-plenarias-analistas-estiman-un-ajuste-fiscal-menor-al-previsto/",
+        "resumen": "El Banco de Bogotá estima que la senda de ajuste fiscal dentro de cuatro años alcanzaría el 3,4 % del PIB según el texto aprobado en primer debate.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria llegará debilitada a las plenarias: analistas estiman un ajuste fiscal menor al previsto",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
       {
         "titulo": "Tributo nuevo a espectáculos en Colombia elevaría costo de las entradas",
         "url": "https://www.valoraanalitik.com/conciertos-en-colombia-tendrian-nuevo-impuesto-asi-subiria-el-precio-de-las-boletas/",
@@ -523,89 +603,49 @@
         "publicacion": "",
         "titulo_fuente": "Aerolínea JetSMART prepara fuerte expansión en Colombia: invertirá US$1.500 millones y tendrá más aviones",
         "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Gravamen a remesas: la iniciativa incluida en el texto para primer debate del tributario",
-        "url": "https://www.valoraanalitik.com/impuesto-a-remesas-del-exterior-propuesta-quedo-ponencia-reforma-tributaria/",
-        "resumen": "El gravamen se aplicaría sin afectar «el mínimo vital de los hogares receptores», según detalla el articulado.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Impuesto a remesas: la propuesta que quedó en ponencia de primer debate de la reforma tributaria",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Nutresa, controlada por Gilinski, robustece su división de helados e irá por los conos Gustto",
-        "url": "https://www.valoraanalitik.com/nutresa-gilinski-fortalece-segmento-helados/",
-        "resumen": "Nutresa creó en septiembre la empresa Meals Conux, encargada de la elaboración y comercialización de conos para helados.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Nutresa, de Gilinski, fortalece su segmento de helados; va por el negocio de conos de la marca Gustto",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria: ponencia retira IVA a combustibles y aprueba plan para eximirlo a vulnerables",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-combustibles-librados-de-iva-y-luz-verde-al-plan-piloto-iva-cero/",
-        "resumen": "El texto fue radicado este miércoles ante el Congreso y comenzará a discutirse mañana en las comisiones económicas.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria: ponencia deja sin IVA a combustibles y da luz verde a piloto para no cobrar este impuesto a población vulnerable",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "El costo de vida en el país a noviembre subiría a niveles máximos de julio de 2024",
-        "url": "https://www.valoraanalitik.com/inflacion-en-colombia-a-noviembre-habria-escalado-a-maximos-de-julio-del-2024/",
-        "resumen": "La inflación en Colombia definitivamente no empezará a desacelerarse sino hasta bien entrado el 2027",
-        "autor": "",
-        "subseccion": "Inflación",
-        "publicacion": "",
-        "titulo_fuente": "Inflación en Colombia a noviembre habría escalado a máximos de julio del 2024",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Eduardo Arenas asumirá la presidencia de Avianca Cargo y Diogo Elias será CCO en GOL",
-        "url": "https://www.valoraanalitik.com/eduardo-arenas-nuevo-presidente-de-avianca-cargo-diogo-elias-cco-de-gol/",
-        "resumen": "La compañía anunció cambios en Avianca Cargo, así como en directivos de la ‘holding’ Grupo Abra.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Eduardo Arenas será el nuevo presidente de Avianca Cargo y Diogo Elias pasará a ser CCO de la aerolínea GOL",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Subir a 40 por ciento la renta corporativa pondría en peligro la inversión y empleo: ANDI",
-        "url": "https://www.valoraanalitik.com/aumentar-impuesto-de-renta-a-empresas-generaria-riesgo-inversion-empleo/",
-        "resumen": "La presidenta del gremio, Luz Stella Murgas, aseguró que una medida de este tipo podría generar que firmas se vayan del país como ha sucedido en el pasado.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Aumentar a 40 % el impuesto de renta a empresas generaría riesgo para la inversión y el empleo: ANDI",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Fallece el emblemático inversionista Warren Buffett a los 96 años de edad",
-        "url": "https://www.valoraanalitik.com/atencion-fallece-el-legendario-inversionista-warren-buffett-a-los-96-anos/",
-        "resumen": "La Junta Directiva y el equipo de liderazgo de la compañía expresaron sus condolencias a toda la familia Buffett.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Fallece el legendario inversionista Warren Buffett a los 96 años",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Aplazan la presentación de la ponencia del proyecto de tributaria",
-        "url": "https://www.valoraanalitik.com/se-aplaza-radicacion-de-ponencia-de-reforma-tributaria/",
-        "resumen": "Mañana la prioridad será la aprobación del presupuesto bienal de regalías, por lo que no se debatirá la reforma tributaria.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Se aplaza radicación de ponencia de reforma tributaria",
-        "capturado": "2026-12-02T06:09:11-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Sucroal avisa que la entrada de ácido cítrico de China amenaza su funcionamiento en el país",
+        "url": "https://www.valoraanalitik.com/sucroal-advierte-que-importaciones-de-acido-citrico-chino-ponen-en-riesgo-su-operacion-en-colombia/",
+        "resumen": "La compañía, único productor nacional de este insumo, alerta sobre un posible cierre ante la competencia de productos importados desde China.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Sucroal advierte que importaciones de ácido cítrico chino ponen en riesgo su operación en Colombia",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Cámaras de comercio se preparan para renovar juntas con más de mil quinientos candidatos",
+        "url": "https://www.valoraanalitik.com/camaras-de-comercio-elegiran-juntas/",
+        "resumen": "La SuperSociedades ha aplazado 12 votaciones, incluida la Cámara de Comercio de Bogotá, que registra irregularidades en el censo.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Cámaras de comercio se alistan para elegir sus juntas directivas; hay más de 1.500 aspirantes",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Reforma pensional transforma fondos privados: Skandia detalla el futuro de inversiones para 2027",
+        "url": "https://www.valoraanalitik.com/reforma-pensional-cambia-el-negocio-de-los-fondos-privados-presidente-de-skandia-revela-panorama/",
+        "resumen": "En diálogo con Valora Analitik, Santiago García, presidente de Skandia, explica los impactos de la reforma pensional y qué pasará con el ahorro e inversiones.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Reforma pensional cambia el negocio de los fondos privados: presidente de Skandia revela qué viene para las inversiones en 2027",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
+      {
+        "titulo": "Entrevista: Avianca llega a 107 años y Gabriel Oliva confirma inversiones y plan de expansión",
+        "url": "https://www.valoraanalitik.com/avianca-entrevista-gabriel-oliva-ceo-plan-inversiones-crecimiento/",
+        "resumen": "En exclusiva con Valora Analitik, el CEO de Avianca analiza los desafíos de infraestructura aeroportuaria que enfrenta Colombia y los próximos pasos que darán.",
+        "autor": "",
+        "subseccion": "Aerolineas colombia",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Avianca cumple 107 años de historia: Gabriel Oliva, CEO de la aerolínea, reafirma inversiones y fuerte plan de crecimiento",
+        "capturado": "2026-12-06T16:42:20-05:00"
+      },
       {
         "titulo": "Nuevo gravamen a espectáculos en Colombia elevaría costo de entradas",
         "url": "https://www.valoraanalitik.com/conciertos-en-colombia-tendrian-nuevo-impuesto-asi-subiria-el-precio-de-las-boletas/",
@@ -1165,46 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "GHL trae el primer AC Hotels a Cartagena: marca de diseño sofisticado de Marriott",
         "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Internet fijo de estratos 1, 2 y 3 continuaría sin IVA por modificaciones a la ley",
-        "url": "https://www.valoraanalitik.com/internet-fijo-de-estratos-1-2-y-3-seguiria-exento-de-iva-tras-cambios-al-proyecto-de-ley-de-rescate/",
-        "resumen": "Las propuestas se conocen en medio de los cuestionamientos a los nuevos gravámenes que contempla el proyecto de Ley de Rescate Económico.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Internet fijo de estratos 1, 2 y 3 seguiría exento de IVA tras cambios al proyecto de Ley de Rescate",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "UBS aconseja rentar liquidez ante la inestabilidad y señala mercados recomendados",
-        "url": "https://www.valoraanalitik.com/ubs-sugiere-rentar-la-liquidez-pese-a-la-volatilidad/",
-        "resumen": "El jefe de la Oficina de Inversiones de UBS plantea que, aunque el instinto sea refugiarse en efectivo, quedarse en caja puede salir caro.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "UBS sugiere rentar la liquidez pese a la volatilidad: estos son los mercados que recomienda",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "ChocoShow 2026 integra a cultivadores de cacao de regiones impactadas por la violencia",
-        "url": "https://www.valoraanalitik.com/chocoshow-2026-abre-espacio-a-productores-de-cacao-de-zonas-afectadas-por-el-conflicto/",
-        "resumen": "Las organizaciones provienen de municipios PDET y ZOMAC y buscan abrir mercado para sus productos con el acompañamiento del Gobierno.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "ChocoShow 2026 abre espacio a productores de cacao de zonas afectadas por el conflicto",
-        "capturado": "2026-11-29T19:38:30-05:00"
-      },
-      {
-        "titulo": "Claro empresas presenta feria virtual sin costo para avivar negocios colombianos en diciembre",
-        "url": "https://www.valoraanalitik.com/claro-empresas-lanza-feria-virtual-gratuita-para-impulsar-emprendimientos-en-colombia-durante-fin-de-ano/",
-        "resumen": "La convocatoria estará abierta del 25 de noviembre al 15 de diciembre para emprendimientos y negocios de diferentes sectores a nivel nacional.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Claro empresas lanza feria virtual gratuita para impulsar emprendimientos en Colombia durante fin de año",
-        "capturado": "2026-11-29T19:38:30-05:00"
       }
     ]
   }
