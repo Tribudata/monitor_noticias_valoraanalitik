@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-06T22:11:20-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-07T09:02:59-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Ganancias de nuam hasta septiembre superaron las de todo 2025 y mostró progresos en unificación bursátil",
+        "url": "https://www.valoraanalitik.com/utilidad-nuam-septiembre-avance-integracion/",
+        "resumen": "La holding que agrupa las bolsas de Colombia, Chile y Perú registró un aumento de 22 % en sus ingresos a septiembre. Capitalización también subió.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Utilidad de nuam a septiembre superó la reportada en todo 2025; reveló avances en integración de los mercados",
+        "capturado": "2026-12-07T09:02:59-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio inicia en descenso sin llegar a $3.500 esperando indicador de precios en Colombia",
+        "url": "https://www.valoraanalitik.com/dolar-abre-a-la-baja-y-no-alcanza-los-3-500-a-la-espera-del-dato-de-inflacion-en-colombia/",
+        "resumen": "La jornada estará marcada por la expectativa por la divulgación del dato de inflación en Colombia para noviembre esta tarde.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar abre a la baja y no alcanza los $3.500, a la espera del dato de inflación en Colombia",
+        "capturado": "2026-12-07T09:02:59-05:00"
+      },
+      {
+        "titulo": "Plantean examinar vigencia o transformar Procuraduría y Contraloría para salvavidas fiscal en Colombia",
+        "url": "https://www.valoraanalitik.com/proponen-revisar-continuidad-o-reformar-la-procuraduria-y-contraloria-como-medida-de-rescate-fiscal-en-colombia/",
+        "resumen": "El rescate económico en Colombia tiene en cuenta también una serie de medidas sobre nuevos impuestos",
+        "autor": "",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "",
+        "titulo_fuente": "Proponen revisar continuidad o reformar la Procuraduría y Contraloría como medida de rescate fiscal en Colombia",
+        "capturado": "2026-12-07T09:02:59-05:00"
+      },
+      {
+        "titulo": "Alcalde Galán solicita a centros comerciales capitalinos apagar luces navideñas previo a las 22 horas",
+        "url": "https://www.valoraanalitik.com/galan-pide-a-centros-comerciales-de-bogota-apagar-alumbrados-navidenos-antes-de-las-1000-p-m/",
+        "resumen": "El alcalde solicitó reducir el consumo de electricidad en comercios, oficinas y hogares para evitar el riesgo de racionamiento.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Galán pide a centros comerciales de Bogotá apagar alumbrados navideños antes de las 10:00 p. m.",
+        "capturado": "2026-12-07T09:02:59-05:00"
+      },
+      {
+        "titulo": "Premercado | Mercados arrancan semana prudentes: Asia cae, Europa mixta y crudo al alza",
+        "url": "https://www.valoraanalitik.com/premercado-bolsas-inician-semana-con-cautela-asia-retrocede-europa-opera-mixta-y-petroleo-sube/",
+        "resumen": "Los futuros de Wall Street muestran movimientos cercanos a la estabilidad, aunque con relativamente más débiles en tecnología.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Bolsas inician semana con cautela: Asia retrocede, Europa opera mixta y petróleo sube",
+        "capturado": "2026-12-07T09:02:59-05:00"
+      },
+      {
+        "titulo": "En qué consiste la propuesta gubernamental De la Espriella sobre un nuevo salario para trabajadores colombianos",
+        "url": "https://www.valoraanalitik.com/de-que-se-trata-el-nuevo-salario-que-propone-el-gobierno-de-la-espriella-para-millones-de-trabajadores-en-colombia/",
+        "resumen": "Los trabajadores en Colombia piden tener en cuenta variables extra como necesidades más que básicas dentro del salario mínimo",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "¿De qué se trata el nuevo salario que propone el gobierno De la Espriella para millones de trabajadores en Colombia?",
+        "capturado": "2026-12-07T09:02:59-05:00"
+      },
+      {
+        "titulo": "Habrá un incremento final de tasas de interés en el país por parte del Banco de la República",
+        "url": "https://www.valoraanalitik.com/se-viene-una-ultima-subida-de-las-tasas-de-interes-en-colombia-esto-haria-el-banco-de-la-republica/",
+        "resumen": "El movimiento de las tasas de interés en Colombia dependerá sustancialmente de lo que pase con la inflación",
+        "autor": "",
+        "subseccion": "Tasas de interes en colombia",
+        "publicacion": "",
+        "titulo_fuente": "¿Se viene una última subida de las tasas de interés en Colombia?: Esto haría el Banco de la República",
+        "capturado": "2026-12-07T09:02:59-05:00"
+      },
       {
         "titulo": "Sucroal avisa que la entrada de ácido cítrico de China amenaza su funcionamiento en el país",
         "url": "https://www.valoraanalitik.com/sucroal-advierte-que-importaciones-de-acido-citrico-chino-ponen-en-riesgo-su-operacion-en-colombia/",
@@ -533,79 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Premercado | Bitcoin se desploma ante temores por subida de tasas: Nvidia cae y Europa espera datos económicos",
         "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Exclusivo | Se aplaza la Milagro Week en Madrid; De la Espriella dialogó con empresarios para fomentar inversión",
-        "url": "https://www.valoraanalitik.com/milagro-week-en-europa-cambia-de-fecha/",
-        "resumen": "El Gobierno definió en Armenia cuándo se realizará la edición europea del encuentro, que seguirá el formato de Nueva York.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Exclusivo | Milagro Week en Madrid cambia de fecha; De la Espriella se reunió con empresarios para promover inversión",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Ecopetrol resalta el efecto del nuevo decreto de licencia ambiental sobre Sirius, KGG y Pisingo",
-        "url": "https://www.valoraanalitik.com/ecopetrol-celebra-licencias-ambientales/",
-        "resumen": "Ecopetrol celebró el Decreto 1851 de 2026, que permite adelantar en paralelo la evaluación ambiental y la consulta previa de proyectos como Sirius.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Ecopetrol destaca el impacto del nuevo decreto de licenciamiento ambiental en Sirius, KGG y Pisingo",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "María Lucía Fernández Malú sale de Caracol Televisión luego de casi treinta años en el informativo",
-        "url": "https://www.valoraanalitik.com/maria-lucia-fernandez-deja-caracol/",
-        "resumen": "Con su jubilación, María Lucía Fernández cierra una etapa en la televisión colombiana.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "María Lucía Fernández (Malú) deja Caracol Televisión tras casi tres décadas en el noticiero",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Modificación fiscal sugiere disminuir los límites para declarar y tributar renta",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-propone-bajar-los-topes-para-declarar-y-pagar-el-impuesto-de-renta/",
-        "resumen": "A partir de $37,7 millones (720 UVT) los contribuyentes deberían empezar a declarar con una tarifa del 0 %.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria propone bajar los topes para declarar y pagar el impuesto de renta",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Amarilo sumará 3.380 casas y fondos para el POT en la recuperación de Pereira y Dosquebradas",
-        "url": "https://www.valoraanalitik.com/amarilo-aportara-a-la-reconstruccion-de-pereira-y-dosquebradas-con-3-380-viviendas-y-recursos-para-nuevo-pot/",
-        "resumen": "El empresario insistió en que el proceso debe involucrar a todos los actores del sector público y privado.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Amarilo aportará a la reconstrucción de Pereira y Dosquebradas con 3.380 viviendas y recursos para nuevo POT",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Marca de fragancias finas antioqueña llega a ocho países y planea inauguraciones en el exterior",
-        "url": "https://www.valoraanalitik.com/perfumeria-de-lujo-de-medellin-conquista-ocho-mercados-internacionales-y-prepara-aperturas-en-varios-paises/",
-        "resumen": "La perfumería nacida en Medellín vendió más de 29.000 perfumes fuera de Colombia en su primer año y alista su llegada a nuevos destinos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Perfumería de lujo de Medellín conquista ocho mercados internacionales y prepara aperturas en varios países",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "JetSMART alista gran crecimiento local: inyectará US$1.500 millones y sumará aeronaves",
-        "url": "https://www.valoraanalitik.com/aerolinea-jetsmart-prepara-fuerte-expansion-en-colombia-invertira-us1-500-millones-y-tendra-mas-aviones/",
-        "resumen": "JetSMART ampliará su operación en Colombia con nuevas aeronaves, más rutas y una mayor oferta de sillas. Este es su plan de crecimiento a 2030.",
-        "autor": "",
-        "subseccion": "Aerolineas colombia",
-        "publicacion": "",
-        "titulo_fuente": "Aerolínea JetSMART prepara fuerte expansión en Colombia: invertirá US$1.500 millones y tendrá más aviones",
-        "capturado": "2026-12-03T08:43:24-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Galán solicita a los centros comerciales bogotanos apagar luces de navidad antes de las 10:00 p. m.",
+        "url": "https://www.valoraanalitik.com/galan-pide-a-centros-comerciales-de-bogota-apagar-alumbrados-navidenos-antes-de-las-1000-p-m/",
+        "resumen": "El alcalde solicitó reducir el consumo de electricidad en comercios, oficinas y hogares para evitar el riesgo de racionamiento.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Galán pide a centros comerciales de Bogotá apagar alumbrados navideños antes de las 10:00 p. m.",
+        "capturado": "2026-12-07T09:02:59-05:00"
+      },
       {
         "titulo": "Desde 12000 pesos operan nuevas opciones de citas médicas en Colombia",
         "url": "https://www.valoraanalitik.com/nueva-alternativa-de-consultas-medicas-en-colombia-ofrece-tarifas-desde-12-000/",
@@ -1194,16 +1204,6 @@
         "subseccion": "",
         "publicacion": "",
         "titulo_fuente": "Cierre contable 2026: estos son los aspectos que deben revisar las empresas en Colombia",
-        "capturado": "2026-12-01T07:02:29-05:00"
-      },
-      {
-        "titulo": "Alcaldía de Cali y Tiendas Ara apoyarán a tres mil familias afectadas por el terremoto en Colombia",
-        "url": "https://www.valoraanalitik.com/alcaldia-cali-ara-apoyo-terremoto-colombia/",
-        "resumen": "La alianza contempla $2.160 millones para entregar apoyos mensuales de $120.000 durante seis meses, redimibles en alimentos y productos de aseo.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Alcaldía de Cali y Tiendas Ara darán apoyo a 3.000 familias afectadas por el terremoto en Colombia",
         "capturado": "2026-12-01T07:02:29-05:00"
       }
     ]
