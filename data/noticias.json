@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-06T16:42:20-05:00",
-  "nuevos_en_esta_corrida": 12,
+  "actualizado": "2026-12-06T22:11:20-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Destacadas": [
       {
@@ -607,6 +607,36 @@
     ],
     "Empresariales": [
       {
+        "titulo": "Desde 12000 pesos operan nuevas opciones de citas médicas en Colombia",
+        "url": "https://www.valoraanalitik.com/nueva-alternativa-de-consultas-medicas-en-colombia-ofrece-tarifas-desde-12-000/",
+        "resumen": "El servicio combina suscripción mensual, consultas presenciales y telemedicina. Ya cuenta con 50.000 suscriptores y atención en Bogotá y municipios cercanos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Nueva alternativa de consultas médicas en Colombia ofrece tarifas desde $12.000",
+        "capturado": "2026-12-06T22:11:20-05:00"
+      },
+      {
+        "titulo": "Misión en Chile impulsa la expansión internacional de Fixit Group",
+        "url": "https://www.valoraanalitik.com/fixit-group-fortalece-su-proyeccion-internacional-con-mision-empresarial-en-chile/",
+        "resumen": "La experiencia permitió a la compañía acercarse a referentes de diferentes sectores e identificar oportunidades para llevar sus soluciones a nuevos mercados.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Fixit Group fortalece su proyección internacional con misión empresarial en Chile",
+        "capturado": "2026-12-06T22:11:20-05:00"
+      },
+      {
+        "titulo": "Biomig facilitará vuelos internacionales de fin de año en terminal de Cartagena",
+        "url": "https://www.valoraanalitik.com/viajeros-podran-agilizar-sus-vuelos-internacionales-de-fin-de-ano-en-el-aeropuerto-de-cartagena-con-biomig/",
+        "resumen": "El sistema está habilitado para ciudadanos colombianos desde los 12 años, siempre que cuenten con pasaporte vigente.",
+        "autor": "",
+        "subseccion": "Turismo",
+        "publicacion": "",
+        "titulo_fuente": "Viajeros podrán agilizar sus vuelos internacionales de fin de año en el aeropuerto de Cartagena con Biomig",
+        "capturado": "2026-12-06T22:11:20-05:00"
+      },
+      {
         "titulo": "Sucroal avisa que la entrada de ácido cítrico de China amenaza su funcionamiento en el país",
         "url": "https://www.valoraanalitik.com/sucroal-advierte-que-importaciones-de-acido-citrico-chino-ponen-en-riesgo-su-operacion-en-colombia/",
         "resumen": "La compañía, único productor nacional de este insumo, alerta sobre un posible cierre ante la competencia de productos importados desde China.",
@@ -1175,36 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Alcaldía de Cali y Tiendas Ara darán apoyo a 3.000 familias afectadas por el terremoto en Colombia",
         "capturado": "2026-12-01T07:02:29-05:00"
-      },
-      {
-        "titulo": "Changan Universe vendió 1.220 carros y finalizó el Salón del Automóvil",
-        "url": "https://www.valoraanalitik.com/changan-universe-cerro-el-salon-del-automovil-con-1-220-vehiculos-vendidos/",
-        "resumen": "AVATR, Deepal, NEVO y Changan convirtieron su participación en cuatro territorios que conectaron producto, tecnología, diseño y estilos de vida.",
-        "autor": "",
-        "subseccion": "Vehiculos motores",
-        "publicacion": "",
-        "titulo_fuente": "De exhibir carros a crear experiencias: Changan Universe cerró el Salón del Automóvil con 1.220 vehículos vendidos",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "Nequi proyecta 30 millones de usuarios al terminar 2026 y alista inversión para 2027",
-        "url": "https://www.valoraanalitik.com/nequi-cerrara-el-2026-con-casi-30-millones-de-usuarios-y-anuncia-mas-lanzamientos-e-inversion-para-2027/",
-        "resumen": "Nequi reporta cerca de 23 millones de usuarios que transaccionan al mes y apuesta por fortalecer el crédito y los pagos para negocios durante 2027.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Nequi cerrará el 2026 con casi 30 millones de usuarios y anuncia más lanzamientos e inversión para 2027",
-        "capturado": "2026-11-30T18:13:56-05:00"
-      },
-      {
-        "titulo": "GHL introduce el primer AC Hotels a Cartagena, marca de diseño de Marriott",
-        "url": "https://www.valoraanalitik.com/ghl-trae-el-primer-ac-hotels-a-cartagena/",
-        "resumen": "El hotel cuenta con 140 habitaciones, acceso a playa, piscina y gimnasio.",
-        "autor": "",
-        "subseccion": "Turismo",
-        "publicacion": "",
-        "titulo_fuente": "GHL trae el primer AC Hotels a Cartagena: marca de diseño sofisticado de Marriott",
-        "capturado": "2026-11-30T18:13:56-05:00"
       }
     ]
   }
