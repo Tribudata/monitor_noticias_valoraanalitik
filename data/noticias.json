@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-07T22:43:16-05:00",
-  "nuevos_en_esta_corrida": 22,
+  "actualizado": "2026-12-08T10:18:45-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Exmandatario Uribe propone evitar modificar cotizaciones sanitarias de gran cantidad de empleados en reforma",
+        "url": "https://www.valoraanalitik.com/uribe-propone-cambios-a-los-aportes-a-salud-de-de-la-espriella-asi-quedaria-el-nuevo-esquema-segun-salario/",
+        "resumen": "El salario de los trabajadores en Colombia determinaría cuánto pagarían por salud. La propuesta de Uribe podría beneficiar a la gran mayoría de ciudadanos.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Expresidente Uribe lanza propuesta para no tocar aportes a salud de millones de trabajadores con la tributaria",
+        "capturado": "2026-12-08T10:18:45-05:00"
+      },
+      {
+        "titulo": "El dilema de los pasivos estatales en el país: entre la necesidad de liquidez y el equilibrio fiscal",
+        "url": "https://www.valoraanalitik.com/la-encrucijada-de-la-deuda-publica-en-colombia-entre-la-urgencia-de-caja-y-la-sostenibilidad-fiscal/",
+        "resumen": "Según Corficolombiana, sin un ajuste fiscal efectivo el déficit alcanzaría un máximo de 9,4 % del PIB en 2027 y la deuda neta escalaría al 82 %.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "La encrucijada de la deuda pública en Colombia: entre la urgencia de caja y la sostenibilidad fiscal",
+        "capturado": "2026-12-08T10:18:45-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio local sufrirá fuerte presión en 2027: analistas alertan que rebasaría los cuatro mil pesos",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-tendria-fuerte-presion-en-2027-expertos-advierten-que-podria-superar-los-4-000/",
+        "resumen": "El dólar en Colombia tendría un año de alta volatilidad. Un informe revela qué tendría que pasar para que la divisa se dispare mucho más.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia tendría fuerte presión en 2027: expertos advierten que podría superar los $4.000",
+        "capturado": "2026-12-08T10:18:45-05:00"
+      },
       {
         "titulo": "Modificaciones en el desembolso de la prima navideña de 2026: conozca la bonificación que recibirá",
         "url": "https://www.valoraanalitik.com/prima-de-navidad-de-2026-tendra-cambios-en-su-pago-tome-nota-al-dinero-adicional-que-le-debe-llegar/",
@@ -573,36 +603,6 @@
         "publicacion": "",
         "titulo_fuente": "División en el Congreso tras aprobación en primer debate de la reforma tributaria del Gobierno De la Espriella",
         "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Premercado | Mercados mundiales bajan por incertidumbre en IA y atención en reporte de EE. UU.",
-        "url": "https://www.valoraanalitik.com/premercado-bolsas-globales-caen-por-dudas-sobre-rentabilidad-de-inversiones-en-ia-foco-en-informe-de-ee-uu/",
-        "resumen": "La renovada debilidad refleja las crecientes dudas sobre si las cuantiosas inversiones que sustentan el auge de la IA pueden generar rendimientos suficientes.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Bolsas globales caen por dudas sobre rentabilidad de inversiones en IA: foco en informe de EE. UU.",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Comisiones económicas avalan 80 % de la tributaria, con renta desde $5,3 millones, en transmisión en vivo",
-        "url": "https://www.valoraanalitik.com/en-vivo-arranca-primer-debate-de-la-reforma-tributaria-del-gobierno-de-la-espriella/",
-        "resumen": "Se anticipa un debate extenso debido a que se radicaron cuatro ponencias en total, la mayoritaria y tres alternativas o negativas.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "En vivo | Comisiones económicas ya han aprobado el 80 % de la reforma tributaria, incluyendo renta desde $5,3 millones",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Negociación del salario mínimo en el país considerará factor clave para la remuneración femenina",
-        "url": "https://www.valoraanalitik.com/negociacion-del-salario-minimo-en-colombia-tendra-en-cuenta-importante-variable-para-el-pago-de-las-mujeres/",
-        "resumen": "Un punto importante que tiene en cuenta la discusión del salario mínimo en Colombia es el pago por hora entre hombres y mujeres",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Negociación del salario mínimo en Colombia tendrá en cuenta importante variable para el pago de las mujeres",
-        "capturado": "2026-12-04T03:28:56-05:00"
       }
     ],
     "Empresariales": [
