@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-08T10:18:45-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-08T20:25:04-05:00",
+  "nuevos_en_esta_corrida": 11,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "IPC colombiano: los productos alimenticios con mayores alzas y bajas de costo en 2026",
+        "url": "https://www.valoraanalitik.com/inflacion-en-colombia-estos-son-los-alimentos-que-mas-subieron-y-bajaron-de-precio-en-2026/",
+        "resumen": "La inflación en Colombia superó el 6 % anual y los alimentos acumularon un incremento mayor. Estos son los productos que más cambiaron de precio.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Inflación en Colombia: estos son los alimentos que más subieron y bajaron de precio en 2026",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
+      {
+        "titulo": "El listado del IMD señala cuáles compañías afrontarán mejor los desafíos de 2027",
+        "url": "https://www.valoraanalitik.com/estas-son-las-empresas-mejor-preparadas-para-enfrentar-los-retos-de-2027-segun-ranking-de-imd/",
+        "resumen": "El ranking de IMD evaluó 128 empresas de cuatro sectores y destacó a las líderes en moda, viajes, consumo masivo y farmacéuticas.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Estas son las empresas mejor preparadas para enfrentar los retos de 2027, según ranking de IMD",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
+      {
+        "titulo": "Nubank llega a cinco años en Wall Street y detalla su paso de pérdidas a utilidades altas",
+        "url": "https://www.valoraanalitik.com/nubank-cumple-cinco-anos-en-wall-street-y-revela-como-paso-de-perdidas-a-ganancias-millonarias/",
+        "resumen": "Nubank cumple cinco años en Wall Street con más de 143 millones de clientes y un cambio significativo en sus resultados financieros. Así evolucionó su negocio.",
+        "autor": "",
+        "subseccion": "Bancarias",
+        "publicacion": "",
+        "titulo_fuente": "Nubank cumple cinco años en Wall Street y revela cómo pasó de pérdidas a ganancias millonarias",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
+      {
+        "titulo": "La estrategia de expansión de Kapital en Colombia tras otorgar USD150 millones a pymes",
+        "url": "https://www.valoraanalitik.com/kapital-colombia-planes-crecimiento-credito/",
+        "resumen": "La fintech cumple cuatro años en el país y busca alcanzar una cartera de US$500 millones en los próximos años; proyecta invertir US$100 millones en 2027.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Estos son los planes de crecimiento de Kapital en Colombia, tras US$150 millones en créditos a pymes",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
+      {
+        "titulo": "La estrategia de Nubank para su crecimiento fuera de territorio latinoamericano",
+        "url": "https://www.valoraanalitik.com/nubank-revela-su-plan-para-expandirse-fuera-de-america-latina-esta-es-su-apuesta/",
+        "resumen": "Nubank quiere llegar a más de 100 países. Ya tiene una cuenta multidivisa que llega a 37 mercados y prepara nuevos pasos para crecer globalmente.",
+        "autor": "",
+        "subseccion": "Bancarias",
+        "publicacion": "",
+        "titulo_fuente": "Nubank revela su plan para expandirse fuera de América Latina: esta es su apuesta",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
+      {
+        "titulo": "Próxima a operar la nueva planta de regasificación colombiana: así funcionará en el Pacífico",
+        "url": "https://www.valoraanalitik.com/nueva-regasificadora-de-colombia-entra-en-su-recta-final-para-operar-asi-funcionara-la-planta-del-pacifico/",
+        "resumen": "La nueva regasificadora de Colombia completó un hito clave con la llegada de una embarcación que transportará gas natural desde el mar hasta Buenaventura.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Nueva regasificadora de Colombia entra en su recta final para operar: así funcionará la planta del Pacífico",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
+      {
+        "titulo": "Salario mínimo de 2027: el Gobierno prepara propuestas para negociar entre divisiones sindicales",
+        "url": "https://www.valoraanalitik.com/salario-minimo-2027-gobierno-alista-propuestas-para-iniciar-concertacion-en-medio-de-divisiones-sindicales/",
+        "resumen": "El gobierno de Abelardo de la Espriella avanza en la primera discusión de salario mínimo a su cargo.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo 2027: Gobierno alista propuestas para iniciar concertación en medio de divisiones sindicales",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
       {
         "titulo": "Exmandatario Uribe propone evitar modificar cotizaciones sanitarias de gran cantidad de empleados en reforma",
         "url": "https://www.valoraanalitik.com/uribe-propone-cambios-a-los-aportes-a-salud-de-de-la-espriella-asi-quedaria-el-nuevo-esquema-segun-salario/",
@@ -533,79 +603,49 @@
         "publicacion": "",
         "titulo_fuente": "Gobierno De la Espriella prepara decreto para garantizar traslado de afiliados cuando una EPS salga del sistema",
         "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "El flamante tributo que regiría en Colombia desde el primer día de enero del año 2027",
-        "url": "https://www.valoraanalitik.com/el-nuevo-impuesto-que-se-pagaria-en-colombia-a-partir-del-1-de-enero-de-2027/",
-        "resumen": "La reforma tributaria incluye un nuevo impuesto que podría encarecer algunos servicios para los colombianos y que comenzaría a regir desde el 1 de enero.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "El nuevo impuesto que se pagaría en Colombia a partir del 1 de enero de 2027",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Incertidumbre elevada por el panorama de riesgo cambiario en el país",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-genera-fuerte-incertidumbre-por-este-escenario-de-riesgo/",
-        "resumen": "El dólar en Colombia volvió a subir con fuerza durante noviembre. Esto es lo que viene para la tasa de cambio",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia genera fuerte incertidumbre por este escenario de riesgo",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Gustavo Gómez asume la presidencia ejecutiva de Riopaila Castilla tras ocho años como CFO",
-        "url": "https://www.valoraanalitik.com/gustavo-gomez-presidente-riopaila-castilla/",
-        "resumen": "Gómez se ha desempeñado como gerente financiero y administrativo durante los últimos ocho años. Reemplazará en la posición a Pedro Cardona.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Gustavo Gómez es el nuevo presidente ejecutivo de Riopaila Castilla, luego de 8 años como su CFO",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Impuestos aprobados, eliminados y añadidos en el primer debate de la reforma tributaria",
-        "url": "https://www.valoraanalitik.com/relevante-los-impuestos-que-se-aprobaron-los-que-se-eliminaron-y-los-que-se-incluyeron-tras-primer-debate-de-la-reforma-tributaria/",
-        "resumen": "El gobierno de Abelardo de la Espriella continúa liderando la propuesta de nuevos impuestos que tendrán que pagar los colombianos para 2027.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Los impuestos que se aprobaron, los que se eliminaron y los que se incluyeron tras primer debate de la reforma tributaria",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Alza en la divisa estadounidense en Colombia al aprobarse la tributaria de De la Espriella",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-tras-aprobacion-en-primer-debate-de-la-tributaria-del-gobierno-de-la-espriella/",
-        "resumen": "Esto mueve al dólar en Colombia al inicio de la jornada de este 4 de diciembre",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia arranca al alza tras aprobación en primer debate de la tributaria del gobierno De la Espriella",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Gran transformación para la salud en Colombia por iniciativa del gobierno De la Espriella",
-        "url": "https://www.valoraanalitik.com/sector-salud-en-colombia-tendra-revolcon-con-importante-proyecto-del-gobierno-de-la-espriella/",
-        "resumen": "El sector salud en Colombia es uno de los más afectados por la crisis fiscal del Estado, dice el Gobierno.",
-        "autor": "",
-        "subseccion": "Reforma a la salud colombia",
-        "publicacion": "",
-        "titulo_fuente": "Sector salud en Colombia tendrá revolcón con importante proyecto del gobierno De la Espriella",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Desacuerdo en el Congreso luego del visto bueno inicial a la reforma tributaria de De la Espriella",
-        "url": "https://www.valoraanalitik.com/division-en-el-congreso-tras-aprobacion-en-primer-debate-de-la-reforma-tributaria-del-gobierno-de-la-espriella/",
-        "resumen": "La oposición critica las cargas a la clase media y la intocabilidad de las exenciones para altos funcionarios.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "División en el Congreso tras aprobación en primer debate de la reforma tributaria del Gobierno De la Espriella",
-        "capturado": "2026-12-04T12:21:27-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Estas compañías lideran la preparación ante los desafíos de 2027 según escalafón del IMD",
+        "url": "https://www.valoraanalitik.com/estas-son-las-empresas-mejor-preparadas-para-enfrentar-los-retos-de-2027-segun-ranking-de-imd/",
+        "resumen": "El ranking de IMD evaluó 128 empresas de cuatro sectores y destacó a las líderes en moda, viajes, consumo masivo y farmacéuticas.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Estas son las empresas mejor preparadas para enfrentar los retos de 2027, según ranking de IMD",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
+      {
+        "titulo": "Nubank llega a cinco años en Wall Street y detalla su paso de pérdidas a grandes ganancias",
+        "url": "https://www.valoraanalitik.com/nubank-cumple-cinco-anos-en-wall-street-y-revela-como-paso-de-perdidas-a-ganancias-millonarias/",
+        "resumen": "Nubank cumple cinco años en Wall Street con más de 143 millones de clientes y un cambio significativo en sus resultados financieros. Así evolucionó su negocio.",
+        "autor": "",
+        "subseccion": "Bancarias",
+        "publicacion": "",
+        "titulo_fuente": "Nubank cumple cinco años en Wall Street y revela cómo pasó de pérdidas a ganancias millonarias",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
+      {
+        "titulo": "Esta es la estrategia de Nubank para su expansión más allá de América Latina",
+        "url": "https://www.valoraanalitik.com/nubank-revela-su-plan-para-expandirse-fuera-de-america-latina-esta-es-su-apuesta/",
+        "resumen": "Nubank quiere llegar a más de 100 países. Ya tiene una cuenta multidivisa que llega a 37 mercados y prepara nuevos pasos para crecer globalmente.",
+        "autor": "",
+        "subseccion": "Bancarias",
+        "publicacion": "",
+        "titulo_fuente": "Nubank revela su plan para expandirse fuera de América Latina: esta es su apuesta",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
+      {
+        "titulo": "Salario mínimo 2027: Ejecutivo prepara iniciativas de concertación con sindicatos divididos",
+        "url": "https://www.valoraanalitik.com/salario-minimo-2027-gobierno-alista-propuestas-para-iniciar-concertacion-en-medio-de-divisiones-sindicales/",
+        "resumen": "El gobierno de Abelardo de la Espriella avanza en la primera discusión de salario mínimo a su cargo.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo 2027: Gobierno alista propuestas para iniciar concertación en medio de divisiones sindicales",
+        "capturado": "2026-12-08T20:25:04-05:00"
+      },
       {
         "titulo": "Tributo al carbono en Ley de Rescate Económico: el cobro que podría pasar a energía, vivienda e industria",
         "url": "https://www.valoraanalitik.com/impuesto-al-carbono-en-ley-de-rescate-economico-el-costo-que-amenaza-con-trasladarse-a-energia-vivienda-e-industria/",
@@ -1165,46 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Nutresa, de Gilinski, fortalece su segmento de helados; va por el negocio de conos de la marca Gustto",
         "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Eduardo Arenas asume la presidencia de Avianca Cargo y Diogo Elias se convierte en CCO de GOL",
-        "url": "https://www.valoraanalitik.com/eduardo-arenas-nuevo-presidente-de-avianca-cargo-diogo-elias-cco-de-gol/",
-        "resumen": "La compañía anunció cambios en Avianca Cargo, así como en directivos de la ‘holding’ Grupo Abra.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Eduardo Arenas será el nuevo presidente de Avianca Cargo y Diogo Elias pasará a ser CCO de la aerolínea GOL",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "ANDI advierte que elevar el impuesto de renta corporativo al 40 % pondría en riesgo empleo e inversión",
-        "url": "https://www.valoraanalitik.com/aumentar-impuesto-de-renta-a-empresas-generaria-riesgo-inversion-empleo/",
-        "resumen": "La presidenta del gremio, Luz Stella Murgas, aseguró que una medida de este tipo podría generar que firmas se vayan del país como ha sucedido en el pasado.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Aumentar a 40 % el impuesto de renta a empresas generaría riesgo para la inversión y el empleo: ANDI",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Para 2027 el presupuesto de EPM subirá 26 % a $37,8 billones priorizando obras de Hidroituango",
-        "url": "https://www.valoraanalitik.com/presupuesto-epm-crecera-2027-hidroituango/",
-        "resumen": "Solo en inversión se destinarán $13,5 billones en 2027; se enfocará en infraestructura, ampliar cobertura y transición energética",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Presupuesto de EPM crecerá 26 % a $37,8 billones en 2027; obras de Hidroituango priorizadas",
-        "capturado": "2026-12-02T06:09:11-05:00"
-      },
-      {
-        "titulo": "Con Avianca como principal operador y única empresa de Latam abre la terminal 6 del JFK en Nueva York",
-        "url": "https://www.valoraanalitik.com/aeropuerto-jfk-de-nueva-york-abre-nueva-terminal-6-con-avianca-como-mayor-operador/",
-        "resumen": "El proyecto representó una inversión de US$ 4.200 millones. El desembarco de la aerolínea está previsto para inicios de 2027.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Aeropuerto JFK de Nueva York abre nueva terminal 6 con Avianca como mayor operador y única firma de América Latina",
-        "capturado": "2026-12-02T06:09:11-05:00"
       }
     ]
   }
