@@ -1,9 +1,59 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-08T20:25:04-05:00",
-  "nuevos_en_esta_corrida": 11,
+  "actualizado": "2026-12-09T08:26:37-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "IATA advierte que aerolíneas verían menores utilidades en 2027 por altos precios de carburante",
+        "url": "https://www.valoraanalitik.com/aerolineas-reducirian-sus-ganancias-en-2027-por-altos-costos-del-combustible-advierte-la-iata/",
+        "resumen": "El combustible y los costos operativos presionarían la rentabilidad, pese al crecimiento de pasajeros.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Aerolíneas reducirían sus ganancias en 2027 por altos costos del combustible, advierte la IATA",
+        "capturado": "2026-12-09T08:26:37-05:00"
+      },
+      {
+        "titulo": "De la Espriella informa incremento de 12,10 % en la UPC para 2027 y expone nuevas reglas sanitarias",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-anuncia-aumento-de-1210-en-la-upc-para-2027-y-revela-nuevas-medidas-en-salud/",
+        "resumen": "El incremento aplicaría para los regímenes contributivo y subsidiado. La resolución que fija el ajuste está en consulta pública.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella anuncia aumento de 12,10 % en la UPC para 2027 y revela nuevas medidas en salud",
+        "capturado": "2026-12-09T08:26:37-05:00"
+      },
+      {
+        "titulo": "Ingresos de reforma tributaria de la administración De la Espriella no bastarían para las finanzas",
+        "url": "https://www.valoraanalitik.com/recaudo-de-reforma-tributaria-del-gobierno-de-la-espriella-no-seria-suficiente-para-sanear-las-finanzas-del-pais/",
+        "resumen": "La reforma tributaria del gobierno De la Espriella ahora va a ser discutida en las plenarias de Senado y Cámara",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Recaudo de reforma tributaria del gobierno De la Espriella no sería suficiente para sanear las finanzas del país",
+        "capturado": "2026-12-09T08:26:37-05:00"
+      },
+      {
+        "titulo": "Premercado | Mercados mixtos a la espera de tasas de la FED y con reporte de Nvidia en la mira",
+        "url": "https://www.valoraanalitik.com/premercado-bolsas-mixtas-mientras-esperan-decision-de-tasas-de-la-fed-informe-financiero-de-nvidia-en-la-agenda/",
+        "resumen": "Se espera de forma casi unánime que la Reserva Federal anuncie una subida de tipos de interés de 25 puntos básicos este miércoles.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Bolsas mixtas mientras esperan decisión de tasas de la FED: informe financiero de Nvidia en la agenda",
+        "capturado": "2026-12-09T08:26:37-05:00"
+      },
+      {
+        "titulo": "Índice de precios al consumidor en Colombia no ha tocado techo por fuerte impacto de El Niño",
+        "url": "https://www.valoraanalitik.com/inflacion-en-colombia-estaria-lejos-de-su-pico-fenomeno-de-el-nino-empujara-con-fuerza/",
+        "resumen": "La inflación en Colombia si bien no acabará en el 7 %, sí será más alta de lo que se informó para el año 2025",
+        "autor": "",
+        "subseccion": "Inflación",
+        "publicacion": "",
+        "titulo_fuente": "Inflación en Colombia estaría lejos de su pico: Fenómeno de El Niño empujará con fuerza",
+        "capturado": "2026-12-09T08:26:37-05:00"
+      },
       {
         "titulo": "IPC colombiano: los productos alimenticios con mayores alzas y bajas de costo en 2026",
         "url": "https://www.valoraanalitik.com/inflacion-en-colombia-estos-son-los-alimentos-que-mas-subieron-y-bajaron-de-precio-en-2026/",
@@ -553,59 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Dólar retrocede y cierra la semana justo en $3.500 tras aprobación en primer debate de la reforma tributaria",
         "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Verano Energy recibe inversión de Brookfield al cederle su control mayoritario",
-        "url": "https://www.valoraanalitik.com/brookfield-adquiere-participacion-mayoritaria-en-verano-energy-y-respaldara-inversiones-en-latinoamerica/",
-        "resumen": "La operación se produce en un contexto de crecimiento de la demanda eléctrica regional y de mayores necesidades de flexibilidad en los sistemas de energía.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Brookfield adquiere participación mayoritaria en Verano Energy y respaldará inversiones en Latinoamérica",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Una célebre aerolínea global renueva su imagen tras 22 años y modifica su denominación y aeronaves",
-        "url": "https://www.valoraanalitik.com/una-de-las-aerolineas-mas-famosas-del-mundo-cambia-de-identidad-tras-22-anos-asi-cambiara-su-nombre-y-aviones/",
-        "resumen": "Tras más de dos décadas, el grupo detrás de una de las aerolíneas más reconocidas del mundo prepara una transformación que también llega a sus aviones.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Una de las aerolíneas más famosas del mundo cambia de identidad tras 22 años: así cambiará su nombre y aviones",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Deutsche Bank proyecta dólar cerca de $4.000 y menores tasas a 2027 en Colombia con riesgos fiscales",
-        "url": "https://www.valoraanalitik.com/deutsche-bank-dolar-tasas-2027-colombia/",
-        "resumen": "El banco proyecta una depreciación gradual del peso y recortes de tasas desde junio, pero advierte que el ajuste fiscal podría quedarse corto.",
-        "autor": "",
-        "subseccion": "Monedas",
-        "publicacion": "",
-        "titulo_fuente": "Deutsche Bank ve dólar cerca de $4.000 y tasas a la baja en 2027 en Colombia; advierte riesgos para ajuste fiscal",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Nuevo gravamen a la cerveza en Colombia: este sería el incremento en lata o botella de 330 ml",
-        "url": "https://www.valoraanalitik.com/nuevo-impuesto-a-la-cerveza-en-colombia-asi-subiria-de-precio-una-botella-o-lata-de-330-ml/",
-        "resumen": "Una cerveza de 330 ml, presentación más consumida en Colombia, subiría de precio para los ciudadanos. Estas son las cuentas.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Nuevo impuesto a la cerveza en Colombia: así subiría de precio una botella o lata de 330 ml",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella redacta decreto para asegurar traslado de usuarios si una EPS se retira",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-prepara-decreto-para-garantizar-traslado-de-afiliados-cuando-una-eps-salga-del-sistema/",
-        "resumen": "El proyecto de decreto establece nuevas reglas para asignar usuarios de EPS que se retiren del mercado.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella prepara decreto para garantizar traslado de afiliados cuando una EPS salga del sistema",
-        "capturado": "2026-12-04T12:21:27-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "De la Espriella informa alza de 12,10 % en la UPC para 2027 y expone nuevas disposiciones en salud",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-anuncia-aumento-de-1210-en-la-upc-para-2027-y-revela-nuevas-medidas-en-salud/",
+        "resumen": "El incremento aplicaría para los regímenes contributivo y subsidiado. La resolución que fija el ajuste está en consulta pública.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella anuncia aumento de 12,10 % en la UPC para 2027 y revela nuevas medidas en salud",
+        "capturado": "2026-12-09T08:26:37-05:00"
+      },
       {
         "titulo": "Estas compañías lideran la preparación ante los desafíos de 2027 según escalafón del IMD",
         "url": "https://www.valoraanalitik.com/estas-son-las-empresas-mejor-preparadas-para-enfrentar-los-retos-de-2027-segun-ranking-de-imd/",
@@ -1194,16 +1204,6 @@
         "subseccion": "Aerolineas colombia",
         "publicacion": "",
         "titulo_fuente": "Aerolínea JetSMART prepara fuerte expansión en Colombia: invertirá US$1.500 millones y tendrá más aviones",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Nutresa y Gilinski robustecen su área de helados comprando los conos Gustto",
-        "url": "https://www.valoraanalitik.com/nutresa-gilinski-fortalece-segmento-helados/",
-        "resumen": "Nutresa creó en septiembre la empresa Meals Conux, encargada de la elaboración y comercialización de conos para helados.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Nutresa, de Gilinski, fortalece su segmento de helados; va por el negocio de conos de la marca Gustto",
         "capturado": "2026-12-03T08:43:24-05:00"
       }
     ]
