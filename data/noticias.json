@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-09T23:28:44-05:00",
-  "nuevos_en_esta_corrida": 24,
+  "actualizado": "2026-12-10T15:04:31-05:00",
+  "nuevos_en_esta_corrida": 20,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Paulo Rebolledo asume como chief operating officer de Rappi y guiará su crecimiento en 9 naciones",
+        "url": "https://www.valoraanalitik.com/nuevo-chief-operating-rappi-expansion-ia/",
+        "resumen": "Rappi estima triplicar la productividad de la compañía en los próximos seis meses, apalancada en inteligencia artificial y soluciones tecnológicas.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Paulo Rebolledo es el nuevo chief operating officer de Rappi; liderará la expansión de la plataforma en 9 países",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Norma de Rescate Económico avanza, pero enfrentará tiempos muy apretados en la Cámara",
+        "url": "https://www.valoraanalitik.com/ley-de-rescate-economico-da-paso-clave-pero-tendra-que-avanzar-a-contrarreloj-en-la-camara/",
+        "resumen": "La conformación del equipo legislativo se conoce después de que el proyecto superara su primer debate en las Comisiones Económicas Conjuntas del Congreso.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Ley de Rescate Económico da paso clave, pero tendrá que avanzar a contrarreloj en la Cámara",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Ley de Garantías no veta toda contratación directa y operará de este modo en 2027",
+        "url": "https://www.valoraanalitik.com/ley-de-garantias-no-prohibe-toda-la-contratacion-directa-asi-funcionara-en-2027/",
+        "resumen": "La Ley de Garantías tendrá restricciones para alcaldías y gobernaciones en 2027, pero no significa que deban frenar todos sus contratos.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Ley de Garantías no prohíbe toda la contratación directa: así funcionará en 2027",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Dólar termina arriba en $3.527,60 luego de que Fitch ratificara la nota de Colombia en BB",
+        "url": "https://www.valoraanalitik.com/dolar-cierra-al-alza-en-3-52760-tras-decision-de-fitch-de-mantener-calificacion-de-colombia-en-bb/",
+        "resumen": "Este jueves, la divisa abrió al alza en $3.510 y en las primeras horas de negociación se impulsó hasta un techo máximo de $3.563.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar cierra al alza en $3.527,60 tras decisión de Fitch de mantener calificación de Colombia en ‘BB’",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Compañía nacional que trajo su producción de India al país ya vende a más de 10 mercados",
+        "url": "https://www.valoraanalitik.com/empresa-colombiana-que-traslado-su-produccion-india-colombia-exporta-mas-10-pai/",
+        "resumen": "Las ventas internacionales de A Lot Studio ya representan entre el 20 % y 30 % de su negocio. Esta es su historia empresarial.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "La empresa colombiana que trasladó su producción desde India al país y ya exporta a más de 10 mercados",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Alerta | Fitch Ratings ratifica la nota crediticia de Colombia en BB con perspectiva estable",
+        "url": "https://www.valoraanalitik.com/fitch-ratings-confirma-calificacion-de-colombia-bb-perspectiva-estable/",
+        "resumen": "La compañía aseguró que el gobierno de De la Espriella heredó el mayor desequilibrio fiscal de la historia moderna del país.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Fitch Ratings confirma calificación de Colombia en ‘BB’ con perspectiva estable",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Emisiones de bonos en la BVC en 2026 duplicarán las de 2025 y ya alcanzan 9,1 billones de pesos",
+        "url": "https://www.valoraanalitik.com/bonos-bolsa-de-colombia-2026-duplica-2025/",
+        "resumen": "Las operaciones de bonos en la Bolsa de Colombia vieron una recuperación durante este año, pese a altas tasas de interés e incertidumbre fiscal.",
+        "autor": "",
+        "subseccion": "Bolsa de valores",
+        "publicacion": "",
+        "titulo_fuente": "Colocaciones de bonos en la Bolsa de Colombia en 2026 duplicarán las de 2025; ya llegan a $9,1 billones",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Abelardo de la Espriella conversó con Marco Rubio luego del atentado en Pasto y esto dijeron",
+        "url": "https://www.valoraanalitik.com/abelardo-de-la-espriella-hablo-con-marco-rubio-tras-atentado-en-pasto-esto-conversaron/",
+        "resumen": "Luego del atentado que denunció el presidente de Colombia, Abelardo de la Espriella, Marco Rubio expresó su solidaridad.",
+        "autor": "",
+        "subseccion": "Financieras internacionales",
+        "publicacion": "",
+        "titulo_fuente": "Abelardo de la Espriella habló con Marco Rubio tras atentado en Pasto: esto conversaron",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Última hora | Sindicatos sugieren subir el salario mínimo 16 % y gremios proponen un incremento de 6,77 %",
+        "url": "https://www.valoraanalitik.com/centrales-obreras-proponen-aumento-de-16-del-salario-minimo-para-2027/",
+        "resumen": "Esto implica un aumento de $280.000 que llevaría la remuneración básica de $1.750.905 a $2.031.049 sin subsidio.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Ahora | Sindicatos proponen aumentar salario mínimo en 16 %, mientras empresarios plantean un alza de 6,77 %",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "De Harvard y MIT a las regiones del país: vinculación de empresas y municipios por fondos de cooperación",
+        "url": "https://www.valoraanalitik.com/de-harvard-y-mit-a-las-regiones-de-colombia-asi-pueden-vincularse-empresas-y-municipios-para-buscar-recursos-de-cooperacion-internacional/",
+        "resumen": "La organización LDG presentó en Cambridge un modelo que combina financiación no reembolsable, asistencia técnica y alianzas estratégicas.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "De Harvard y MIT a las regiones de Colombia: así pueden vincularse empresas y municipios para buscar recursos de cooperación internacional",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "CAF prevé emitir $1,3 billones en la Bolsa de Colombia en cuatro años para financiar iniciativas sociales",
+        "url": "https://www.valoraanalitik.com/caf-bolsa-de-colombia-proyectos-sociales/",
+        "resumen": "El banco multilateral retornó al mercado de capitales colombianos tras 17 años. Proyecta aumentar financiaciones en moneda local.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "CAF espera colocar $1,3 billones en la Bolsa de Colombia en cuatro años para financiar proyectos sociales",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Grupo Plata acelera desembolso de US$400 millones en Colombia y alista nuevos créditos",
+        "url": "https://www.valoraanalitik.com/grupo-plata-acelera-inversion-de-us400-millones-en-colombia-y-prepara-nuevos-productos-de-credito/",
+        "resumen": "Grupo Plata está relacionada con los objetivos de inclusión financiera y ampliación del acceso al crédito formal.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Plata acelera inversión de US$400 millones en Colombia y prepara nuevos productos de crédito",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
       {
         "titulo": "Alcaldía de Bogotá inyectaría $220.000 millones a la ETB y este es el método previsto",
         "url": "https://www.valoraanalitik.com/bogota-podria-capitalizar-a-etb-por-220-000-millones-asi-funcionaria-la-operacion/",
@@ -483,129 +603,89 @@
         "publicacion": "",
         "titulo_fuente": "Banco de la República se destapa: revela de cuánto debe ser el aumento del salario mínimo y cuándo bajarían las tasas de interés",
         "capturado": "2026-12-06T16:42:20-05:00"
-      },
-      {
-        "titulo": "Cámaras de comercio se preparan para renovar juntas con más de mil quinientos candidatos",
-        "url": "https://www.valoraanalitik.com/camaras-de-comercio-elegiran-juntas/",
-        "resumen": "La SuperSociedades ha aplazado 12 votaciones, incluida la Cámara de Comercio de Bogotá, que registra irregularidades en el censo.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Cámaras de comercio se alistan para elegir sus juntas directivas; hay más de 1.500 aspirantes",
-        "capturado": "2026-12-06T16:42:20-05:00"
-      },
-      {
-        "titulo": "Tesla baja precios en Colombia y dueños sufren desvalorización de hasta el 15 por ciento",
-        "url": "https://www.valoraanalitik.com/tesla-rebaja-el-precio-de-sus-carros-en-colombia-y-propietarios-enfrentan-perdida-de-valor-de-hasta-15-esto-quedaron-valiendo/",
-        "resumen": "Tesla acelera sus ventas en Colombia, pero los bonos de diciembre y los descuentos a modelos 2026 están presionando el valor de sus carros.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Tesla rebaja el precio de sus carros en Colombia y propietarios enfrentan pérdida de valor de hasta 15 %: esto quedaron valiendo",
-        "capturado": "2026-12-06T16:42:20-05:00"
-      },
-      {
-        "titulo": "Reforma pensional transforma fondos privados y Skandia anticipa el futuro de inversiones",
-        "url": "https://www.valoraanalitik.com/reforma-pensional-cambia-el-negocio-de-los-fondos-privados-presidente-de-skandia-revela-panorama/",
-        "resumen": "En diálogo con Valora Analitik, Santiago García, presidente de Skandia, explica los impactos de la reforma pensional y qué pasará con el ahorro e inversiones.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Reforma pensional cambia el negocio de los fondos privados: presidente de Skandia revela qué viene para las inversiones en 2027",
-        "capturado": "2026-12-06T16:42:20-05:00"
-      },
-      {
-        "titulo": "Choque fuerte entre Gobierno De la Espriella y congresistas por alza del diésel y subsidio al ACPM",
-        "url": "https://www.valoraanalitik.com/subsidio-al-acpm-duro-choque-entre-gobierno-de-la-espriella-y-congresistas-por-posible-incremento-al-precio-del-diesel/",
-        "resumen": "El posible aumento del diésel por cambios al subsidio del ACPM desató un choque entre la ministra Elsa Noguera y congresistas por el origen de la decisión.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Subsidio al ACPM: Duro choque entre Gobierno De la Espriella y congresistas por posible incremento al precio del diésel",
-        "capturado": "2026-12-06T16:42:20-05:00"
-      },
-      {
-        "titulo": "Gabriel Oliva, CEO de Avianca, ratifica inversiones y plan de crecimiento al cumplir la aerolínea 107 años",
-        "url": "https://www.valoraanalitik.com/avianca-entrevista-gabriel-oliva-ceo-plan-inversiones-crecimiento/",
-        "resumen": "En exclusiva con Valora Analitik, el CEO de Avianca analiza los desafíos de infraestructura aeroportuaria que enfrenta Colombia y los próximos pasos que darán.",
-        "autor": "",
-        "subseccion": "Aerolineas colombia",
-        "publicacion": "",
-        "titulo_fuente": "Entrevista | Avianca cumple 107 años de historia: Gabriel Oliva, CEO de la aerolínea, reafirma inversiones y fuerte plan de crecimiento",
-        "capturado": "2026-12-06T16:42:20-05:00"
-      },
-      {
-        "titulo": "Analistas prevén un ajuste fiscal menor y que la reforma tributaria llegará debilitada a plenarias",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-llegara-debilitada-a-las-plenarias-analistas-estiman-un-ajuste-fiscal-menor-al-previsto/",
-        "resumen": "El Banco de Bogotá estima que la senda de ajuste fiscal dentro de cuatro años alcanzaría el 3,4 % del PIB según el texto aprobado en primer debate.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria llegará debilitada a las plenarias: analistas estiman un ajuste fiscal menor al previsto",
-        "capturado": "2026-12-06T16:42:20-05:00"
-      },
-      {
-        "titulo": "Tributo nuevo a espectáculos en Colombia elevaría costo de las entradas",
-        "url": "https://www.valoraanalitik.com/conciertos-en-colombia-tendrian-nuevo-impuesto-asi-subiria-el-precio-de-las-boletas/",
-        "resumen": "Los conciertos en Colombia podrían enfrentar cambios que encarecerían la boletería. Voceros del sector entretenimiento expresaron su preocupación.",
-        "autor": "",
-        "subseccion": "Estilo de vida",
-        "publicacion": "",
-        "titulo_fuente": "Conciertos en Colombia tendrían nuevo impuesto: así subiría el precio de las boletas",
-        "capturado": "2026-12-05T18:25:11-05:00"
-      },
-      {
-        "titulo": "Alza del diésel en Colombia: Gobierno De la Espriella contesta a protestas de transportadores",
-        "url": "https://www.valoraanalitik.com/precio-del-diesel-en-colombia-gobierno-de-la-espriella-responde-a-reclamos-de-camioneros/",
-        "resumen": "El gremio de camioneros rechaza los cambios en el precio del diésel que se discuten en el Congreso y piden al Gobierno de De la Espriella una negociación.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Precio del diésel en Colombia: Gobierno De la Espriella responde a reclamos de camioneros",
-        "capturado": "2026-12-05T18:25:11-05:00"
-      },
-      {
-        "titulo": "Comercio de carros híbridos y eléctricos en Colombia: red de concesionarios sugiere solución frente a IVA del 19 por ciento",
-        "url": "https://www.valoraanalitik.com/ventas-de-vehiculos-hibridos-y-electricos-en-colombia-concesionarios-proponen-alternativa-para-evitar-iva-del-19/",
-        "resumen": "El mercado de vehículos híbridos y eléctricos vive un auge en Colombia, pero una propuesta del Gobierno elevaría el precio de estos carros.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Ventas de vehículos híbridos y eléctricos en Colombia: concesionarios proponen alternativa para evitar IVA del 19 %",
-        "capturado": "2026-12-05T18:25:11-05:00"
-      },
-      {
-        "titulo": "Expansión económica de Colombia se desaceleraría y el BanRep conservaría los tipos estables todo el año",
-        "url": "https://www.valoraanalitik.com/crecimiento-economico-de-colombia-se-moderaria-y-el-banrep-mantendria-las-tasas-inalteradas-lo-que-queda-del-ano/",
-        "resumen": "Las tres principales mediciones del mercado discrepan en la trayectoria de la inflación para 2027 y la velocidad del PIB.",
-        "autor": "",
-        "subseccion": "Inflación",
-        "publicacion": "",
-        "titulo_fuente": "Crecimiento económico de Colombia se moderaría y el BanRep mantendría las tasas inalteradas lo que queda del año",
-        "capturado": "2026-12-05T18:25:11-05:00"
-      },
-      {
-        "titulo": "Colombia sella pacto para impulsar ventas externas de mipymes hacia México, Perú y Chile",
-        "url": "https://www.valoraanalitik.com/colombia-firma-acuerdo-para-facilitar-las-exportaciones-de-mipymes-a-chile-mexico-y-peru/",
-        "resumen": "El Gobierno de De la Espriella firmó un acuerdo para facilitar que las mipymes colombianas lleguen a nuevos mercados y amplíen sus exportaciones.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Colombia firma acuerdo para facilitar las exportaciones de mipymes a Chile, México y Perú",
-        "capturado": "2026-12-05T18:25:11-05:00"
-      },
-      {
-        "titulo": "Precio del SOAT para motos crecería en $250.000 o más por propuesta del Gobierno de De la Espriella",
-        "url": "https://www.valoraanalitik.com/soat-para-motos-subiria-250-000-o-mas-con-reforma-del-gobierno-de-de-la-espriella-estos-serian-los-precios/",
-        "resumen": "El cambio dejaría sin efecto el esquema de tarifas diferenciales para varias motos. El ajuste se aplicaría cuando los propietarios renueven el SOAT.",
-        "autor": "",
-        "subseccion": "Soat",
-        "publicacion": "",
-        "titulo_fuente": "SOAT para motos subiría $250.000 o más con reforma del Gobierno de De la Espriella: estos serían los precios",
-        "capturado": "2026-12-05T12:25:37-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Paulo Rebolledo asume como chief operating officer de Rappi y guiará su crecimiento en 9 naciones",
+        "url": "https://www.valoraanalitik.com/nuevo-chief-operating-rappi-expansion-ia/",
+        "resumen": "Rappi estima triplicar la productividad de la compañía en los próximos seis meses, apalancada en inteligencia artificial y soluciones tecnológicas.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Paulo Rebolledo es el nuevo chief operating officer de Rappi; liderará la expansión de la plataforma en 9 países",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "La compañía colombiana que pasó su fabricación de la India al país y vende a más de 10 mercados",
+        "url": "https://www.valoraanalitik.com/empresa-colombiana-que-traslado-su-produccion-india-colombia-exporta-mas-10-pai/",
+        "resumen": "Las ventas internacionales de A Lot Studio ya representan entre el 20 % y 30 % de su negocio. Esta es su historia empresarial.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "La empresa colombiana que trasladó su producción desde India al país y ya exporta a más de 10 mercados",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Fundación Santo Domingo y Grupo Argos financian obras de vivienda en Chocó por $9.000 millones",
+        "url": "https://www.valoraanalitik.com/fundacion-santo-domingo-y-grupo-argos-impulsan-reconstruccion-de-viviendas-en-choco/",
+        "resumen": "Entre diciembre de 2026 y enero de 2027 se adelantará la estructuración necesaria para definir la población que atenderá la alianza.",
+        "autor": "",
+        "subseccion": "Adopta un hogar",
+        "publicacion": "",
+        "titulo_fuente": "Fundación Santo Domingo y Grupo Argos impulsan reconstrucción de viviendas en Chocó con recursos por $9.000 millones",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Vélez expande su oferta de diseño colombiano a Europa con su apertura en Madrid",
+        "url": "https://www.valoraanalitik.com/velez-lleva-su-propuesta-de-diseno-colombiano-al-mercado-europeo/",
+        "resumen": "La compañía aterriza en España con un espacio dedicado a sus prendas, bolsos, calzado y accesorios, en alianza con Malva Latin American Embassy.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Vélez lleva su propuesta de diseño colombiano al mercado europeo con su llegada a Madrid",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Emisiones de bonos en la Bolsa de Colombia en 2026 triplicarán las de 2025 y suman $9,1 billones",
+        "url": "https://www.valoraanalitik.com/bonos-bolsa-de-colombia-2026-duplica-2025/",
+        "resumen": "Las operaciones de bonos en la Bolsa de Colombia vieron una recuperación durante este año, pese a altas tasas de interés e incertidumbre fiscal.",
+        "autor": "",
+        "subseccion": "Bolsa de valores",
+        "publicacion": "",
+        "titulo_fuente": "Colocaciones de bonos en la Bolsa de Colombia en 2026 duplicarán las de 2025; ya llegan a $9,1 billones",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Más de 100 empresarios potenciaron sus compañías con la iniciativa Tork Transforma",
+        "url": "https://www.valoraanalitik.com/mas-de-100-empresarios-fortalecieron-sus-negocios-con-el-programa-tork-transforma/",
+        "resumen": "La iniciativa, desarrollada junto con Interactuar y Fundación ACTEC, brindó herramientas para mejorar la gestión, optimizar procesos y explorar nuevos mercados.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Más de 100 empresarios fortalecieron sus negocios con el programa Tork Transforma",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Grupo Plata agiliza desembolso de US$400 millones en Colombia y alista nuevos créditos",
+        "url": "https://www.valoraanalitik.com/grupo-plata-acelera-inversion-de-us400-millones-en-colombia-y-prepara-nuevos-productos-de-credito/",
+        "resumen": "Grupo Plata está relacionada con los objetivos de inclusión financiera y ampliación del acceso al crédito formal.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Plata acelera inversión de US$400 millones en Colombia y prepara nuevos productos de crédito",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
+      {
+        "titulo": "Ecopetrol adopta acciones por El Niño: elevará suministro de diésel para crear energía",
+        "url": "https://www.valoraanalitik.com/ecopetrol-toma-medidas-por-el-nino-aumentara-oferta-de-diesel-para-generar-energia/",
+        "resumen": "La compañía aseguró que puede atender una demanda adicional de hasta 33.000 barriles diarios de este combustible.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Ecopetrol toma medidas por El Niño: aumentará oferta de diésel para generar energía",
+        "capturado": "2026-12-10T15:04:31-05:00"
+      },
       {
         "titulo": "Distrito inyectaría 220.000 millones a ETB y este sería el mecanismo de la transacción",
         "url": "https://www.valoraanalitik.com/bogota-podria-capitalizar-a-etb-por-220-000-millones-asi-funcionaria-la-operacion/",
@@ -1124,86 +1204,6 @@
         "subseccion": "",
         "publicacion": "",
         "titulo_fuente": "Flypass lanza iniciativa para impactar a 100 colombianos con movilidad reducida",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Sacan de circulación dos referencias de vehículos utilitarios por falla grave",
-        "url": "https://www.valoraanalitik.com/retiran-del-mercado-dos-modelos-de-camionetas-por-delicada-falla/",
-        "resumen": "Una falla que podría tener consecuencias fatales llevó a activar una alerta por más de 700.000 camionetas. Esto deben saber sus propietarios.",
-        "autor": "",
-        "subseccion": "Vehiculos motores",
-        "publicacion": "",
-        "titulo_fuente": "Retiran del mercado dos modelos de camionetas por delicada falla",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Patria Investments finaliza la adquisición de Banmédica en territorio colombiano y chileno",
-        "url": "https://www.valoraanalitik.com/patria-investments-concreta-la-compra-de-banmedica-en-colombia-y-chile/",
-        "resumen": "La operación busca fortalecer su presencia en el sector salud y ampliar el acceso a servicios de aseguramiento, atención primaria y capacidad hospitalaria.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Patria Investments concreta la compra de Banmédica en Colombia y Chile",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Aumentan las pólizas de salud en Colombia, pero el 40 por ciento encuestado ignora bien sus ventajas",
-        "url": "https://www.valoraanalitik.com/cada-vez-mas-colombianos-tienen-polizas-de-salud/",
-        "resumen": "Colombia cerró 2025 con cerca de 1,8 millones de personas con pólizas de salud, 200.000 más que el año anterior.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Cada vez más colombianos tienen pólizas de salud, pero cuatro de cada 10 asegurados consultados no conocen a fondo sus beneficios",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Ejecutivo De la Espriella adoptará más acciones tributarias si el Congreso recorta la ley fiscal",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-tomara-mas-medidas-fiscales-si-congreso-hiciera-recorte-monto-ley-de-ajuste-fiscal/",
-        "resumen": "El funcionario explicó que el acuerdo se logró entre el Gobierno y los partidos de la coalición, que son mayoría en el Congreso.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella tomará más medidas fiscales, si el Congreso hiciera recorte en monto de ley de ajuste fiscal",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Chevron prepara programa de inversión por el centenario de Texaco en suelo colombiano",
-        "url": "https://www.valoraanalitik.com/en-el-marco-de-los-100-anos-de-texaco-en-colombia-chevron-alista-plan-de-inversiones/",
-        "resumen": "Texaco durante su trayectoria ha contribuido al desarrollo de la industria de petróleo y gas natural.",
-        "autor": "",
-        "subseccion": "Petróleo",
-        "publicacion": "",
-        "titulo_fuente": "En el marco de los 100 años de Texaco en Colombia, Chevron alista plan de inversiones",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Aguardiente Amarillo de Manzanares gana cuota en Antioquia y muestra nueva vivencia de consumo",
-        "url": "https://www.valoraanalitik.com/aguardiente-amarillo-de-manzanares-sigue-creciendo-en-participacion-de-mercado-en-antioquia-y-presenta-nueva-experiencia-de-consumo/",
-        "resumen": "Como parte de su estrategia para continuar fortaleciendo su posicionamiento, la marca presentó el Ritual Amarillo de Manzanares.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Aguardiente Amarillo de Manzanares sigue creciendo en participación de mercado en Antioquia y presenta nueva experiencia de consumo",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Seguro: Colombia bajará la tensión eléctrica para prevenir un apagón de energía",
-        "url": "https://www.valoraanalitik.com/colombia-reducira-voltaje-de-las-redes-electricas-para-evitar-racionamiento-energia/",
-        "resumen": "El Gobierno adoptó la medida tras una recomendación del Consejo Nacional de Operación, revelada en primicia por Valora Analitik.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Confirmado: Colombia reducirá el voltaje de las redes eléctricas para evitar un racionamiento de energía",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Archivan demanda a Indra y Prosegur por acuerdo con Ecopetrol y veedor admite que acusaciones eran falsas",
-        "url": "https://www.valoraanalitik.com/se-cae-denuncia-indra-prosegur-contrato-ecopetrol-veedor-reconoce-senalamientos-falsos/",
-        "resumen": "El denunciante declaró bajo juramente que el escrito de denuncia presentado hace un año era falso y carece de susteno fáctico y probatorio.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Se cae denuncia contra Indra y Prosegur por contrato de Ecopetrol: veedor reconoce que señalamientos eran falsos",
         "capturado": "2026-12-04T03:28:56-05:00"
       }
     ]
