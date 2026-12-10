@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-09T08:26:37-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-09T23:28:44-05:00",
+  "nuevos_en_esta_corrida": 24,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Alcaldía de Bogotá inyectaría $220.000 millones a la ETB y este es el método previsto",
+        "url": "https://www.valoraanalitik.com/bogota-podria-capitalizar-a-etb-por-220-000-millones-asi-funcionaria-la-operacion/",
+        "resumen": "Bogotá recibió autorización para capitalizar a ETB hasta por $220.000 millones mediante acciones. La operación todavía debe cumplir varios requisitos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Bogotá podría capitalizar a ETB por $220.000 millones: así funcionaría la operación",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Fabricación nacional dinamiza su expansión y registra su marca más alta en más de un año",
+        "url": "https://www.valoraanalitik.com/industria-colombiana-acelera-su-crecimiento-y-alcanza-su-mejor-resultado-en-mas-de-un-ano/",
+        "resumen": "La industria colombiana repuntó en noviembre: aumentaron la producción, los pedidos y las compras de insumos, mientras el empleo volvió a crecer.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Industria colombiana acelera su crecimiento y alcanza su mejor resultado en más de un año",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Producción de palma en el país sube a niveles históricos y el carburante SAF surge como opción",
+        "url": "https://www.valoraanalitik.com/sector-palmero-en-colombia-crece-a-cifras-record-combustible-saf-es-la-nueva-oportunidad/",
+        "resumen": "El presidente de Morano Grupo, Jorge Camilo Gnecco, explicó a Valora Analitik cómo la expansión hacia EE.UU., Europa y África sostienen su plan de crecimiento.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Sector palmero en Colombia crece a cifras récord; combustible SAF es la nueva oportunidad",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Aseguran que Germán Bahamón, jefe de Fedecafé, encabezará el Consejo Gremial Nacional en 2027",
+        "url": "https://www.valoraanalitik.com/confirmado-german-bahamon-gerente-de-la-federacion-de-cafeteros-liderara-el-consejo-gremial-nacional-en-2027/",
+        "resumen": "Germán Bahamón asumirá la presidencia del Consejo Gremial Nacional en 2027, como lo había anticipado Valora Analitik. Raquel Garavito será la vicepresidenta.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Confirmado: Germán Bahamón, gerente de la Federación de Cafeteros, liderará el Consejo Gremial Nacional en 2027",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Emisor avisa que obligaciones de ciudadanos con fintechs y establecimientos van al alza",
+        "url": "https://www.valoraanalitik.com/banrep-advierte-que-deudas-de-colombianos-con-fintechs-y-comercios-van-en-aumento/",
+        "resumen": "El Reporte de estabilidad financiera revela un incremento en la carga financiera de las familias y señales tempranas de mora en cartera.",
+        "autor": "",
+        "subseccion": "Banco de la republica",
+        "publicacion": "",
+        "titulo_fuente": "BanRep advierte que deudas de colombianos con fintechs y comercios van en aumento",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "De la Espriella confirma inicio de concesión El Estanquillo-Popayán en 2027 y ofrece más vuelos a Pasto",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-anuncia-activacion-de-concesion-el-estanquillo-popayan-en-2027-y-promete-mas-vuelos-a-pasto/",
+        "resumen": "El presidente Abelardo de la Espriella anunció un paquete de acciones para el departamento de Nariño.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella anuncia activación de concesión El Estanquillo-Popayán en 2027 y promete más vuelos a Pasto",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Emprendimientos de Bogotá lograron US$349 millones en el primer semestre de 2026, duplicando la cifra previa",
+        "url": "https://www.valoraanalitik.com/startups-bogota-captaron-349-millones-2026/",
+        "resumen": "Bogotá concentró el 88 % de los recursos captados por estas empresas en Colombia, de acuerdo con Invest in Bogotá.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Startups de Bogotá captaron US$349 millones en el primer semestre de 2026, más del doble que un año atrás",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Remuneración básica de 2027: administración De la Espriella alzaría la cifra en dos dígitos",
+        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-gobierno-de-la-espriella-sorprenderia-con-un-aumento-de-dos-digitos/",
+        "resumen": "El salario mínimo de 2027 mantiene en expectativa a millones de trabajadores. Una versión sobre la cifra que analiza el Gobierno podría cambiar la negociación.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo de 2027: Gobierno De la Espriella sorprendería con un aumento de dos dígitos",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "IDEA logra giros récord en 2026 y entregará más de $555.000 millones para carreteras y acueducto en Antioquia",
+        "url": "https://www.valoraanalitik.com/idea-alcanza-desembolsos-historicos-en-2026-y-destinara-mas-de-555-000-millones-a-vias-y-agua-potable-en-antioquia/",
+        "resumen": "El Instituto para el Desarrollo de Antioquia (IDEA) presentó su rendición de cuentas 2026, transmitido por Valora Analitik.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "IDEA alcanza desembolsos históricos en 2026 y destinará más de $555.000 millones a vías y agua potable en Antioquia",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Citi pronostica caída de la divisa en Colombia a $3.200 en 2027 y resalta recorte fiscal con tributaria",
+        "url": "https://www.valoraanalitik.com/citi-proyecta-bajonazo-del-dolar-en-colombia-en-2027/",
+        "resumen": "El equipo de economistas de la entidad prevé una reducción de la tasa de cambio hacia mediados del próximo año y revela previsiones de inflación.",
+        "autor": "",
+        "subseccion": "Monedas",
+        "publicacion": "",
+        "titulo_fuente": "Citi proyecta bajonazo del dólar en Colombia a $3.200 en 2027; destaca ajuste fiscal con reforma tributaria",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "El gravamen predial en Colombia descendería: ajustes a los avalúos catastrales se anularían",
+        "url": "https://www.valoraanalitik.com/impuesto-predial-en-colombia-podria-bajar-reajustes-de-avaluos-catastrales-se-reversarian/",
+        "resumen": "El impuesto predial de 2027 podría cambiar para miles de propietarios. Más de 30 congresistas le pidieron al Gobierno reversar los avaluos catastrales.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Impuesto predial en Colombia podría bajar: reajustes de avalúos catastrales se reversarían",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Cifra de alza de precios impulsa otra advertencia sobre el incremento del sueldo básico en Colombia",
+        "url": "https://www.valoraanalitik.com/dato-de-inflacion-genera-nuevo-llamado-de-atencion-para-aumento-del-salario-minimo-en-colombia/",
+        "resumen": "Los empresarios piden tener presente que la inflación ya viene alta, por lo que el aumento del salario mínimo en Colombia debería ser mesurado",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "Dato de inflación genera nuevo llamado de atención para aumento del salario mínimo en Colombia",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
       {
         "titulo": "IATA advierte que aerolíneas verían menores utilidades en 2027 por altos precios de carburante",
         "url": "https://www.valoraanalitik.com/aerolineas-reducirian-sus-ganancias-en-2027-por-altos-costos-del-combustible-advierte-la-iata/",
@@ -483,129 +603,129 @@
         "publicacion": "",
         "titulo_fuente": "SOAT para motos subiría $250.000 o más con reforma del Gobierno de De la Espriella: estos serían los precios",
         "capturado": "2026-12-05T12:25:37-05:00"
-      },
-      {
-        "titulo": "Tributo que recauda más de $1,2 billones al año desaparecería con la Ley de Rescate Económico",
-        "url": "https://www.valoraanalitik.com/ley-de-rescate-economico-eliminaria-impuesto-que-recauda-mas-de-12-billones-al-ano/",
-        "resumen": "Este impuesto que pagan las personas con las mayores fortunas del país dejaría un hueco de más de $1,2 billones anuales en las finanzas públicas.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Ley de Rescate Económico eliminaría impuesto que recauda más de $1,2 billones al año",
-        "capturado": "2026-12-05T12:25:37-05:00"
-      },
-      {
-        "titulo": "Primicia | Reconocida pizzería colombiana entra al mercado de cerveza artesanal y planea locales",
-        "url": "https://www.valoraanalitik.com/mejor-pizzeria-colombia-cerveza-pizzardi/",
-        "resumen": "Pizzardi lanzará dos referencias de cerveza y proyecta abrir dos sedes físicas en 2027. Espera aumentar en 70 % sus ventas este año.",
-        "autor": "",
-        "subseccion": "Restaurantes gastronomia",
-        "publicacion": "",
-        "titulo_fuente": "Primicia | La mejor pizzería de Colombia incursiona en el negocio de la cerveza artesanal: prepara nuevas tiendas",
-        "capturado": "2026-12-05T12:25:37-05:00"
-      },
-      {
-        "titulo": "IATA detalla alarma por alza del 133 % en combustible aéreo ante nuevo gravamen al carbono",
-        "url": "https://www.valoraanalitik.com/iata-explica-por-que-preocupa-nuevo-impuesto-al-carbono/",
-        "resumen": "El gremio advierte que el aumento elevaría los costos de las aerolíneas. ¿Quiénes serían los más afectados?",
-        "autor": "",
-        "subseccion": "Aerolineas colombia",
-        "publicacion": "",
-        "titulo_fuente": "Combustible de aviación subió 133 %: IATA explica por qué preocupa nuevo impuesto al carbono",
-        "capturado": "2026-12-05T12:25:37-05:00"
-      },
-      {
-        "titulo": "Obras de modernización del aeropuerto Rafael Núñez de Cartagena concluirán en 2028",
-        "url": "https://www.valoraanalitik.com/aeropuerto-rafael-nunez-de-cartagena-estara-modernizado-en-2028-estas-son-las-obras-que-contempla-el-proyecto/",
-        "resumen": "Patricia Mejía, gerente general de Oinac (Operadora Internacional Aeropuerto de Cartagena), explicó para Valora Analitik cómo avanza la modernización.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Aeropuerto Rafael Núñez de Cartagena estará modernizado en 2028: estas son las obras que contempla el proyecto",
-        "capturado": "2026-12-05T12:25:37-05:00"
-      },
-      {
-        "titulo": "Terpel comprará los activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
-        "url": "https://www.valoraanalitik.com/terpel-adquirira-activos-de-21-estaciones-de-servicio-de-almacenes-exito-en-colombia/",
-        "resumen": "La materialización del negocio de Terpel y Éxito está pendiente del cumplimiento de condiciones habituales en este tipo de operaciones.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Terpel adquirirá activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria: así variarán gravámenes a empresas, cerveza y diésel; senadora anuncia demanda",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-asi-cambiarian-los-impuestos-a-empresas-cerveza-y-diesel-senadora-anuncia-demanda/",
-        "resumen": "Congresistas advierten impacto al bolsillo para los colombianos clase media y critican beneficios para empresas.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria: así cambiarían los impuestos a empresas, cerveza y diésel; senadora anuncia demanda",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "OCDE prevé que la economía mundial suba más del 3 %, pero en Colombia sea 2 % antes de bajar",
-        "url": "https://www.valoraanalitik.com/economia-global-creceria-por-encima-del-3-pero-en-colombia-llegaria-al-2-antes-de-descender-ocde/",
-        "resumen": "El organismo elevó sus proyecciones de crecimiento del Producto Interno Bruto (PIB) mundial al 3,2 % para 2026.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Economía global crecería por encima del 3 %, pero en Colombia llegaría al 2 % antes de descender: OCDE",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella alista decreto para que firmas paguen menor impuesto de renta en estos casos",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-prepara-decreto-para-que-empresas-puedan-pagar-menos-impuesto-de-renta/",
-        "resumen": "El borrador de decreto establece condiciones para que nuevas inversiones empresariales accedan a beneficios tributarios. Estos son los sectores y requisitos.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella prepara decreto para que empresas puedan pagar menos impuesto de renta en estos casos",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "¿Cómo se gravan CDT e inversiones tras aval a Ley de Rescate en primer debate? analistas opinan",
-        "url": "https://www.valoraanalitik.com/impuestos-cdt-inversiones-ley-de-rescate/",
-        "resumen": "Aunque en primer debate se eliminó un artículo que buscaban retirar los beneficios, otro sigue en el proyecto. Será discutido en las plenarias.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "¿Cómo quedan los impuestos a CDT e inversiones tras votación de Ley de Rescate en primer debate? expertos opinan",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Estudio inédito muestra cuántos empleados subieron su paga en 2026 en Colombia",
-        "url": "https://www.valoraanalitik.com/salario-de-los-colombianos-nuevo-estudio-revela-cuantos-trabajadores-mejoraron-ingresos-en-2026/",
-        "resumen": "Aumentos de salario, ascensos y primeros empleos hacen parte del estudio que también anticipa qué habilidades podrían abrir nuevas oportunidades en 2027.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Salario de los colombianos: nuevo estudio revela cuántos trabajadores mejoraron sus ingresos en 2026",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Deudas con ISA y Transelca causan embargo a Air-e por 260924 millones de pesos",
-        "url": "https://www.valoraanalitik.com/air-e-embargo-judicial-deudas-isa-transelca/",
-        "resumen": "La decisión significa que Air-e dejará de recibir una parte de los pagos que le hacen otras empresas del sector eléctrico por utilizar sus redes.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Air-e enfrenta embargo judicial de $260.924 millones por deudas con ISA y Transelca",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Dólar baja y termina la semana en 3500 pesos tras aval inicial a la reforma tributaria",
-        "url": "https://www.valoraanalitik.com/dolar-retrocede-y-cierra-la-semana-justo-en-3-500-tras-aprobacion-en-primer-debate-de-la-reforma-tributaria/",
-        "resumen": "En el balance semanal, la divisa estadounidense registró un avance de $12 frente al cierre del viernes anterior ($3.488).",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar retrocede y cierra la semana justo en $3.500 tras aprobación en primer debate de la reforma tributaria",
-        "capturado": "2026-12-04T19:03:57-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Distrito inyectaría 220.000 millones a ETB y este sería el mecanismo de la transacción",
+        "url": "https://www.valoraanalitik.com/bogota-podria-capitalizar-a-etb-por-220-000-millones-asi-funcionaria-la-operacion/",
+        "resumen": "Bogotá recibió autorización para capitalizar a ETB hasta por $220.000 millones mediante acciones. La operación todavía debe cumplir varios requisitos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Bogotá podría capitalizar a ETB por $220.000 millones: así funcionaría la operación",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Fabricación nacional dinamiza su expansión y registra su marca top en más de 12 meses",
+        "url": "https://www.valoraanalitik.com/industria-colombiana-acelera-su-crecimiento-y-alcanza-su-mejor-resultado-en-mas-de-un-ano/",
+        "resumen": "La industria colombiana repuntó en noviembre: aumentaron la producción, los pedidos y las compras de insumos, mientras el empleo volvió a crecer.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Industria colombiana acelera su crecimiento y alcanza su mejor resultado en más de un año",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Palmicultura nacional trepa a niveles históricos; carburante SAF es la flamante veta",
+        "url": "https://www.valoraanalitik.com/sector-palmero-en-colombia-crece-a-cifras-record-combustible-saf-es-la-nueva-oportunidad/",
+        "resumen": "El presidente de Morano Grupo, Jorge Camilo Gnecco, explicó a Valora Analitik cómo la expansión hacia EE.UU., Europa y África sostienen su plan de crecimiento.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Sector palmero en Colombia crece a cifras récord; combustible SAF es la nueva oportunidad",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Ratificado: Germán Bahamón, jefe de la Fedecafé, encabezará el Consejo Gremial Nacional en 2027",
+        "url": "https://www.valoraanalitik.com/confirmado-german-bahamon-gerente-de-la-federacion-de-cafeteros-liderara-el-consejo-gremial-nacional-en-2027/",
+        "resumen": "Germán Bahamón asumirá la presidencia del Consejo Gremial Nacional en 2027, como lo había anticipado Valora Analitik. Raquel Garavito será la vicepresidenta.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Confirmado: Germán Bahamón, gerente de la Federación de Cafeteros, liderará el Consejo Gremial Nacional en 2027",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "IDEA logra colocaciones récord en 2026 y girará más de 555.000 millones a vías y agua en Antioquia",
+        "url": "https://www.valoraanalitik.com/idea-alcanza-desembolsos-historicos-en-2026-y-destinara-mas-de-555-000-millones-a-vias-y-agua-potable-en-antioquia/",
+        "resumen": "El Instituto para el Desarrollo de Antioquia (IDEA) presentó su rendición de cuentas 2026, transmitido por Valora Analitik.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "IDEA alcanza desembolsos históricos en 2026 y destinará más de $555.000 millones a vías y agua potable en Antioquia",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Grupo Argos entregó 100 casas mejoradas en Barranquilla y detalló los componentes del proyecto",
+        "url": "https://www.valoraanalitik.com/grupo-argos-entrego-100-viviendas-mejoradas-en-barranquilla/",
+        "resumen": "En alianza con la Fundación Santo Domingo, la compañía destinó $2.000 millones a mejorar las condiciones de habitabilidad de dos comunidades.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Argos entregó 100 viviendas mejoradas en Barranquilla: ¿qué incluyó el proyecto?",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Parex reinvierte dos tercios de sus ganancias en Colombia y alista alianzas millonarias con Ecopetrol",
+        "url": "https://www.valoraanalitik.com/parex-utilidad-colombia-alianzas-ecopetrol/",
+        "resumen": "El CEO de Parex, Imad Mohsen, reveló que, en su plan de inversiones, destinará US$600 millones para proyectos con la petrolera colombiana.",
+        "autor": "",
+        "subseccion": "Bolsa de valores",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Parex reinvierte dos tercios de sus utilidades en Colombia; prepara millonarias alianzas con Ecopetrol",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Reserva Federal de EE. UU. eleva tasas al 4,25 % y proyecta nuevas alzas para 2027",
+        "url": "https://www.valoraanalitik.com/reserva-federal-de-ee-uu-sube-tasas-de-interes-a-425-y-anticipa-nuevos-incrementos-en-2027/",
+        "resumen": "Para 2027 la FED proyecta un crecimiento económico de 2,5 %, una décima por encima de su estimación anterior.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Reserva Federal de EE. UU. sube tasas de interés a 4,25 % y anticipa nuevos incrementos en 2027",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "SIC ordena visita a Tigo para verificar el acatamiento de los requisitos de unión con Movistar",
+        "url": "https://www.valoraanalitik.com/sic-ordena-inspeccion-a-tigo-y-revisara-cumplimiento-de-condiciones-de-integracion-con-movistar/",
+        "resumen": "La autoridad revisará el trámite de las solicitudes de cancelación para determinar si el operador impuso obstáculos a los usuarios.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "SIC ordena inspección a Tigo y revisará cumplimiento de condiciones de integración con Movistar",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Jamaica busca imitar a ProColombia en medio del cierre del activo estratégico nacional",
+        "url": "https://www.valoraanalitik.com/opinion-jamaica-quiere-replicar-a-procolombia-el-activo-que-colombia-esta-cerrando/",
+        "resumen": "La Junta de Turismo de Jamaica registró 3.841 llegadas de colombianos en septiembre, frente a 682 en el mismo mes de 2025.",
+        "autor": "",
+        "subseccion": "Turismo",
+        "publicacion": "",
+        "titulo_fuente": "Opinión | Jamaica quiere replicar a ProColombia: El activo que Colombia está cerrando",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Grupo Argos progresa en la escisión de Odinsa para lograr dominio directo en vías, aeropuertos y aguas",
+        "url": "https://www.valoraanalitik.com/grupo-argos-avanza-escision-odinsa-para-tener-propiedad-directa-vias-aeropuertos-aguas/",
+        "resumen": "La operación hace parte del programa ACE de la ‘holding’ y llevará a que Odinsa pase a ser Grupo Argos Asset Management.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Grupo Argos avanza en escisión de Odinsa para tener propiedad directa de vías, aeropuertos y aguas",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
+      {
+        "titulo": "Un recorrido al centro navideño: la estrategia del centro comercial Santafé Medellín para la época",
+        "url": "https://www.valoraanalitik.com/un-viaje-al-corazon-de-la-navidad-la-apuesta-del-centro-comercial-santafe-medellin-para-la-temporada/",
+        "resumen": "El concepto de este año narra la historia de un tren que aparece en la víspera de Navidad para llevar a sus pasajeros hasta el corazón mismo de la celebración.",
+        "autor": "",
+        "subseccion": "Importantes fin de semana",
+        "publicacion": "",
+        "titulo_fuente": "Un viaje al corazón de la navidad: la apuesta del centro comercial Santafé Medellín para la temporada",
+        "capturado": "2026-12-09T23:28:44-05:00"
+      },
       {
         "titulo": "De la Espriella informa alza de 12,10 % en la UPC para 2027 y expone nuevas disposiciones en salud",
         "url": "https://www.valoraanalitik.com/de-la-espriella-anuncia-aumento-de-1210-en-la-upc-para-2027-y-revela-nuevas-medidas-en-salud/",
@@ -1085,126 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Se cae denuncia contra Indra y Prosegur por contrato de Ecopetrol: veedor reconoce que señalamientos eran falsos",
         "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Reacción de Movistar y Tigo frente a las denuncias generalizadas de cortes en red fija y celular del país",
-        "url": "https://www.valoraanalitik.com/la-respuesta-de-movistar-y-tigo-ante-los-reportes-masivos-de-fallas-en-internet-hogar-y-movil-en-colombia/",
-        "resumen": "Usuarios de Movistar y Tigo reportaron fallas de internet este 3 de diciembre. Las empresas respondieron a las quejas.",
-        "autor": "",
-        "subseccion": "Ultimas tecnologia",
-        "publicacion": "",
-        "titulo_fuente": "La respuesta de Movistar y Tigo ante los reportes masivos de fallas en internet hogar y móvil en Colombia",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "En Medellín se debatió sobre las redes eléctricas y los retos de la transición energética",
-        "url": "https://www.valoraanalitik.com/medellin-fue-escenario-del-dialogo-regional-sobre-los-desafios-de-la-transicion-energetica-y-la-infraestructura-electrica/",
-        "resumen": "Se analizaron los desafíos que enfrenta la industria y las decisiones necesarias para impulsar su transformación.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Medellín fue escenario del diálogo regional sobre los desafíos de la transición energética y la infraestructura eléctrica",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Primicia | El plan de emergencia que estudia el Gobierno De la Espriella contra el apagón en Colombia",
-        "url": "https://www.valoraanalitik.com/primicia-la-medida-urgente-que-analiza-el-gobierno-de-la-espriella-para-evitar-apagon-en-colombia/",
-        "resumen": "El Consejo Nacional de Operaciones lanzó de una las recomendaciones más importantes para evitar un apagón. El Gobierno la debe analizar para tomar una decisión.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Primicia | La medida urgente que analiza el Gobierno De la Espriella para evitar apagón en Colombia",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Resultados del Censo Económico 2024 sobre negocios, autoempleo y formalidad empresarial en Caldas",
-        "url": "https://www.valoraanalitik.com/comercio-autoempleo-y-formalizacion-lo-que-revelo-el-censo-economico-2024-sobre-las-empresas-de-caldas/",
-        "resumen": "Los datos permiten establecer una radiografía de las condiciones en las que operaban los negocios durante 2024.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Comercio, autoempleo y formalización: lo que reveló el Censo Económico 2024 sobre las empresas de Caldas",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Enel y Grupo ZFB planean invertir hasta US$12.000 millones para un centro de datos en Tenjo",
-        "url": "https://www.valoraanalitik.com/grupo-zfb-y-enel-proyectan-inversiones-de-hasta-us12-000-millones-en-un-hub-de-data-centers-en-tenjo/",
-        "resumen": "La primera fase, que Grupo ZFB desarrolla junto con Enel, contempla una inversión estimada de US$250 millones.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Grupo ZFB y Enel proyectan inversiones de hasta US$12.000 millones en un hub de data centers en Tenjo",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Exclusivo | Milajro Week en Madrid aplaza su fecha y De la Espriella busca inversión con empresarios",
-        "url": "https://www.valoraanalitik.com/milagro-week-en-europa-cambia-de-fecha/",
-        "resumen": "El Gobierno definió en Armenia cuándo se realizará la edición europea del encuentro, que seguirá el formato de Nueva York.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Exclusivo | Milagro Week en Madrid cambia de fecha; De la Espriella se reunió con empresarios para promover inversión",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Ecopetrol resalta los efectos del decreto de licencias ambientales sobre Sirius, KGG y Pisingo",
-        "url": "https://www.valoraanalitik.com/ecopetrol-celebra-licencias-ambientales/",
-        "resumen": "Ecopetrol celebró el Decreto 1851 de 2026, que permite adelantar en paralelo la evaluación ambiental y la consulta previa de proyectos como Sirius.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Ecopetrol destaca el impacto del nuevo decreto de licenciamiento ambiental en Sirius, KGG y Pisingo",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "María Lucía Fernández sale de Caracol Televisión luego de casi treinta años en el informativo",
-        "url": "https://www.valoraanalitik.com/maria-lucia-fernandez-deja-caracol/",
-        "resumen": "Con su jubilación, María Lucía Fernández cierra una etapa en la televisión colombiana.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "María Lucía Fernández (Malú) deja Caracol Televisión tras casi tres décadas en el noticiero",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Amarilo sumará 3.380 casas y fondos para el POT en la restauración de Pereira y Dosquebradas",
-        "url": "https://www.valoraanalitik.com/amarilo-aportara-a-la-reconstruccion-de-pereira-y-dosquebradas-con-3-380-viviendas-y-recursos-para-nuevo-pot/",
-        "resumen": "El empresario insistió en que el proceso debe involucrar a todos los actores del sector público y privado.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Amarilo aportará a la reconstrucción de Pereira y Dosquebradas con 3.380 viviendas y recursos para nuevo POT",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Cerca de 9.300 empleados integraron la inicial Semana del Bienestar Financiero Sostenible de Grupo Aval",
-        "url": "https://www.valoraanalitik.com/grupo-aval-reunio-a-9-300-colaboradores-en-su-semana-del-bienestar-financiero/",
-        "resumen": "La iniciativa marca el inicio de una estrategia de largo plazo para fortalecer la salud financiera a través de educación, medición y acompañamiento.",
-        "autor": "",
-        "subseccion": "Bancarias",
-        "publicacion": "",
-        "titulo_fuente": "Más de 9.300 colaboradores participaron en la primera Semana del Bienestar Financiero Sostenible de Grupo Aval",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "Perfumería suntuosa paisa llega a ocho naciones y alista nuevas tiendas en diversos países",
-        "url": "https://www.valoraanalitik.com/perfumeria-de-lujo-de-medellin-conquista-ocho-mercados-internacionales-y-prepara-aperturas-en-varios-paises/",
-        "resumen": "La perfumería nacida en Medellín vendió más de 29.000 perfumes fuera de Colombia en su primer año y alista su llegada a nuevos destinos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Perfumería de lujo de Medellín conquista ocho mercados internacionales y prepara aperturas en varios países",
-        "capturado": "2026-12-03T08:43:24-05:00"
-      },
-      {
-        "titulo": "JetSMART alista gran crecimiento local con US$1.500 millones y más aeronaves",
-        "url": "https://www.valoraanalitik.com/aerolinea-jetsmart-prepara-fuerte-expansion-en-colombia-invertira-us1-500-millones-y-tendra-mas-aviones/",
-        "resumen": "JetSMART ampliará su operación en Colombia con nuevas aeronaves, más rutas y una mayor oferta de sillas. Este es su plan de crecimiento a 2030.",
-        "autor": "",
-        "subseccion": "Aerolineas colombia",
-        "publicacion": "",
-        "titulo_fuente": "Aerolínea JetSMART prepara fuerte expansión en Colombia: invertirá US$1.500 millones y tendrá más aviones",
-        "capturado": "2026-12-03T08:43:24-05:00"
       }
     ]
   }
