@@ -1,9 +1,109 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-10T15:04:31-05:00",
-  "nuevos_en_esta_corrida": 20,
+  "actualizado": "2026-12-11T05:33:31-05:00",
+  "nuevos_en_esta_corrida": 13,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Empresarios piden acuerdo en el incremento del salario mínimo pese a brecha de 160000 pesos",
+        "url": "https://www.valoraanalitik.com/empresarios-insisten-en-salida-negociada-para-el-aumento-del-salario-minimo-en-colombia-a-pesar-de-distancia-de-160-000/",
+        "resumen": "El ajuste del salario mínimo en Colombia sigue su debate tras conocerse las posturas oficiales.",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "Empresarios insisten en salida negociada para el aumento del salario mínimo en Colombia, a pesar de distancia de $160.000",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella busca aprobar su Ley de Rescate y dialoga con colectividades",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-mueve-fichas-para-aprobar-su-ley-de-rescate-estos-son-los-partidos-con-los-que-negocia/",
+        "resumen": "El Gobierno De la Espriella busca votos para sacar adelante una reforma que cambiaría impuestos, aportes a salud y precios de productos.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella mueve fichas para aprobar su Ley de Rescate: estos son los partidos con los que negocia",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Israel cambia de primer ministro: Gadi Eisenkot reemplaza a Benjamin Netanyahu",
+        "url": "https://www.valoraanalitik.com/israel-cambia-de-primer-ministro-gadi-eisenkot-reemplaza-a-benjamin-netanyahu/",
+        "resumen": "Gadi Eisenkot llega al poder en Israel con un Gobierno de varios partidos y sin mayoría propia en el Parlamento. Estas son sus principales propuestas.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Israel cambia de primer ministro: Gadi Eisenkot reemplaza a Benjamin Netanyahu",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Pei planea emitir bonos por 777000 millones de pesos respaldados en centros comerciales",
+        "url": "https://www.valoraanalitik.com/pei-prepara-emision-de-titulos-por-777-000-millones-respaldada-por-centros-comerciales/",
+        "resumen": "Pei incorporará activos de los centros comerciales Único Cali y Único Barranquilla a su portafolio mediante una nueva emisión de títulos participativos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Pei prepara emisión de títulos por $777.000 millones respaldada por centros comerciales",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Adquirir casa sin cuota inicial en Colombia: iniciativa sugiere subsidio de hasta 30 salarios",
+        "url": "https://www.valoraanalitik.com/comprar-vivienda-sin-cuota-inicial-en-colombia-proyecto-propone-subsidio-de-hasta-30-salarios-minimos/",
+        "resumen": "Comprar vivienda sin cuota inicial sería una opción para hogares de bajos ingresos. La iniciativa contempla créditos a largo plazo y ayudas para las cuotas.",
+        "autor": "",
+        "subseccion": "Subsidio de vivienda",
+        "publicacion": "",
+        "titulo_fuente": "Comprar vivienda sin cuota inicial en Colombia: proyecto propone subsidio de hasta 30 salarios mínimos",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Gobierno perdería hasta $15 billones al año por conservar subsidios al diésel y motos",
+        "url": "https://www.valoraanalitik.com/hasta-15-billones-anuales-dejaria-de-recaudar-el-gobierno-por-mantener-beneficios-al-diesel-y-motos/",
+        "resumen": "Este sería el hueco que deja mantener los subsidios al diésel y el SOAT para las motos de bajo cilindraje.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Hasta $15 billones anuales dejaría de recaudar el Gobierno por mantener beneficios al diésel y motos",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Bogotá impondría nuevas limitaciones a patinetas, bicicletas y motos eléctricas",
+        "url": "https://www.valoraanalitik.com/patinetas-bicicletas-y-motos-electricas-tendrian-nuevas-restricciones-en-bogota-esto-cambiaria/",
+        "resumen": "Bogotá prepara nuevas reglas para patinetas, bicicletas y motos eléctricas las cuales establecen si podrán usar las ciclorrutas, entre otras medidas.",
+        "autor": "",
+        "subseccion": "Vehiculos motores",
+        "publicacion": "",
+        "titulo_fuente": "Patinetas, bicicletas y motos eléctricas tendrían nuevas restricciones en Bogotá: esto cambiaría",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Fondo privado de Progresión busca dinero para invertir en proyectos verdes y climáticos",
+        "url": "https://www.valoraanalitik.com/fondo-progresion-activos-climaticos/",
+        "resumen": "El fondo VCLAF proyecta captar US$25 millones en su primer tramo, como parte de un compartimento cuyo tamaño objetivo es de US$50 millones.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Fondo de capital privado de Progresión busca recursos para estructurar e invertir en proyectos ambientales y activos climáticos",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Proyección experta muestra cómo sería el mínimo con auxilio de transporte en 2027",
+        "url": "https://www.valoraanalitik.com/asi-quedaria-el-salario-minimo-de-2027-con-auxilio-de-transporte-segun-proyeccion-de-expertos/",
+        "resumen": "El salario mínimo de 2027 tiene propuestas muy distintas sobre la mesa. Un análisis de BDO calcula dos escenarios y cuánto recibirían los trabajadores.",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "Así quedaría el salario mínimo de 2027 con auxilio de transporte, según proyección de expertos",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Gasoducto binacional iniciaría pronto y esto falta para importar gas venezolano",
+        "url": "https://www.valoraanalitik.com/gasoducto-entre-colombia-y-venezuela-estaria-proximo-operar/",
+        "resumen": "La infraestructura tiene una capacidad de transporte de 450 millones de pies cúbicos diarios.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Gasoducto entre Colombia y Venezuela estaría próximo a entrar en operación: esto falta para comenzar a importar gas de ese país",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
       {
         "titulo": "Paulo Rebolledo asume como chief operating officer de Rappi y guiará su crecimiento en 9 naciones",
         "url": "https://www.valoraanalitik.com/nuevo-chief-operating-rappi-expansion-ia/",
@@ -503,109 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Perros robot y humanoides ya se venden en Colombia: estos son sus precios y lo que pueden hacer",
         "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Alerta de la Contraloría sobre regalías regionales si no extienden planta temporal",
-        "url": "https://www.valoraanalitik.com/contraloria-advierte-riesgo-para-las-regalias-regionales-si-no-se-prorroga-planta-temporal-antes-de-fin-de-ano/",
-        "resumen": "La Contraloría destacó que el texto aprobado en primer debate incluye reglas estrictas de austeridad y transparencia.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Contraloría advierte riesgo para las regalías regionales si no se prorroga planta temporal antes de fin de año",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Ganancias de nuam hasta septiembre superaron las de todo 2025 y mostró progresos en unificación bursátil",
-        "url": "https://www.valoraanalitik.com/utilidad-nuam-septiembre-avance-integracion/",
-        "resumen": "La holding que agrupa las bolsas de Colombia, Chile y Perú registró un aumento de 22 % en sus ingresos a septiembre. Capitalización también subió.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Utilidad de nuam a septiembre superó la reportada en todo 2025; reveló avances en integración de los mercados",
-        "capturado": "2026-12-07T09:02:59-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio inicia en descenso sin llegar a $3.500 esperando indicador de precios en Colombia",
-        "url": "https://www.valoraanalitik.com/dolar-abre-a-la-baja-y-no-alcanza-los-3-500-a-la-espera-del-dato-de-inflacion-en-colombia/",
-        "resumen": "La jornada estará marcada por la expectativa por la divulgación del dato de inflación en Colombia para noviembre esta tarde.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar abre a la baja y no alcanza los $3.500, a la espera del dato de inflación en Colombia",
-        "capturado": "2026-12-07T09:02:59-05:00"
-      },
-      {
-        "titulo": "Plantean examinar vigencia o transformar Procuraduría y Contraloría para salvavidas fiscal en Colombia",
-        "url": "https://www.valoraanalitik.com/proponen-revisar-continuidad-o-reformar-la-procuraduria-y-contraloria-como-medida-de-rescate-fiscal-en-colombia/",
-        "resumen": "El rescate económico en Colombia tiene en cuenta también una serie de medidas sobre nuevos impuestos",
-        "autor": "",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "",
-        "titulo_fuente": "Proponen revisar continuidad o reformar la Procuraduría y Contraloría como medida de rescate fiscal en Colombia",
-        "capturado": "2026-12-07T09:02:59-05:00"
-      },
-      {
-        "titulo": "Alcalde Galán solicita a centros comerciales capitalinos apagar luces navideñas previo a las 22 horas",
-        "url": "https://www.valoraanalitik.com/galan-pide-a-centros-comerciales-de-bogota-apagar-alumbrados-navidenos-antes-de-las-1000-p-m/",
-        "resumen": "El alcalde solicitó reducir el consumo de electricidad en comercios, oficinas y hogares para evitar el riesgo de racionamiento.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Galán pide a centros comerciales de Bogotá apagar alumbrados navideños antes de las 10:00 p. m.",
-        "capturado": "2026-12-07T09:02:59-05:00"
-      },
-      {
-        "titulo": "Premercado | Mercados arrancan semana prudentes: Asia cae, Europa mixta y crudo al alza",
-        "url": "https://www.valoraanalitik.com/premercado-bolsas-inician-semana-con-cautela-asia-retrocede-europa-opera-mixta-y-petroleo-sube/",
-        "resumen": "Los futuros de Wall Street muestran movimientos cercanos a la estabilidad, aunque con relativamente más débiles en tecnología.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Bolsas inician semana con cautela: Asia retrocede, Europa opera mixta y petróleo sube",
-        "capturado": "2026-12-07T09:02:59-05:00"
-      },
-      {
-        "titulo": "En qué consiste la propuesta gubernamental De la Espriella sobre un nuevo salario para trabajadores colombianos",
-        "url": "https://www.valoraanalitik.com/de-que-se-trata-el-nuevo-salario-que-propone-el-gobierno-de-la-espriella-para-millones-de-trabajadores-en-colombia/",
-        "resumen": "Los trabajadores en Colombia piden tener en cuenta variables extra como necesidades más que básicas dentro del salario mínimo",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "¿De qué se trata el nuevo salario que propone el gobierno De la Espriella para millones de trabajadores en Colombia?",
-        "capturado": "2026-12-07T09:02:59-05:00"
-      },
-      {
-        "titulo": "Habrá un incremento final de tasas de interés en el país por parte del Banco de la República",
-        "url": "https://www.valoraanalitik.com/se-viene-una-ultima-subida-de-las-tasas-de-interes-en-colombia-esto-haria-el-banco-de-la-republica/",
-        "resumen": "El movimiento de las tasas de interés en Colombia dependerá sustancialmente de lo que pase con la inflación",
-        "autor": "",
-        "subseccion": "Tasas de interes en colombia",
-        "publicacion": "",
-        "titulo_fuente": "¿Se viene una última subida de las tasas de interés en Colombia?: Esto haría el Banco de la República",
-        "capturado": "2026-12-07T09:02:59-05:00"
-      },
-      {
-        "titulo": "Sucroal avisa que la entrada de ácido cítrico de China amenaza su funcionamiento en el país",
-        "url": "https://www.valoraanalitik.com/sucroal-advierte-que-importaciones-de-acido-citrico-chino-ponen-en-riesgo-su-operacion-en-colombia/",
-        "resumen": "La compañía, único productor nacional de este insumo, alerta sobre un posible cierre ante la competencia de productos importados desde China.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Sucroal advierte que importaciones de ácido cítrico chino ponen en riesgo su operación en Colombia",
-        "capturado": "2026-12-06T16:42:20-05:00"
-      },
-      {
-        "titulo": "Emisor informa sobre la subida ideal del salario mínimo y la fecha de baja en tasas",
-        "url": "https://www.valoraanalitik.com/banco-de-la-republica-se-destapa-revela-de-cuanto-debe-ser-el-aumento-del-salario-minimo-y-cuando-bajarian-las-tasas-de-interes/",
-        "resumen": "Leonardo Villar explicó qué criterios deberían orientar el aumento del mínimo y bajo qué condiciones el Banco de la República reduciría las tasas de interés.",
-        "autor": "",
-        "subseccion": "Banco de la republica",
-        "publicacion": "",
-        "titulo_fuente": "Banco de la República se destapa: revela de cuánto debe ser el aumento del salario mínimo y cuándo bajarían las tasas de interés",
-        "capturado": "2026-12-06T16:42:20-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Pei planea colocar papeles por $777.000 millones respaldados en centros comerciales",
+        "url": "https://www.valoraanalitik.com/pei-prepara-emision-de-titulos-por-777-000-millones-respaldada-por-centros-comerciales/",
+        "resumen": "Pei incorporará activos de los centros comerciales Único Cali y Único Barranquilla a su portafolio mediante una nueva emisión de títulos participativos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Pei prepara emisión de títulos por $777.000 millones respaldada por centros comerciales",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Wingo transporta más de 28.000 mascotas este 2026 y da consejos para su viaje",
+        "url": "https://www.valoraanalitik.com/mas-de-28-000-mascotas-han-volado-con-wingo-en-2026/",
+        "resumen": "Wingo presentó nuevas funcionalidades en su aplicación móvil para anticiparse al viaje, gestionar el equipaje y evitar gastos adicionales.",
+        "autor": "",
+        "subseccion": "Aerolineas colombia",
+        "publicacion": "",
+        "titulo_fuente": "Más de 28.000 mascotas han volado con Wingo en 2026: recomendaciones para viajar con ellas en vacaciones",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
+      {
+        "titulo": "Gobierno dejaría de percibir hasta $15 billones anuales al conservar subsidios",
+        "url": "https://www.valoraanalitik.com/hasta-15-billones-anuales-dejaria-de-recaudar-el-gobierno-por-mantener-beneficios-al-diesel-y-motos/",
+        "resumen": "Este sería el hueco que deja mantener los subsidios al diésel y el SOAT para las motos de bajo cilindraje.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Hasta $15 billones anuales dejaría de recaudar el Gobierno por mantener beneficios al diésel y motos",
+        "capturado": "2026-12-11T05:33:31-05:00"
+      },
       {
         "titulo": "Paulo Rebolledo asume como chief operating officer de Rappi y guiará su crecimiento en 9 naciones",
         "url": "https://www.valoraanalitik.com/nuevo-chief-operating-rappi-expansion-ia/",
@@ -1175,36 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Grupo Trinity expande su operación a Estados Unidos y abre el club más grande de pádel y pickleball en Texas",
         "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Créditos empresariales con garantía de finca raíz crecen y Key Capital registra más peticiones",
-        "url": "https://www.valoraanalitik.com/financiamiento-empresas-key-capital/",
-        "resumen": "Durante 2026, las solicitudes de financiación subieron 65 %; administrada cerca de $300.000 millones y proyecta fuerte crecimiento en 2027.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "El financiamiento para empresas respaldado con inmuebles gana terreno; Key Capital reportó aumento de solicitudes",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Trii recauda US$9 millones en ronda de capital y alista su crecimiento regional y local",
-        "url": "https://www.valoraanalitik.com/trii-consigue-us9-millones-en-nueva-ronda-y-prepara-su-expansion-en-colombia-y-america-latina/",
-        "resumen": "La fintech colombiana Trii cerró una ronda Serie A con nuevos inversionistas internacionales y busca ampliar su alcance en los mercados donde ya opera.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Plataforma de inversiones Trii consigue US$9 millones en nueva ronda y prepara su expansión en Colombia y América Latina",
-        "capturado": "2026-12-04T03:28:56-05:00"
-      },
-      {
-        "titulo": "Flypass crea programa para beneficiar a 100 colombianos con discapacidad motriz",
-        "url": "https://www.valoraanalitik.com/flypass-lanza-iniciativa-para-impactar-a-100-colombianos-con-movilidad-reducida/",
-        "resumen": "Los dispositivos llegan gracias a la alianza entre Flypass y Matt Movilidad, una empresa de Medellín fundada por Martín Londoño.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Flypass lanza iniciativa para impactar a 100 colombianos con movilidad reducida",
-        "capturado": "2026-12-04T03:28:56-05:00"
       }
     ]
   }
