@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-11T05:33:31-05:00",
-  "nuevos_en_esta_corrida": 13,
+  "actualizado": "2026-12-11T23:01:22-05:00",
+  "nuevos_en_esta_corrida": 24,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "DIAN explica en qué casos un responsable de IVA no está obligado a presentar declaración de renta",
+        "url": "https://www.valoraanalitik.com/dian-aclara-cuando-una-persona-que-paga-iva-puede-quedar-exenta-de-declarar-renta-en-colombia/",
+        "resumen": "La DIAN aclaró en qué condiciones una persona que fue responsable de IVA durante parte del año puede quedar exenta de declarar renta y cuál es la fecha clave.",
+        "autor": "",
+        "subseccion": "DIAN",
+        "publicacion": "",
+        "titulo_fuente": "DIAN aclara cuándo una persona que paga IVA puede quedar exenta de declarar renta en Colombia",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Detalles del proyecto de 2.505 casas VIS y VIP en el norte de Bogotá",
+        "url": "https://www.valoraanalitik.com/asi-sera-el-megaproyecto-de-2-505-viviendas-vis-y-vip-que-se-construye-en-el-norte-de-bogota/",
+        "resumen": "Un nuevo proyecto de vivienda VIS y VIP comienza a tomar forma en Bogotá y ya tiene sus primeras familias beneficiadas. Estas son sus características.",
+        "autor": "",
+        "subseccion": "Subsidio de vivienda",
+        "publicacion": "",
+        "titulo_fuente": "Así será el megaproyecto de 2.505 viviendas VIS y VIP que se construye en el norte de Bogotá",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "El reto de la informalidad para la concertación del salario mínimo de 2027",
+        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-informalidad-laboral-pone-otro-desafio-sobre-la-mesa-de-negociacion/",
+        "resumen": "El salario mínimo de 2027 enfrenta un desafío que va más allá del aumento: una realidad laboral que afecta a millones de colombianos y complica la negociación.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo de 2027: informalidad laboral pone otro desafío sobre la mesa de negociación",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Santiago Peñaranda asume la presidencia de Coltefinanciera en reemplazo de Gilda Pabón",
+        "url": "https://www.valoraanalitik.com/coltefinanciera-cambia-de-presidente-santiago-penaranda-reemplazara-a-gilda-pabon/",
+        "resumen": "Coltefinanciera anunció un cambio en su dirección tras la renuncia de Gilda Pabón. Su sucesor tiene más de 25 años de experiencia en el sector financiero.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Coltefinanciera cambia de presidente: Santiago Peñaranda reemplazará a Gilda Pabón",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "El porcentaje de incremento del salario mínimo para 2027 se definiría el próximo lunes",
+        "url": "https://www.valoraanalitik.com/relevante-proximo-lunes-podria-definirse-porcentaje-de-aumento-del-salario-minimo-para-2027/",
+        "resumen": "La negociación del salario mínimo de 2027 dio un giro tras tres años sin consenso. Sindicatos y empresarios acercaron posiciones.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Próximo lunes podría definirse porcentaje de aumento del salario mínimo para 2027",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Reforma tributaria retrasada: ausencia de ponencia detiene la discusión en las plenarias del Congreso",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-a-contrarreloj-la-falta-de-ponencia-frena-el-inicio-del-debate-en-las-plenarias-del-congreso/",
+        "resumen": "Ante la acumulación de miles de proposiciones y los ajustados tiempos legislativos, el Gobierno sopesa mantener el texto aprobado en primer debate.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria a contrarreloj: la falta de ponencia frena el inicio del debate en las plenarias del Congreso",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Ecopetrol y PDVSA suscriben acuerdo para analizar importación de gas y producción en Venezuela",
+        "url": "https://www.valoraanalitik.com/ecopetrol-pdvsa-memorando-gas-petroleo/",
+        "resumen": "Esta misma semana PDVSA dio a conocer que el tramo venezolano del gasoducto Antonio Ricaurte ya está listo. Ecopetrol revela expetativas de importación.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Ecopetrol y PDVSA firman memorando para evaluar importación de gas y producción de hidrocarburos en Venezuela",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Detalles de la mayor transacción inmobiliaria colombiana en 2026; Pei gestionará trece billones",
+        "url": "https://www.valoraanalitik.com/pei-cerro-compra-activos-terranum/",
+        "resumen": "Pei concluyó la compra de Connecta en Bogotá y Cortezza en Medellín, además de parques industriales, entre otros, que pertenecían a Terranum.",
+        "autor": "",
+        "subseccion": "Bolsa de valores",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Así se hizo el negocio inmobiliario más grande de Colombia en 2026; Pei administrará $13 billones",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Corte establece nuevas directrices sobre sustitución pensional que Colpensiones no podrá rechazar",
+        "url": "https://www.valoraanalitik.com/colpensiones-no-podra-negar-sustitucion-pensional-a-mujeres-en-estos-casos-corte-fijo-nuevas-reglas/",
+        "resumen": "La sustitución pensional tendrá nuevas reglas cuando una mujer se haya separado de su pareja por violencia de género. Colpensiones deberá cambiar sus trámites.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Colpensiones no podrá negar sustitución pensional a mujeres en estos casos: Corte fijó nuevas reglas",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Modificaciones de la reforma tributaria tras su aprobación en el primer debate",
+        "url": "https://www.valoraanalitik.com/asi-quedo-la-reforma-tributaria-con-los-cambios-del-primer-debate/",
+        "resumen": "Estos son los nuevos impuestos aprobados en el primer debate de la ley de rescate económico y los cambios de los últimos días.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Así quedó la reforma tributaria con los cambios del primer debate",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "La divisa estadounidense baja este cierre de semana perforando los 3.500 pesos y el crudo toca mínimos de agosto",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-cae-al-finalizar-la-semana-y-rompe-el-piso-de-los-3-500-petroleo-llega-a-minimos-de-agosto/",
+        "resumen": "El dólar abrió a la baja en $3.511,01, escaló en las primeras horas hasta un techo máximo de $3.539,90 y luego tocó un piso de $3.475.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia cae al finalizar la semana y rompe el piso de los $3.500; petróleo llega a mínimos de agosto",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Petro convoca una gran alianza superior al Pacto Histórico de cara a los comicios del año 2027",
+        "url": "https://www.valoraanalitik.com/petro-anuncia-coalicion-mas-grande-que-el-pacto-historico-para-elecciones-de-2027/",
+        "resumen": "Así estará conformada la coalición de la oposición en las elecciones regionales del 2027.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Petro anuncia coalición más grande que el Pacto Histórico para elecciones de 2027",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
       {
         "titulo": "Empresarios piden acuerdo en el incremento del salario mínimo pese a brecha de 160000 pesos",
         "url": "https://www.valoraanalitik.com/empresarios-insisten-en-salida-negociada-para-el-aumento-del-salario-minimo-en-colombia-a-pesar-de-distancia-de-160-000/",
@@ -483,129 +603,129 @@
         "publicacion": "",
         "titulo_fuente": "La encrucijada de la deuda pública en Colombia: entre la urgencia de caja y la sostenibilidad fiscal",
         "capturado": "2026-12-08T10:18:45-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio local sufrirá fuerte presión en 2027: analistas alertan que rebasaría los cuatro mil pesos",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-tendria-fuerte-presion-en-2027-expertos-advierten-que-podria-superar-los-4-000/",
-        "resumen": "El dólar en Colombia tendría un año de alta volatilidad. Un informe revela qué tendría que pasar para que la divisa se dispare mucho más.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia tendría fuerte presión en 2027: expertos advierten que podría superar los $4.000",
-        "capturado": "2026-12-08T10:18:45-05:00"
-      },
-      {
-        "titulo": "Modificaciones en el desembolso de la prima navideña de 2026: conozca la bonificación que recibirá",
-        "url": "https://www.valoraanalitik.com/prima-de-navidad-de-2026-tendra-cambios-en-su-pago-tome-nota-al-dinero-adicional-que-le-debe-llegar/",
-        "resumen": "Miles de trabajadores podrían recibir una prima de Navidad diferente en 2026. Revise qué debe tener en cuenta para que no le paguen menos.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Prima de Navidad de 2026 tendrá cambios en su pago: tome nota al dinero adicional que le debe llegar",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Aseguran que el salario mínimo colombiano tendrá que subir mínimo esta cifra para el año 2027",
-        "url": "https://www.valoraanalitik.com/confirmado-salario-minimo-en-colombia-debe-aumentar-al-menos-este-monto-para-2027/",
-        "resumen": "Millones de trabajadores están pendientes de la negociación del salario mínimo en Colombia para 2027. Hay una cifra que marcará el punto de partida.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Confirmado: Salario mínimo en Colombia debe aumentar al menos este monto para 2027",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Con el aval a los 42,65 billones de pesos, Galán saca adelante el presupuesto bogotano de 2027",
-        "url": "https://www.valoraanalitik.com/galan-logra-aprobacion-de-presupuesto-de-bogota-para-2027-por-4265-billones/",
-        "resumen": "La inversión es el principal componente del presupuesto, con recursos para infraestructura, movilidad, educación, salud y programas sociales.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Galán logra aprobación de presupuesto de Bogotá para 2027 por $42,65 billones",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Noviembre cierra con inflación interanual de 6,62 % en Colombia y supera el pronóstico bursátil",
-        "url": "https://www.valoraanalitik.com/inflacion-en-colombia-llego-al-662-anual-en-noviembre-y-supero-la-proyeccion-del-mercado/",
-        "resumen": "La inflación en Colombia aceleró frente a octubre y completó una variación anual de 6,62 %. Alimentos, restaurantes y servicios presionaron el costo de vida.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Inflación en Colombia llegó al 6,62 % anual en noviembre y superó la proyección del mercado",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Tributo al carbono en la Ley de Rescate Económico: el recargo que podría pasar a energía, vivienda e industria",
-        "url": "https://www.valoraanalitik.com/impuesto-al-carbono-en-ley-de-rescate-economico-el-costo-que-amenaza-con-trasladarse-a-energia-vivienda-e-industria/",
-        "resumen": "Un incremento significativo del impuesto al carbono podría encarecer una fuente energética clave para varios sectores industriales y productivos en el país.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Impuesto al carbono en Ley de Rescate Económico: el costo que amenaza con trasladarse a energía, vivienda e industria",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Moody's advierte que el déficit fiscal colombiano pone en riesgo la nota de su deuda soberana",
-        "url": "https://www.valoraanalitik.com/desbalance-fiscal-de-colombia-amenaza-la-sostenibilidad-de-su-calificacion-soberana-segun-moodys/",
-        "resumen": "Uno de los aspectos más críticos analizados por la calificadora es la evolución del endeudamiento público, que llegaría al 64 % del PIB.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Desbalance fiscal de Colombia amenaza la sostenibilidad de su calificación soberana, según Moody’s",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Catorce nuevas rutas aéreas internacionales operarán desde varias ciudades del país",
-        "url": "https://www.valoraanalitik.com/colombia-estrena-14-rutas-aereas-internacionales-estos-son-los-nuevos-vuelos-disponibles-en-varias-ciudades/",
-        "resumen": "Colombia tendrá 14 nuevas rutas aéreas internacionales entre agosto y diciembre de 2026, con conexiones a ocho países y más de 11.400 sillas semanales.",
-        "autor": "",
-        "subseccion": "Aerolineas colombia",
-        "publicacion": "",
-        "titulo_fuente": "Colombia estrena 14 rutas aéreas internacionales: estos son los nuevos vuelos disponibles en varias ciudades",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "El catorce de diciembre la plenaria de la Cámara discutirá la tributaria de De la Espriella",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-de-abelardo-de-la-espriella-llegara-a-plenaria-de-camara-el-14-de-diciembre/",
-        "resumen": "La próxima semana el Congreso tiene previsto reactivar discusiones de ley de rescate, ley antitrámites y control fiscal a Contraloría.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria de Abelardo de la Espriella llegará a plenaria de Cámara el 14 de diciembre",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "El salario integral variará en el país conforme al mínimo proyectado para dos mil veintisiete",
-        "url": "https://www.valoraanalitik.com/salario-integral-tendra-nuevo-valor-en-colombia-asi-cambiara-con-el-minimo-de-2027/",
-        "resumen": "El salario integral está atado al mínimo legal y subirá cuando se defina el ajuste de 2027. Empresas y trabajadores deben revisar sus contratos.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Salario integral tendrá nuevo valor en Colombia: así cambiará con el mínimo de 2027",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Inversionistas nuevos llegan a Café Oma para relanzar su operación comercial en Colombia",
-        "url": "https://www.valoraanalitik.com/cafe-oma-nuevos-inversionistas/",
-        "resumen": "Restcafé, operadora de la marca, busca fortalecer su operación tras acuerdo con acreedores. Esta nueva etapa estará liderada por Rodrigo Tercero Gómez.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Café Oma tendrá nuevos inversionistas; planea estrategia para recuperar su negocio en Colombia",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Venta de humanoides y perros robot en Colombia: precios y funciones actuales",
-        "url": "https://www.valoraanalitik.com/perros-robot-y-humanoides-ya-se-venden-en-colombia-estos-son-sus-precios-y-lo-que-pueden-hacer/",
-        "resumen": "Los robots de cuatro patas y los humanoides ya tienen precios en el mercado colombiano. Hay modelos para entretenimiento, educación, vigilancia e industria.",
-        "autor": "",
-        "subseccion": "Ultimas tecnologia",
-        "publicacion": "",
-        "titulo_fuente": "Perros robot y humanoides ya se venden en Colombia: estos son sus precios y lo que pueden hacer",
-        "capturado": "2026-12-07T22:43:16-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Visa ubica a Colombia como la tercera nación con mayor aumento de emprendedores que usan IA",
+        "url": "https://www.valoraanalitik.com/colombia-el-tercer-pais-donde-mas-crecen-los-emprendedores-que-utilizan-inteligencia-artificial-visa/",
+        "resumen": "El ranking de Visa contempla 74 mercados y ubica a Colombia en la tercera posición, después de Puerto Rico y Egipto.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Colombia, el tercer país donde más crecen los emprendedores que utilizan inteligencia artificial: Visa",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Podría fijarse el incremento del salario mínimo para 2027 el próximo lunes según informe",
+        "url": "https://www.valoraanalitik.com/relevante-proximo-lunes-podria-definirse-porcentaje-de-aumento-del-salario-minimo-para-2027/",
+        "resumen": "La negociación del salario mínimo de 2027 dio un giro tras tres años sin consenso. Sindicatos y empresarios acercaron posiciones.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Próximo lunes podría definirse porcentaje de aumento del salario mínimo para 2027",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Pei gestionará trece billones tras concretarse la mayor transacción inmobiliaria colombiana de 2026",
+        "url": "https://www.valoraanalitik.com/pei-cerro-compra-activos-terranum/",
+        "resumen": "Pei concluyó la compra de Connecta en Bogotá y Cortezza en Medellín, además de parques industriales, entre otros, que pertenecían a Terranum.",
+        "autor": "",
+        "subseccion": "Bolsa de valores",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Así se hizo el negocio inmobiliario más grande de Colombia en 2026; Pei administrará $13 billones",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "El ahorro respaldado por la Fundación Grupo Social que impulsó el negocio de café de Don Luis",
+        "url": "https://www.valoraanalitik.com/el-ahorro-que-le-permitio-a-don-luis-hacer-crecer-su-negocio-de-cafe-y-abrir-su-propio-local-con-apoyo-de-la-fundacion-grupo-social/",
+        "resumen": "El ahorro se convirtió en una pieza fundamental para avanzar hacia sus metas. Sin embargo, también entendieron la importancia de contar con un respaldo.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "El ahorro que le permitió a Don Luis hacer crecer su negocio de café y abrir su propio local, con apoyo de la Fundación Grupo Social",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Fundador y CEO de Folionet afirma que en Colombia hay optimismo moderado y gran oportunidad",
+        "url": "https://www.valoraanalitik.com/en-colombia-el-optimismo-es-moderado-pero-la-oportunidad-muy-buena-fundador-y-ceo-de-folionet/",
+        "resumen": "Desde su perspectiva, Colombia cuenta con oportunidades de inversión que, en ocasiones, son subestimadas por los propios colombianos.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "“En Colombia el optimismo es moderado pero la oportunidad muy buena”: fundador y CEO de Folionet",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Federación Nacional de Cafeteros y Grupo Argos otorgan nueva casa a hogar cafetero en Sevilla, Valle del Cauca",
+        "url": "https://www.valoraanalitik.com/fnc-y-grupo-argos-entregaron-una-nueva-vivienda-en-valle-del-cauca/",
+        "resumen": "Esta entrega hace parte de las 235 viviendas previstas por Adopta un Hogar en el Valle del Cauca.",
+        "autor": "",
+        "subseccion": "Adopta un hogar",
+        "publicacion": "",
+        "titulo_fuente": "Federación Nacional de Cafeteros y Grupo Argos entregaron una nueva vivienda a familia cafetera en Sevilla, Valle del Cauca",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Grupo GreenLand obtiene galardón nacional debido a su labor con la sostenibilidad",
+        "url": "https://www.valoraanalitik.com/grupo-greenland-recibe-reconocimiento-nacional-por-su-compromiso-con-la-sostenibilidad/",
+        "resumen": "El Grupo fue reconocido por su apuesta por una producción agroindustrial regenerativa y su evolución hacia un modelo de agricultura más sostenible.",
+        "autor": "",
+        "subseccion": "Sostenibilidad",
+        "publicacion": "",
+        "titulo_fuente": "Grupo GreenLand recibe reconocimiento nacional por su compromiso con la sostenibilidad",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Relevante | PazdelRío informa canje de títulos y designación de Jorge Mario Velásquez en su Junta Directiva",
+        "url": "https://www.valoraanalitik.com/pazdelrio-conversion-acciones-junta/",
+        "resumen": "La siderúrgica informó que la relación de conversión aprobada por los accionistas y será uno a uno, es decir, un título ordinario por uno preferencial.",
+        "autor": "",
+        "subseccion": "Bolsa de valores",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | PazdelRío anuncia conversión de acciones y nombramiento de Jorge Mario Velásquez en su Junta Directiva",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Ron Viejo de Caldas y Aguardiente Amarillo rebasan los 11 millones de unidades vendidas en Antioquia",
+        "url": "https://www.valoraanalitik.com/ron-viejo-de-caldas-y-aguardiente-amarillo-superaron-los-11-millones-de-botellas-vendidas-en-antioquia/",
+        "resumen": "La Industria Licorera de Caldas reportó un crecimiento del 27 % en su red de tenderos en el departamento, que llegó a 6.400 establecimientos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Ron Viejo de Caldas y Aguardiente Amarillo superaron los 11 millones de botellas vendidas en Antioquia",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "José Félix Lafaurie dimite a la dirección de Fedegán tras 22 años en el puesto",
+        "url": "https://www.valoraanalitik.com/jose-felix-lafaurie-renuncia-a-la-presidencia-de-fedegan-tras-22-anos-en-el-cargo/",
+        "resumen": "La Junta Directiva deberá definir quién asumirá su reemplazo, la elección estaría prevista para el próximo 15 de diciembre.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "José Félix Lafaurie renuncia a la presidencia de Fedegán tras 22 años en el cargo",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Pei emite papeles para cerrar la mayor transacción inmobiliaria colombiana de 2026 sin nueva deuda",
+        "url": "https://www.valoraanalitik.com/pei-emite-titulos-no-tomara-mas-deuda/",
+        "resumen": "La emisión permite a Pei avanzar en la compra del portafolio de Terranum sin adquirir nueva deuda con el sector financiero.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Pei emite títulos para finiquitar el negocio inmobiliario más grande de Colombia en 2026; no tomará más deuda",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
+      {
+        "titulo": "Los motivos de los gremios para elevar el salario mínimo de 2027 en un 6,7 por ciento",
+        "url": "https://www.valoraanalitik.com/las-razones-de-los-gremios-para-aumentar-67-el-salario-minimo-de-2027/",
+        "resumen": "Gremios se alejan de la propuesta sindical y plantean aumento del 6,77 % al salario mínimo: quedaría en $1,86 millones.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Las razones de los gremios para aumentar 6,7 % el salario mínimo de 2027",
+        "capturado": "2026-12-11T23:01:22-05:00"
+      },
       {
         "titulo": "Pei planea colocar papeles por $777.000 millones respaldados en centros comerciales",
         "url": "https://www.valoraanalitik.com/pei-prepara-emision-de-titulos-por-777-000-millones-respaldada-por-centros-comerciales/",
@@ -1085,126 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Factores geopolíticos que deberán vigilar las empresas colombianas en 2027: oportunidades que tiene el país",
         "capturado": "2026-12-05T18:25:11-05:00"
-      },
-      {
-        "titulo": "Colombia sella pacto para impulsar ventas externas de mipymes hacia Chile México y Perú",
-        "url": "https://www.valoraanalitik.com/colombia-firma-acuerdo-para-facilitar-las-exportaciones-de-mipymes-a-chile-mexico-y-peru/",
-        "resumen": "El Gobierno de De la Espriella firmó un acuerdo para facilitar que las mipymes colombianas lleguen a nuevos mercados y amplíen sus exportaciones.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Colombia firma acuerdo para facilitar las exportaciones de mipymes a Chile, México y Perú",
-        "capturado": "2026-12-05T18:25:11-05:00"
-      },
-      {
-        "titulo": "Primicia | La pizzería más destacada de Colombia entra al mercado de cerveza artesanal y alista locales",
-        "url": "https://www.valoraanalitik.com/mejor-pizzeria-colombia-cerveza-pizzardi/",
-        "resumen": "Pizzardi lanzará dos referencias de cerveza y proyecta abrir dos sedes físicas en 2027. Espera aumentar en 70 % sus ventas este año.",
-        "autor": "",
-        "subseccion": "Restaurantes gastronomia",
-        "publicacion": "",
-        "titulo_fuente": "Primicia | La mejor pizzería de Colombia incursiona en el negocio de la cerveza artesanal: prepara nuevas tiendas",
-        "capturado": "2026-12-05T12:25:37-05:00"
-      },
-      {
-        "titulo": "Alza de 133 % en combustible aéreo: IATA detalla motivos de alerta por tributo al carbono",
-        "url": "https://www.valoraanalitik.com/iata-explica-por-que-preocupa-nuevo-impuesto-al-carbono/",
-        "resumen": "El gremio advierte que el aumento elevaría los costos de las aerolíneas. ¿Quiénes serían los más afectados?",
-        "autor": "",
-        "subseccion": "Aerolineas colombia",
-        "publicacion": "",
-        "titulo_fuente": "Combustible de aviación subió 133 %: IATA explica por qué preocupa nuevo impuesto al carbono",
-        "capturado": "2026-12-05T12:25:37-05:00"
-      },
-      {
-        "titulo": "Terpel comprará activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
-        "url": "https://www.valoraanalitik.com/terpel-adquirira-activos-de-21-estaciones-de-servicio-de-almacenes-exito-en-colombia/",
-        "resumen": "La materialización del negocio de Terpel y Éxito está pendiente del cumplimiento de condiciones habituales en este tipo de operaciones.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Terpel adquirirá activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria: así variarán tributos a empresas, cerveza y diésel; senadora anuncia demanda",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-asi-cambiarian-los-impuestos-a-empresas-cerveza-y-diesel-senadora-anuncia-demanda/",
-        "resumen": "Congresistas advierten impacto al bolsillo para los colombianos clase media y critican beneficios para empresas.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria: así cambiarían los impuestos a empresas, cerveza y diésel; senadora anuncia demanda",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Sueldo de los colombianos: nuevo estudio muestra cuántos empleados elevaron sus entradas en 2026",
-        "url": "https://www.valoraanalitik.com/salario-de-los-colombianos-nuevo-estudio-revela-cuantos-trabajadores-mejoraron-ingresos-en-2026/",
-        "resumen": "Aumentos de salario, ascensos y primeros empleos hacen parte del estudio que también anticipa qué habilidades podrían abrir nuevas oportunidades en 2027.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Salario de los colombianos: nuevo estudio revela cuántos trabajadores mejoraron sus ingresos en 2026",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Air-e sufre embargo judicial de $260.924 millones por pasivos con ISA y Transelca",
-        "url": "https://www.valoraanalitik.com/air-e-embargo-judicial-deudas-isa-transelca/",
-        "resumen": "La decisión significa que Air-e dejará de recibir una parte de los pagos que le hacen otras empresas del sector eléctrico por utilizar sus redes.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Air-e enfrenta embargo judicial de $260.924 millones por deudas con ISA y Transelca",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Brookfield compra control mayoritario en Verano Energy y apoyará inversiones en Latinoamérica",
-        "url": "https://www.valoraanalitik.com/brookfield-adquiere-participacion-mayoritaria-en-verano-energy-y-respaldara-inversiones-en-latinoamerica/",
-        "resumen": "La operación se produce en un contexto de crecimiento de la demanda eléctrica regional y de mayores necesidades de flexibilidad en los sistemas de energía.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Brookfield adquiere participación mayoritaria en Verano Energy y respaldará inversiones en Latinoamérica",
-        "capturado": "2026-12-04T19:03:57-05:00"
-      },
-      {
-        "titulo": "Reconocida aerolínea modifica su imagen luego de 22 años y muestra su nuevo nombre y aeronaves",
-        "url": "https://www.valoraanalitik.com/una-de-las-aerolineas-mas-famosas-del-mundo-cambia-de-identidad-tras-22-anos-asi-cambiara-su-nombre-y-aviones/",
-        "resumen": "Tras más de dos décadas, el grupo detrás de una de las aerolíneas más reconocidas del mundo prepara una transformación que también llega a sus aviones.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Una de las aerolíneas más famosas del mundo cambia de identidad tras 22 años: así cambiará su nombre y aviones",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Grupo Argos, Eafit, EIA y CES otorgan becas universitarias en Antioquia mediante Generación A",
-        "url": "https://www.valoraanalitik.com/grupo-argos-eafit-eia-y-ces-entregaron-becas-de-pregrado-a-jovenes-de-antioquia-con-generacion-a/",
-        "resumen": "Los nuevos becarios provienen de Apartadó, Bello, El Carmen de Viboral, Girardota, Medellín, Santa Bárbara y Támesis.",
-        "autor": "",
-        "subseccion": "Grupo argos",
-        "publicacion": "",
-        "titulo_fuente": "Grupo Argos, Eafit, EIA y CES entregaron becas de pregrado a jóvenes de Antioquia con Generación A",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Gustavo Gómez asume la presidencia ejecutiva de Riopaila Castilla tras ser CFO durante 8 años",
-        "url": "https://www.valoraanalitik.com/gustavo-gomez-presidente-riopaila-castilla/",
-        "resumen": "Gómez se ha desempeñado como gerente financiero y administrativo durante los últimos ocho años. Reemplazará en la posición a Pedro Cardona.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Gustavo Gómez es el nuevo presidente ejecutivo de Riopaila Castilla, luego de 8 años como su CFO",
-        "capturado": "2026-12-04T12:21:27-05:00"
-      },
-      {
-        "titulo": "Grupo Trinity llega a Estados Unidos e inaugura el club de pádel y pickleball más grande de Texas",
-        "url": "https://www.valoraanalitik.com/grupo-trinity-estados-unidos-padel-texas/",
-        "resumen": "Con su llegada a EE. UU. el conglomerado colombiano suma un nuevo mercado a su portafolio que ya abarca España, Canadá y Costa Rica.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Grupo Trinity expande su operación a Estados Unidos y abre el club más grande de pádel y pickleball en Texas",
-        "capturado": "2026-12-04T12:21:27-05:00"
       }
     ]
   }
