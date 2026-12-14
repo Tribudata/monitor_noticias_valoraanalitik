@@ -1,9 +1,109 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-13T19:04:01-05:00",
-  "nuevos_en_esta_corrida": 14,
+  "actualizado": "2026-12-14T09:45:54-05:00",
+  "nuevos_en_esta_corrida": 15,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Gobierno enviará a Estados Unidos a cuatro sospechosos por ataque contra De la Espriella",
+        "url": "https://www.valoraanalitik.com/gobierno-extraditara-a-ee-uu-a-cuatro-presuntos-responsables-de-atentado-contra-de-la-espriella/",
+        "resumen": "De acuerdo con las autoridades, los hechos estarían relacionados con el frente Franco Benavides.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno extraditará a EE. UU. a cuatro presuntos responsables de atentado contra De la Espriella",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Destacado | Avianca volará por primera vez a China gracias a acuerdo con Air China",
+        "url": "https://www.valoraanalitik.com/avianca-llegara-por-primera-vez-a-china-alianza-air-china/",
+        "resumen": "Con este acuerdo, la firma ofrecerá vuelos hacia Pekín operados por Air China en conexión vía Madrid, Barcelona y Londres.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Avianca llegará por primera vez a China mediante alianza con Air China",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Dólar en Colombia inicia al alza a la espera de la reforma tributaria del Ejecutivo",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-pendiente-de-que-se-defina-la-reforma-tributaria-del-gobierno/",
+        "resumen": "Esto es lo que mueve al dólar en Colombia al inicio de la jornada de este 14 de diciembre.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia arranca al alza pendiente de que se defina la reforma tributaria del Gobierno",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "De la Espriella tumbará reforma al aseo firmada por Petro: modificaciones a echar atrás",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-derogara-reforma-al-servicio-de-aseo-de-petro/",
+        "resumen": "El Ministerio de Vivienda señala que la norma del Gobierno anterior carece de «justificación debida y rigurosa para su expedición».",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella derogará reforma al servicio de aseo decretada por Petro este año: los cambios que se reversarán",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Fitch: Costo del dinero e inflación afectarán banca colombiana en 2027; liquidez firme",
+        "url": "https://www.valoraanalitik.com/fitch-presion-bancos-colombianos-2027/",
+        "resumen": "Fitch espera que créditos comerciales impulsen una recuperación gradual; capacidad de pago de los hogares restringirá préstamos de consumo.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Fitch: Tasas de interés e inflación presionarán a los bancos colombianos en 2027; activos y liquidez seguirán estables",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Centro Democrático fija exigencias para la tributaria previo a su segundo debate",
+        "url": "https://www.valoraanalitik.com/centro-democratico-pone-condiciones-a-la-reforma-tributaria-antes-de-su-segundo-debate/",
+        "resumen": "Con cerca de 3.000 proposiciones radicadas y diferencias entre las bancadas, el proyecto entra en una etapa determinante para su aprobación.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Centro Democrático pone condiciones a la reforma tributaria antes de su segundo debate",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Alza en la inflación colombiana dependerá de este elemento y se prevé otro incremento",
+        "url": "https://www.valoraanalitik.com/cierre-de-la-inflacion-en-colombia-estara-condicionado-por-este-factor-es-inevitable-un-nuevo-repunte/",
+        "resumen": "El golpe por la inflación en Colombia lo sentirán los hogares hasta casi mediados del año entrante",
+        "autor": "",
+        "subseccion": "Inflación",
+        "publicacion": "",
+        "titulo_fuente": "Cierre de la inflación en Colombia estará condicionado por este factor: Es inevitable un nuevo repunte",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Premercado | Mercados inician semana arriba: Asia sube y futuros de Wall Street proyectan alzas",
+        "url": "https://www.valoraanalitik.com/premercado-bolsas-arrancan-semana-al-alza-asia-repunta-y-futuros-de-wall-street-anticipan-ganancias/",
+        "resumen": "También habrá atención sobre el encuentro entre Donald Trump y Xi Jinping, en el marco de las reuniones del G20 en Miami.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Bolsas arrancan semana al alza: Asia repunta y futuros de Wall Street anticipan ganancias",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Augusto Beltrán, nuevo líder de Fedegán, centra su labor en productividad y ventas externas",
+        "url": "https://www.valoraanalitik.com/augusto-beltran-nuevo-presidente-de-fedegan-pone-foco-en-la-productividad-y-exportaciones/",
+        "resumen": "Beltrán asumirá la representación de los productores ganaderos y la interlocución institucional del gremio.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Augusto Beltrán, nuevo presidente de Fedegán, pone foco en la productividad y exportaciones",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Detalles del millonario recorte de gasto del gobierno De la Espriella: el ahorro en personal",
+        "url": "https://www.valoraanalitik.com/asi-sera-el-billonario-recorte-en-el-gasto-del-gobierno-de-la-espriella-cuanto-se-recortara-en-nomina/",
+        "resumen": "El gobierno De la Espriella ha dejado en claro que el rescate fiscal, en su mayor proporción, llegará desde el Estado",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Así será el billonario recorte en el gasto del gobierno De la Espriella: ¿Cuánto se ahorrará en nómina?",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
       {
         "titulo": "Norma de salvamento en fase decisiva: pasará a debates en plenarias del Legislativo este 15 de diciembre",
         "url": "https://www.valoraanalitik.com/ley-de-rescate-en-recta-final-entrara-a-discusiones-en-plenarias-del-congreso-este-15-de-diciembre/",
@@ -503,109 +603,59 @@
         "publicacion": "",
         "titulo_fuente": "De Harvard y MIT a las regiones de Colombia: así pueden vincularse empresas y municipios para buscar recursos de cooperación internacional",
         "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "CAF prevé emitir $1,3 billones en la Bolsa de Colombia en cuatro años para financiar iniciativas sociales",
-        "url": "https://www.valoraanalitik.com/caf-bolsa-de-colombia-proyectos-sociales/",
-        "resumen": "El banco multilateral retornó al mercado de capitales colombianos tras 17 años. Proyecta aumentar financiaciones en moneda local.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "CAF espera colocar $1,3 billones en la Bolsa de Colombia en cuatro años para financiar proyectos sociales",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Grupo Plata acelera desembolso de US$400 millones en Colombia y alista nuevos créditos",
-        "url": "https://www.valoraanalitik.com/grupo-plata-acelera-inversion-de-us400-millones-en-colombia-y-prepara-nuevos-productos-de-credito/",
-        "resumen": "Grupo Plata está relacionada con los objetivos de inclusión financiera y ampliación del acceso al crédito formal.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Grupo Plata acelera inversión de US$400 millones en Colombia y prepara nuevos productos de crédito",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Alcaldía de Bogotá inyectaría $220.000 millones a la ETB y este es el método previsto",
-        "url": "https://www.valoraanalitik.com/bogota-podria-capitalizar-a-etb-por-220-000-millones-asi-funcionaria-la-operacion/",
-        "resumen": "Bogotá recibió autorización para capitalizar a ETB hasta por $220.000 millones mediante acciones. La operación todavía debe cumplir varios requisitos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Bogotá podría capitalizar a ETB por $220.000 millones: así funcionaría la operación",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Fabricación nacional dinamiza su expansión y registra su marca más alta en más de un año",
-        "url": "https://www.valoraanalitik.com/industria-colombiana-acelera-su-crecimiento-y-alcanza-su-mejor-resultado-en-mas-de-un-ano/",
-        "resumen": "La industria colombiana repuntó en noviembre: aumentaron la producción, los pedidos y las compras de insumos, mientras el empleo volvió a crecer.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Industria colombiana acelera su crecimiento y alcanza su mejor resultado en más de un año",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Producción de palma en el país sube a niveles históricos y el carburante SAF surge como opción",
-        "url": "https://www.valoraanalitik.com/sector-palmero-en-colombia-crece-a-cifras-record-combustible-saf-es-la-nueva-oportunidad/",
-        "resumen": "El presidente de Morano Grupo, Jorge Camilo Gnecco, explicó a Valora Analitik cómo la expansión hacia EE.UU., Europa y África sostienen su plan de crecimiento.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Sector palmero en Colombia crece a cifras récord; combustible SAF es la nueva oportunidad",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Aseguran que Germán Bahamón, jefe de Fedecafé, encabezará el Consejo Gremial Nacional en 2027",
-        "url": "https://www.valoraanalitik.com/confirmado-german-bahamon-gerente-de-la-federacion-de-cafeteros-liderara-el-consejo-gremial-nacional-en-2027/",
-        "resumen": "Germán Bahamón asumirá la presidencia del Consejo Gremial Nacional en 2027, como lo había anticipado Valora Analitik. Raquel Garavito será la vicepresidenta.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Confirmado: Germán Bahamón, gerente de la Federación de Cafeteros, liderará el Consejo Gremial Nacional en 2027",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Emisor avisa que obligaciones de ciudadanos con fintechs y establecimientos van al alza",
-        "url": "https://www.valoraanalitik.com/banrep-advierte-que-deudas-de-colombianos-con-fintechs-y-comercios-van-en-aumento/",
-        "resumen": "El Reporte de estabilidad financiera revela un incremento en la carga financiera de las familias y señales tempranas de mora en cartera.",
-        "autor": "",
-        "subseccion": "Banco de la republica",
-        "publicacion": "",
-        "titulo_fuente": "BanRep advierte que deudas de colombianos con fintechs y comercios van en aumento",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "De la Espriella confirma inicio de concesión El Estanquillo-Popayán en 2027 y ofrece más vuelos a Pasto",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-anuncia-activacion-de-concesion-el-estanquillo-popayan-en-2027-y-promete-mas-vuelos-a-pasto/",
-        "resumen": "El presidente Abelardo de la Espriella anunció un paquete de acciones para el departamento de Nariño.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "De la Espriella anuncia activación de concesión El Estanquillo-Popayán en 2027 y promete más vuelos a Pasto",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Emprendimientos de Bogotá lograron US$349 millones en el primer semestre de 2026, duplicando la cifra previa",
-        "url": "https://www.valoraanalitik.com/startups-bogota-captaron-349-millones-2026/",
-        "resumen": "Bogotá concentró el 88 % de los recursos captados por estas empresas en Colombia, de acuerdo con Invest in Bogotá.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Startups de Bogotá captaron US$349 millones en el primer semestre de 2026, más del doble que un año atrás",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Remuneración básica de 2027: administración De la Espriella alzaría la cifra en dos dígitos",
-        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-gobierno-de-la-espriella-sorprenderia-con-un-aumento-de-dos-digitos/",
-        "resumen": "El salario mínimo de 2027 mantiene en expectativa a millones de trabajadores. Una versión sobre la cifra que analiza el Gobierno podría cambiar la negociación.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo de 2027: Gobierno De la Espriella sorprendería con un aumento de dos dígitos",
-        "capturado": "2026-12-09T23:28:44-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Avianca operará por primera vez en China gracias a una alianza con Air China",
+        "url": "https://www.valoraanalitik.com/avianca-llegara-por-primera-vez-a-china-alianza-air-china/",
+        "resumen": "Con este acuerdo, la firma ofrecerá vuelos hacia Pekín operados por Air China en conexión vía Madrid, Barcelona y Londres.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Avianca llegará por primera vez a China mediante alianza con Air China",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Latam Airlines Colombia considera el SAF como vía para fomentar producción y exportación local",
+        "url": "https://www.valoraanalitik.com/latam-airlines-colombia-ve-en-el-saf-una-oportunidad/",
+        "resumen": "La aerolínea propone medidas para desarrollar la cadena de valor de este combustible, atraer inversiones y vincular a pequeños y medianos proveedores.",
+        "autor": "",
+        "subseccion": "Sostenibilidad",
+        "publicacion": "",
+        "titulo_fuente": "Latam Airlines Colombia ve en el SAF una oportunidad para impulsar la producción y exportación en Colombia",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "De la Espriella anulará la reforma al aseo de Petro este año y estas serán las modificaciones",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-derogara-reforma-al-servicio-de-aseo-de-petro/",
+        "resumen": "El Ministerio de Vivienda señala que la norma del Gobierno anterior carece de «justificación debida y rigurosa para su expedición».",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella derogará reforma al servicio de aseo decretada por Petro este año: los cambios que se reversarán",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Estrategia para transformar los incentivos laborales de los trabajadores en ahorro y eficiencia tributaria",
+        "url": "https://www.valoraanalitik.com/como-convertir-los-incentivos-laborales-para-los-empleados-en-una-estrategia-de-ahorro/",
+        "resumen": "El cierre fiscal abre una oportunidad para que las empresas integren la planeación tributaria con estrategias de ahorro, inversión y retención del talento.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "¿Cómo convertir los incentivos laborales para los empleados en una estrategia de ahorro y eficiencia tributaria?",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
+      {
+        "titulo": "Augusto Beltrán asume la presidencia de Fedegán enfocándose en productividad y ventas externas",
+        "url": "https://www.valoraanalitik.com/augusto-beltran-nuevo-presidente-de-fedegan-pone-foco-en-la-productividad-y-exportaciones/",
+        "resumen": "Beltrán asumirá la representación de los productores ganaderos y la interlocución institucional del gremio.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Augusto Beltrán, nuevo presidente de Fedegán, pone foco en la productividad y exportaciones",
+        "capturado": "2026-12-14T09:45:54-05:00"
+      },
       {
         "titulo": "Directora de la ANDI alerta peligros si el salario mínimo 2027 sube más que la inflación y productividad",
         "url": "https://www.valoraanalitik.com/salario-minimo-2027-presidenta-de-la-andi-advierte-sobre-riesgos-de-un-aumento-por-encima-de-la-inflacion-y-la-productividad/",
@@ -1154,56 +1204,6 @@
         "subseccion": "Finanzaspersonales",
         "publicacion": "",
         "titulo_fuente": "Salario integral tendrá nuevo valor en Colombia: así cambiará con el mínimo de 2027",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Café Oma sumará nuevos socios; prepara estrategia para reflotar su operación en Colombia",
-        "url": "https://www.valoraanalitik.com/cafe-oma-nuevos-inversionistas/",
-        "resumen": "Restcafé, operadora de la marca, busca fortalecer su operación tras acuerdo con acreedores. Esta nueva etapa estará liderada por Rodrigo Tercero Gómez.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Café Oma tendrá nuevos inversionistas; planea estrategia para recuperar su negocio en Colombia",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Llegan a Colombia robots humanoides y caninos con precios y funciones revelados",
-        "url": "https://www.valoraanalitik.com/perros-robot-y-humanoides-ya-se-venden-en-colombia-estos-son-sus-precios-y-lo-que-pueden-hacer/",
-        "resumen": "Los robots de cuatro patas y los humanoides ya tienen precios en el mercado colombiano. Hay modelos para entretenimiento, educación, vigilancia e industria.",
-        "autor": "",
-        "subseccion": "Ultimas tecnologia",
-        "publicacion": "",
-        "titulo_fuente": "Perros robot y humanoides ya se venden en Colombia: estos son sus precios y lo que pueden hacer",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Segunda puja por derechos de edificación deja a Bogotá más de $10.000 millones",
-        "url": "https://www.valoraanalitik.com/bogota-logra-mas-de-10-000-millones-en-segunda-subasta-de-derechos-de-construccion/",
-        "resumen": "El mecanismo habilita metros cuadrados adicionales en zonas estratégicas de Bogotá.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Bogotá logra más de $10.000 millones en segunda subasta de derechos de construcción",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Felipe Saruma encabeza la reciente publicidad de la marca antioqueña Mattelsa",
-        "url": "https://www.valoraanalitik.com/felipe-saruma-mattelsa-nueva-campana-mattelsa-lab/",
-        "resumen": "La campaña con Felipe Saruma fue presentada bajo el concepto Mattelsa LAB.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Felipe Saruma protagoniza la nueva campaña de Mattelsa, la marca paisa de streetwear",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella dialoga con Gilinski para salvar Ingenio La Cabaña",
-        "url": "https://www.valoraanalitik.com/gobierno-conversaciones-gilinski-la-cabana/",
-        "resumen": "El ministro de Comercio, Industria y Turismo, Mauricio Gómez Amín, reveló que se trabaja en evitar la pérdida de 5.000 empleos antes de acabar el año.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella adelanta conversaciones con Gilinski para evaluar rescate de Ingenio La Cabaña",
         "capturado": "2026-12-07T22:43:16-05:00"
       }
     ]
