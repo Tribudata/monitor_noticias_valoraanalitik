@@ -1,9 +1,99 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-13T03:28:07-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-13T19:04:01-05:00",
+  "nuevos_en_esta_corrida": 14,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Norma de salvamento en fase decisiva: pasará a debates en plenarias del Legislativo este 15 de diciembre",
+        "url": "https://www.valoraanalitik.com/ley-de-rescate-en-recta-final-entrara-a-discusiones-en-plenarias-del-congreso-este-15-de-diciembre/",
+        "resumen": "El proyecto será anunciado mañana lunes 14 de diciembre en las plenarias de Cámara y Senado.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Ley de rescate en recta final: entrará a discusiones en plenarias del Congreso este 15 de diciembre",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Presidente De la Espriella señala a Gustavo Petro e Iván Cepeda de impulsar aliados para que lo maten",
+        "url": "https://www.valoraanalitik.com/presidente-de-la-espriella-acusa-a-gustavo-petro-e-ivan-cepeda-de-aupar-a-sus-complices-para-que-me-asesinen/",
+        "resumen": "Explicó que el modus operandi es el mismo que se usó con el magnicidio del senador Miguel Uribe Turbay.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Presidente De la Espriella acusa a Gustavo Petro e Iván Cepeda de “aupar a sus cómplices para que me asesinen”",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Itaú baja su pronóstico de expansión para el país en 2026 y 2027 por efecto del recorte fiscal",
+        "url": "https://www.valoraanalitik.com/itau-recorta-su-proyeccion-de-crecimiento-para-colombia-en-2026-y-2027-ante-el-impacto-del-ajuste-fiscal/",
+        "resumen": "La entidad argumentó efectos rezagados de las altas tasas de interés, una menor demanda interna y la consolidación de las finanzas públicas.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Itaú recorta su proyección de crecimiento para Colombia en 2026 y 2027 ante el impacto del ajuste fiscal",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Sueldo básico 2027: lideresa de la ANDI avisa peligros de un incremento superior al IPC y la productividad",
+        "url": "https://www.valoraanalitik.com/salario-minimo-2027-presidenta-de-la-andi-advierte-sobre-riesgos-de-un-aumento-por-encima-de-la-inflacion-y-la-productividad/",
+        "resumen": "Manifestó su preocupación por otras medidas que podrían incrementar los costos laborales de las empresas.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo 2027: presidenta de la ANDI advierte sobre riesgos de un aumento por encima de la inflación y la productividad",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Mandatario Rendón: Antioquia quitará cobro de tasa de seguridad en 2027 tras cumplir metas",
+        "url": "https://www.valoraanalitik.com/gobernador-rendon-antioquia-eliminaria-cobro-de-tasa-de-seguridad-en-2027-tras-cumplir-compromisos/",
+        "resumen": "El mandatario explicó que la decisión responde al cumplimiento de los compromisos adquiridos con los recursos provenientes de este cobro.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobernador Rendón: Antioquia eliminará cobro de tasa de seguridad en 2027 tras cumplir compromisos",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Billete de 2.000 a 100.000: ¿cuales son los que mas se producen en Colombia?",
+        "url": "https://www.valoraanalitik.com/cuales-son-los-billetes-y-monedas-que-mas-se-fabrican-en-colombia/",
+        "resumen": "A noviembre de 2026, el Banco de la República fabricó 1.344 millones de billetes y 1.087 millones de monedas. El de $50.000 lideró la producción.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "De $2.000 a $100.000: ¿cuáles son los billetes que más se fabrican en Colombia?",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Mattelsa planea llevar su marca de moda al exterior en 2028 y reinvierte el 100 % de ganancias",
+        "url": "https://www.valoraanalitik.com/entrevista-mattelsa-apunta-a-expandir-negocio-de-ropa-al-extranjero-en-2028-reinvierte-100-de-utilidades-en-empresa-e-iniciativas-sociales/",
+        "resumen": "Bajo la filosofía de capitalismo regenerativo, Mattelsa reinvierte sus utilidades con una apuesta por la sostenibilidad financiera de sus proyectos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Mattelsa apunta a expandir negocio de ropa al extranjero en 2028; reinvierte 100 % de utilidades en empresa e iniciativas sociales",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Venezuela paga pasivo al BID con respaldo de Estados Unidos y habilita nuevos creditos",
+        "url": "https://www.valoraanalitik.com/venezuela-salda-deuda-con-el-bid-tras-apoyo-de-ee-uu-y-abre-la-puerta-a-nuevos-creditos/",
+        "resumen": "La operación cumple con uno de los objetivos estratégicos del Plan Venezuela Renace.",
+        "autor": "",
+        "subseccion": "Insidevenezuela",
+        "publicacion": "",
+        "titulo_fuente": "Venezuela salda deuda con el BID tras apoyo de EE. UU. y abre la puerta a nuevos créditos",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Naves abandonadas en Colombia: vacio legal entorpece su remocion y costaria recursos al pais",
+        "url": "https://www.valoraanalitik.com/el-problema-de-las-embarcaciones-abandonadas-en-colombia-vacio-legal-dificulta-su-retiro-y-podria-terminar-costandole-dinero-al-estado/",
+        "resumen": "El capitán (r) Marco Olier, de Dimar, reveló a Valora Analitik por qué retirar embarcaciones abandonadas podría salirle caro al Estado. Este es el panorama.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "El problema de las embarcaciones abandonadas en Colombia: vacío legal dificulta su retiro y podría terminar costándole dinero al Estado",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
       {
         "titulo": "Toyota lanza la renovada Hilux en territorio argentino con nuevas funciones y características",
         "url": "https://www.valoraanalitik.com/toyota-presenta-la-nueva-hilux-en-argentina-novedades-y-funcionalidades/",
@@ -513,99 +603,59 @@
         "publicacion": "",
         "titulo_fuente": "Salario mínimo de 2027: Gobierno De la Espriella sorprendería con un aumento de dos dígitos",
         "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "IDEA logra giros récord en 2026 y entregará más de $555.000 millones para carreteras y acueducto en Antioquia",
-        "url": "https://www.valoraanalitik.com/idea-alcanza-desembolsos-historicos-en-2026-y-destinara-mas-de-555-000-millones-a-vias-y-agua-potable-en-antioquia/",
-        "resumen": "El Instituto para el Desarrollo de Antioquia (IDEA) presentó su rendición de cuentas 2026, transmitido por Valora Analitik.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "IDEA alcanza desembolsos históricos en 2026 y destinará más de $555.000 millones a vías y agua potable en Antioquia",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Citi pronostica caída de la divisa en Colombia a $3.200 en 2027 y resalta recorte fiscal con tributaria",
-        "url": "https://www.valoraanalitik.com/citi-proyecta-bajonazo-del-dolar-en-colombia-en-2027/",
-        "resumen": "El equipo de economistas de la entidad prevé una reducción de la tasa de cambio hacia mediados del próximo año y revela previsiones de inflación.",
-        "autor": "",
-        "subseccion": "Monedas",
-        "publicacion": "",
-        "titulo_fuente": "Citi proyecta bajonazo del dólar en Colombia a $3.200 en 2027; destaca ajuste fiscal con reforma tributaria",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "El gravamen predial en Colombia descendería: ajustes a los avalúos catastrales se anularían",
-        "url": "https://www.valoraanalitik.com/impuesto-predial-en-colombia-podria-bajar-reajustes-de-avaluos-catastrales-se-reversarian/",
-        "resumen": "El impuesto predial de 2027 podría cambiar para miles de propietarios. Más de 30 congresistas le pidieron al Gobierno reversar los avaluos catastrales.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Impuesto predial en Colombia podría bajar: reajustes de avalúos catastrales se reversarían",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Cifra de alza de precios impulsa otra advertencia sobre el incremento del sueldo básico en Colombia",
-        "url": "https://www.valoraanalitik.com/dato-de-inflacion-genera-nuevo-llamado-de-atencion-para-aumento-del-salario-minimo-en-colombia/",
-        "resumen": "Los empresarios piden tener presente que la inflación ya viene alta, por lo que el aumento del salario mínimo en Colombia debería ser mesurado",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Dato de inflación genera nuevo llamado de atención para aumento del salario mínimo en Colombia",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "IATA advierte que aerolíneas verían menores utilidades en 2027 por altos precios de carburante",
-        "url": "https://www.valoraanalitik.com/aerolineas-reducirian-sus-ganancias-en-2027-por-altos-costos-del-combustible-advierte-la-iata/",
-        "resumen": "El combustible y los costos operativos presionarían la rentabilidad, pese al crecimiento de pasajeros.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Aerolíneas reducirían sus ganancias en 2027 por altos costos del combustible, advierte la IATA",
-        "capturado": "2026-12-09T08:26:37-05:00"
-      },
-      {
-        "titulo": "De la Espriella informa incremento de 12,10 % en la UPC para 2027 y expone nuevas reglas sanitarias",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-anuncia-aumento-de-1210-en-la-upc-para-2027-y-revela-nuevas-medidas-en-salud/",
-        "resumen": "El incremento aplicaría para los regímenes contributivo y subsidiado. La resolución que fija el ajuste está en consulta pública.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "De la Espriella anuncia aumento de 12,10 % en la UPC para 2027 y revela nuevas medidas en salud",
-        "capturado": "2026-12-09T08:26:37-05:00"
-      },
-      {
-        "titulo": "Ingresos de reforma tributaria de la administración De la Espriella no bastarían para las finanzas",
-        "url": "https://www.valoraanalitik.com/recaudo-de-reforma-tributaria-del-gobierno-de-la-espriella-no-seria-suficiente-para-sanear-las-finanzas-del-pais/",
-        "resumen": "La reforma tributaria del gobierno De la Espriella ahora va a ser discutida en las plenarias de Senado y Cámara",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Recaudo de reforma tributaria del gobierno De la Espriella no sería suficiente para sanear las finanzas del país",
-        "capturado": "2026-12-09T08:26:37-05:00"
-      },
-      {
-        "titulo": "Premercado | Mercados mixtos a la espera de tasas de la FED y con reporte de Nvidia en la mira",
-        "url": "https://www.valoraanalitik.com/premercado-bolsas-mixtas-mientras-esperan-decision-de-tasas-de-la-fed-informe-financiero-de-nvidia-en-la-agenda/",
-        "resumen": "Se espera de forma casi unánime que la Reserva Federal anuncie una subida de tipos de interés de 25 puntos básicos este miércoles.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Bolsas mixtas mientras esperan decisión de tasas de la FED: informe financiero de Nvidia en la agenda",
-        "capturado": "2026-12-09T08:26:37-05:00"
-      },
-      {
-        "titulo": "Índice de precios al consumidor en Colombia no ha tocado techo por fuerte impacto de El Niño",
-        "url": "https://www.valoraanalitik.com/inflacion-en-colombia-estaria-lejos-de-su-pico-fenomeno-de-el-nino-empujara-con-fuerza/",
-        "resumen": "La inflación en Colombia si bien no acabará en el 7 %, sí será más alta de lo que se informó para el año 2025",
-        "autor": "",
-        "subseccion": "Inflación",
-        "publicacion": "",
-        "titulo_fuente": "Inflación en Colombia estaría lejos de su pico: Fenómeno de El Niño empujará con fuerza",
-        "capturado": "2026-12-09T08:26:37-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Directora de la ANDI alerta peligros si el salario mínimo 2027 sube más que la inflación y productividad",
+        "url": "https://www.valoraanalitik.com/salario-minimo-2027-presidenta-de-la-andi-advierte-sobre-riesgos-de-un-aumento-por-encima-de-la-inflacion-y-la-productividad/",
+        "resumen": "Manifestó su preocupación por otras medidas que podrían incrementar los costos laborales de las empresas.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo 2027: presidenta de la ANDI advierte sobre riesgos de un aumento por encima de la inflación y la productividad",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Compras a crédito en menos de un minuto mediante alianza del Éxito con la fintech SUMAS y su operación",
+        "url": "https://www.valoraanalitik.com/alianza-exito-fintech-sumas-financia-compra/",
+        "resumen": "La nueva modalidad reduce el tiempo promedio del pago a crédito de 3,5 minutos a menos de uno y permite elegir el plazo de financiación en la caja.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Alianza entre Éxito y la fintech SUMAS permite financiar compras en menos de un minuto; así funciona",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Mattelsa planea internacionalizar su marca de ropa en 2028 y reinvierte todas sus ganancias en la firma",
+        "url": "https://www.valoraanalitik.com/entrevista-mattelsa-apunta-a-expandir-negocio-de-ropa-al-extranjero-en-2028-reinvierte-100-de-utilidades-en-empresa-e-iniciativas-sociales/",
+        "resumen": "Bajo la filosofía de capitalismo regenerativo, Mattelsa reinvierte sus utilidades con una apuesta por la sostenibilidad financiera de sus proyectos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Mattelsa apunta a expandir negocio de ropa al extranjero en 2028; reinvierte 100 % de utilidades en empresa e iniciativas sociales",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Condecoran al CEO de BeatHub por su contribución cultural y regional impulsada con DAVIarena",
+        "url": "https://www.valoraanalitik.com/ceo-de-beathub-recibe-reconocimiento-por-aporte-a-la-cultura-y-al-desarrollo-de-la-region-con-daviarena/",
+        "resumen": "DAVIarena contó con una inversión privada de $320.000 millones y tiene capacidad para recibir cerca de 17.900 espectadores.",
+        "autor": "",
+        "subseccion": "Especiales",
+        "publicacion": "",
+        "titulo_fuente": "CEO de BeatHub recibe reconocimiento por aporte a la cultura y al desarrollo de la región con DAVIarena",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
+      {
+        "titulo": "Micelia Collective surge como una iniciativa orientada a cambiar la atención en salud de las mujeres",
+        "url": "https://www.valoraanalitik.com/micelia-collective-una-apuesta-por-transformar-el-cuidado-de-la-salud-femenina/",
+        "resumen": "El proyecto busca conectar conocimientos y especialistas para responder a las brechas de investigación, información y atención que persisten en este campo.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Micelia Collective, una apuesta por transformar el cuidado de la salud femenina",
+        "capturado": "2026-12-13T19:04:01-05:00"
+      },
       {
         "titulo": "Toyota revela la renovada Hilux en territorio argentino con sus cambios y características",
         "url": "https://www.valoraanalitik.com/toyota-presenta-la-nueva-hilux-en-argentina-novedades-y-funcionalidades/",
@@ -1155,56 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Gobierno De la Espriella adelanta conversaciones con Gilinski para evaluar rescate de Ingenio La Cabaña",
         "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "De este modo opera ConnectMiles, el plan de Copa Airlines para premiar la fidelidad",
-        "url": "https://www.valoraanalitik.com/connectmiles-programa-lealtad-copa-airlines-asi-funciona/",
-        "resumen": "El programa ConnectMiles cuenta con cuatro niveles de estatus: Silver, Gold, Platinum y Presidential que ofrecen un conjunto de beneficios progresivos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Así funciona ConnectMiles, el programa de Copa Airlines que convierte la lealtad en beneficios globales",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Galán solicita a los centros comerciales bogotanos apagar luces de navidad antes de las 10:00 p. m.",
-        "url": "https://www.valoraanalitik.com/galan-pide-a-centros-comerciales-de-bogota-apagar-alumbrados-navidenos-antes-de-las-1000-p-m/",
-        "resumen": "El alcalde solicitó reducir el consumo de electricidad en comercios, oficinas y hogares para evitar el riesgo de racionamiento.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Galán pide a centros comerciales de Bogotá apagar alumbrados navideños antes de las 10:00 p. m.",
-        "capturado": "2026-12-07T09:02:59-05:00"
-      },
-      {
-        "titulo": "Desde 12000 pesos operan nuevas opciones de citas médicas en Colombia",
-        "url": "https://www.valoraanalitik.com/nueva-alternativa-de-consultas-medicas-en-colombia-ofrece-tarifas-desde-12-000/",
-        "resumen": "El servicio combina suscripción mensual, consultas presenciales y telemedicina. Ya cuenta con 50.000 suscriptores y atención en Bogotá y municipios cercanos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Nueva alternativa de consultas médicas en Colombia ofrece tarifas desde $12.000",
-        "capturado": "2026-12-06T22:11:20-05:00"
-      },
-      {
-        "titulo": "Misión en Chile impulsa la expansión internacional de Fixit Group",
-        "url": "https://www.valoraanalitik.com/fixit-group-fortalece-su-proyeccion-internacional-con-mision-empresarial-en-chile/",
-        "resumen": "La experiencia permitió a la compañía acercarse a referentes de diferentes sectores e identificar oportunidades para llevar sus soluciones a nuevos mercados.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Fixit Group fortalece su proyección internacional con misión empresarial en Chile",
-        "capturado": "2026-12-06T22:11:20-05:00"
-      },
-      {
-        "titulo": "Biomig facilitará vuelos internacionales de fin de año en terminal de Cartagena",
-        "url": "https://www.valoraanalitik.com/viajeros-podran-agilizar-sus-vuelos-internacionales-de-fin-de-ano-en-el-aeropuerto-de-cartagena-con-biomig/",
-        "resumen": "El sistema está habilitado para ciudadanos colombianos desde los 12 años, siempre que cuenten con pasaporte vigente.",
-        "autor": "",
-        "subseccion": "Turismo",
-        "publicacion": "",
-        "titulo_fuente": "Viajeros podrán agilizar sus vuelos internacionales de fin de año en el aeropuerto de Cartagena con Biomig",
-        "capturado": "2026-12-06T22:11:20-05:00"
       }
     ]
   }
