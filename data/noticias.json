@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-14T09:45:54-05:00",
-  "nuevos_en_esta_corrida": 15,
+  "actualizado": "2026-12-15T06:54:50-05:00",
+  "nuevos_en_esta_corrida": 24,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Ejecutivo conserva modificaciones al gravamen al carbono en el país y advierten sobre alzas de precios",
+        "url": "https://www.valoraanalitik.com/gobierno-mantiene-cambios-en-el-impuesto-al-carbono-en-colombia-hay-alerta-por-importantes-alzas-de-precios/",
+        "resumen": "Industrias y expertos piden revisar el cambio sobre el impuesto al carbono en Colombia con la reforma tributaria",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno mantiene cambios en el impuesto al carbono en Colombia: Hay alerta por importantes alzas de precios",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Premercado | Futuros de Wall Street prevén repunte y crudo continúa cerca de mínimos de cuatro meses",
+        "url": "https://www.valoraanalitik.com/premercado-futuros-de-wall-street-anticipan-rebote-petroleo-sigue-cerca-de-minimos-de-cuatro-meses/",
+        "resumen": "Los precios internacionales del petróleo registraban nuevos retrocesos, en medio de las expectativas de un exceso de oferta mundial durante 2027.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Futuros de Wall Street anticipan rebote; petróleo sigue cerca de mínimos de cuatro meses",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Administración De la Espriella ratifica los departamentos que sufrirían mayor impacto por El Niño",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-confirma-las-regiones-que-serian-mas-afectadas-por-el-fenomeno-de-el-nino/",
+        "resumen": "El fenómeno de El Niño se siente con más fuerza, en algunas partes del país, desde hace semanas.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella confirma las regiones que serían más afectadas por el fenómeno de El Niño",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Ley de Rescate avanza a plenarias del legislativo y modifica condiciones para las empresas locales",
+        "url": "https://www.valoraanalitik.com/ley-de-rescate-llega-a-plenarias-del-congreso-lo-que-cambiaria-para-las-empresas-en-colombia/",
+        "resumen": "Las plenarias discutirán el texto de la ponencia mayoritaria, que cuenta con el respaldo del Ministerio de Hacienda.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Ley de Rescate llega a plenarias del Congreso: lo que cambiaría para las empresas en Colombia",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Así variará el desembolso de mesadas pensionales en el país para 2027 y si Colpensiones las asumirá",
+        "url": "https://www.valoraanalitik.com/esto-cambia-en-el-pago-de-las-pensiones-en-colombia-para-2027-colpensiones-asume-todas-las-mesadas/",
+        "resumen": "El pago de las pensiones en Colombia cambiaría sustancialmente durante el próximo año.",
+        "autor": "",
+        "subseccion": "Reforma pensional",
+        "publicacion": "",
+        "titulo_fuente": "Esto cambia en el pago de las pensiones en Colombia para 2027: ¿Colpensiones asume todas las mesadas?",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Nueva ponencia de la reforma tributaria eleva cobros fiscales a carros eléctricos e híbridos",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-sube-los-impuestos-a-vehiculos-electricos-e-hibridos-en-la-ponencia-para-segundo-debate/",
+        "resumen": "Los beneficios tributarios continúan vigentes de manera exclusiva para el transporte público de pasajeros y el transporte de carga.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria sube los impuestos a vehículos eléctricos e híbridos en la ponencia para segundo debate",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Ruptura de nexos de Colombia con Cuba y Nicaragua: diplomáticos deben partir en un día",
+        "url": "https://www.valoraanalitik.com/colombia-rompe-relaciones-con-cuba-y-nicaragua-diplomaticos-tienen-24-horas-para-salir-del-pais/",
+        "resumen": "La determinación responde a la defensa de los principios democráticos, la soberanía nacional y el respeto por los derechos humanos.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Colombia rompe relaciones con Cuba y Nicaragua: diplomáticos tienen 24 horas para salir del país",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Tributaria establece gravamen para bebidas hidratantes y sueros de tipo Electrolit",
+        "url": "https://www.valoraanalitik.com/tributaria-crea-a-impuesto-a-bebidas-hidratantes-y-sueros-tipo-electrolit/",
+        "resumen": "Los sueros orales y electrolitos comerciales con menos de 60 mEq/L de sodio que contengan azúcares añadidos perderán el beneficio tributario.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Tributaria crea a impuesto a bebidas hidratantes y sueros tipo Electrolit",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "De la Espriella avisa recorte de gastos por billones para 2026 y achicar el Estado en 40 por ciento",
+        "url": "https://www.valoraanalitik.com/ahora-de-la-espriella-anuncia-billonaria-rebaja-de-gastos-para-2026-quiere-recortar-tamano-del-estado-en-40/",
+        "resumen": "De acuerdo con lo revelado, el nuevo recorte asciende a $3,2 billones que se suman para completar un total de $17,06 billones durante la vigencia 2026.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Ahora | De la Espriella anuncia billonaria rebaja de gastos para 2026; quiere recortar tamaño del Estado en 40 %",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Proyecto de tributaria habilita regularización de criptomonedas y fija tasa para su declaración",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-abre-puerta-a-la-normalizacion-de-criptoactivos-esta-seria-la-tarifa-para-declararlos/",
+        "resumen": "La normativa establece por única vez para el año gravable 2027 un impuesto especial para regularizar la tenencia de estos bienes.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria abre puerta a la normalización de criptoactivos: esta sería la tarifa para declararlos",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Corte Constitucional ratifica decisión sobre reforma pensional aunque su vigencia aún podría modificarse",
+        "url": "https://www.valoraanalitik.com/corte-constitucional-mantiene-en-firme-fallo-sobre-reforma-pensional-pero-aun-podria-cambiar-su-fecha-de-entrada-en-vigor/",
+        "resumen": "El alto tribunal dejó abierta la posibilidad de revisar el plazo en el marco del incidente de impacto fiscal presentado por el Ministerio de Hacienda.",
+        "autor": "",
+        "subseccion": "Reforma pensional",
+        "publicacion": "",
+        "titulo_fuente": "Corte Constitucional mantiene en firme fallo sobre reforma pensional, pero aún podría cambiar su fecha de entrada en vigor",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "En desarrollo | Conozca la ponencia de la tributaria de De la Espriella que arranca discusión en plenarias",
+        "url": "https://www.valoraanalitik.com/ahora-esta-es-la-ponencia-de-la-tributaria-de-de-la-espriella-que-inicia-debate-en-plenarias-del-congreso/",
+        "resumen": "El documento recoge las propuestas que serán sometidas a discusión y votación por los legisladores tras su aprobación en las comisiones económicas.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Ahora | Esta es la ponencia de la tributaria de De la Espriella que inicia debate en plenarias del Congreso",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
       {
         "titulo": "Gobierno enviará a Estados Unidos a cuatro sospechosos por ataque contra De la Espriella",
         "url": "https://www.valoraanalitik.com/gobierno-extraditara-a-ee-uu-a-cuatro-presuntos-responsables-de-atentado-contra-de-la-espriella/",
@@ -483,129 +603,129 @@
         "publicacion": "",
         "titulo_fuente": "Fondo de capital privado de Progresión busca recursos para estructurar e invertir en proyectos ambientales y activos climáticos",
         "capturado": "2026-12-11T05:33:31-05:00"
-      },
-      {
-        "titulo": "Proyección experta muestra cómo sería el mínimo con auxilio de transporte en 2027",
-        "url": "https://www.valoraanalitik.com/asi-quedaria-el-salario-minimo-de-2027-con-auxilio-de-transporte-segun-proyeccion-de-expertos/",
-        "resumen": "El salario mínimo de 2027 tiene propuestas muy distintas sobre la mesa. Un análisis de BDO calcula dos escenarios y cuánto recibirían los trabajadores.",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Así quedaría el salario mínimo de 2027 con auxilio de transporte, según proyección de expertos",
-        "capturado": "2026-12-11T05:33:31-05:00"
-      },
-      {
-        "titulo": "Gasoducto binacional iniciaría pronto y esto falta para importar gas venezolano",
-        "url": "https://www.valoraanalitik.com/gasoducto-entre-colombia-y-venezuela-estaria-proximo-operar/",
-        "resumen": "La infraestructura tiene una capacidad de transporte de 450 millones de pies cúbicos diarios.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Gasoducto entre Colombia y Venezuela estaría próximo a entrar en operación: esto falta para comenzar a importar gas de ese país",
-        "capturado": "2026-12-11T05:33:31-05:00"
-      },
-      {
-        "titulo": "Paulo Rebolledo asume como chief operating officer de Rappi y guiará su crecimiento en 9 naciones",
-        "url": "https://www.valoraanalitik.com/nuevo-chief-operating-rappi-expansion-ia/",
-        "resumen": "Rappi estima triplicar la productividad de la compañía en los próximos seis meses, apalancada en inteligencia artificial y soluciones tecnológicas.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Paulo Rebolledo es el nuevo chief operating officer de Rappi; liderará la expansión de la plataforma en 9 países",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Norma de Rescate Económico avanza, pero enfrentará tiempos muy apretados en la Cámara",
-        "url": "https://www.valoraanalitik.com/ley-de-rescate-economico-da-paso-clave-pero-tendra-que-avanzar-a-contrarreloj-en-la-camara/",
-        "resumen": "La conformación del equipo legislativo se conoce después de que el proyecto superara su primer debate en las Comisiones Económicas Conjuntas del Congreso.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Ley de Rescate Económico da paso clave, pero tendrá que avanzar a contrarreloj en la Cámara",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Ley de Garantías no veta toda contratación directa y operará de este modo en 2027",
-        "url": "https://www.valoraanalitik.com/ley-de-garantias-no-prohibe-toda-la-contratacion-directa-asi-funcionara-en-2027/",
-        "resumen": "La Ley de Garantías tendrá restricciones para alcaldías y gobernaciones en 2027, pero no significa que deban frenar todos sus contratos.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Ley de Garantías no prohíbe toda la contratación directa: así funcionará en 2027",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Dólar termina arriba en $3.527,60 luego de que Fitch ratificara la nota de Colombia en BB",
-        "url": "https://www.valoraanalitik.com/dolar-cierra-al-alza-en-3-52760-tras-decision-de-fitch-de-mantener-calificacion-de-colombia-en-bb/",
-        "resumen": "Este jueves, la divisa abrió al alza en $3.510 y en las primeras horas de negociación se impulsó hasta un techo máximo de $3.563.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar cierra al alza en $3.527,60 tras decisión de Fitch de mantener calificación de Colombia en ‘BB’",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Compañía nacional que trajo su producción de India al país ya vende a más de 10 mercados",
-        "url": "https://www.valoraanalitik.com/empresa-colombiana-que-traslado-su-produccion-india-colombia-exporta-mas-10-pai/",
-        "resumen": "Las ventas internacionales de A Lot Studio ya representan entre el 20 % y 30 % de su negocio. Esta es su historia empresarial.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "La empresa colombiana que trasladó su producción desde India al país y ya exporta a más de 10 mercados",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Alerta | Fitch Ratings ratifica la nota crediticia de Colombia en BB con perspectiva estable",
-        "url": "https://www.valoraanalitik.com/fitch-ratings-confirma-calificacion-de-colombia-bb-perspectiva-estable/",
-        "resumen": "La compañía aseguró que el gobierno de De la Espriella heredó el mayor desequilibrio fiscal de la historia moderna del país.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Fitch Ratings confirma calificación de Colombia en ‘BB’ con perspectiva estable",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Emisiones de bonos en la BVC en 2026 duplicarán las de 2025 y ya alcanzan 9,1 billones de pesos",
-        "url": "https://www.valoraanalitik.com/bonos-bolsa-de-colombia-2026-duplica-2025/",
-        "resumen": "Las operaciones de bonos en la Bolsa de Colombia vieron una recuperación durante este año, pese a altas tasas de interés e incertidumbre fiscal.",
-        "autor": "",
-        "subseccion": "Bolsa de valores",
-        "publicacion": "",
-        "titulo_fuente": "Colocaciones de bonos en la Bolsa de Colombia en 2026 duplicarán las de 2025; ya llegan a $9,1 billones",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Abelardo de la Espriella conversó con Marco Rubio luego del atentado en Pasto y esto dijeron",
-        "url": "https://www.valoraanalitik.com/abelardo-de-la-espriella-hablo-con-marco-rubio-tras-atentado-en-pasto-esto-conversaron/",
-        "resumen": "Luego del atentado que denunció el presidente de Colombia, Abelardo de la Espriella, Marco Rubio expresó su solidaridad.",
-        "autor": "",
-        "subseccion": "Financieras internacionales",
-        "publicacion": "",
-        "titulo_fuente": "Abelardo de la Espriella habló con Marco Rubio tras atentado en Pasto: esto conversaron",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "Última hora | Sindicatos sugieren subir el salario mínimo 16 % y gremios proponen un incremento de 6,77 %",
-        "url": "https://www.valoraanalitik.com/centrales-obreras-proponen-aumento-de-16-del-salario-minimo-para-2027/",
-        "resumen": "Esto implica un aumento de $280.000 que llevaría la remuneración básica de $1.750.905 a $2.031.049 sin subsidio.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Ahora | Sindicatos proponen aumentar salario mínimo en 16 %, mientras empresarios plantean un alza de 6,77 %",
-        "capturado": "2026-12-10T15:04:31-05:00"
-      },
-      {
-        "titulo": "De Harvard y MIT a las regiones del país: vinculación de empresas y municipios por fondos de cooperación",
-        "url": "https://www.valoraanalitik.com/de-harvard-y-mit-a-las-regiones-de-colombia-asi-pueden-vincularse-empresas-y-municipios-para-buscar-recursos-de-cooperacion-internacional/",
-        "resumen": "La organización LDG presentó en Cambridge un modelo que combina financiación no reembolsable, asistencia técnica y alianzas estratégicas.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "De Harvard y MIT a las regiones de Colombia: así pueden vincularse empresas y municipios para buscar recursos de cooperación internacional",
-        "capturado": "2026-12-10T15:04:31-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Plenarias del Congreso debatirán la Ley de Rescate y sus modificaciones para las empresas colombianas",
+        "url": "https://www.valoraanalitik.com/ley-de-rescate-llega-a-plenarias-del-congreso-lo-que-cambiaria-para-las-empresas-en-colombia/",
+        "resumen": "Las plenarias discutirán el texto de la ponencia mayoritaria, que cuenta con el respaldo del Ministerio de Hacienda.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Ley de Rescate llega a plenarias del Congreso: lo que cambiaría para las empresas en Colombia",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "De la Espriella confirma recorte de gastos por billones para 2026 y achicar el Estado un 40 por ciento",
+        "url": "https://www.valoraanalitik.com/ahora-de-la-espriella-anuncia-billonaria-rebaja-de-gastos-para-2026-quiere-recortar-tamano-del-estado-en-40/",
+        "resumen": "De acuerdo con lo revelado, el nuevo recorte asciende a $3,2 billones que se suman para completar un total de $17,06 billones durante la vigencia 2026.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Ahora | De la Espriella anuncia billonaria rebaja de gastos para 2026; quiere recortar tamaño del Estado en 40 %",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "GeoPark y el Grupo Gilinski inyectarán US$460 millones en 2027 con foco en Argentina y Venezuela",
+        "url": "https://www.valoraanalitik.com/geopark-del-grupo-gilinski-invertira-hasta-us460-millones-en-2027-argentina-y-venezuela-lideraran-su-apuesta-de-crecimiento/",
+        "resumen": "Aproximadamente el 97 % estará destinado a actividades de desarrollo y el 3 % restante a exploración y evaluación de descubrimientos recientes.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "GeoPark, del Grupo Gilinski, invertirá hasta US$460 millones en 2027: Argentina y Venezuela liderarán su apuesta de crecimiento",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "NH Collection Bogotá celebrará el 2027 mediante una fiesta ambientada en la década del 2000",
+        "url": "https://www.valoraanalitik.com/nh-collection-bogota-recibira-2027-con-una-fiesta-inspirada-en-los-anos-2000/",
+        "resumen": "El hotel celebrará el 31 de diciembre con Teleport Countdown, una experiencia que recupera la música, la estética y la cultura pop de los 2000.",
+        "autor": "",
+        "subseccion": "Turismo",
+        "publicacion": "",
+        "titulo_fuente": "NH Collection Bogotá recibirá 2027 con una fiesta inspirada en los años 2000",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Entrevista sobre el cambio de Archies tras salir de Alsea con nuevo menú y locales en Colombia",
+        "url": "https://www.valoraanalitik.com/transformacion-archies-menu-tiendas/",
+        "resumen": "La tradicional cadena también tendrá una nueva mascota, un gato romano, como parte de la fidelización de sus clientes y actualización de la marca.",
+        "autor": "",
+        "subseccion": "Restaurantes gastronomia",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Así va la transformación de Archies tras venta de Alsea; menú renovado y más tiendas en Colombia",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Copiloto fomenta la afiliación de firmas otorgando hasta $100.000 por placa para el pago de peajes",
+        "url": "https://www.valoraanalitik.com/copiloto-impulsa-la-vinculacion-de-empresas-con-hasta-100-000-por-placa-para-pagar-peajes/",
+        "resumen": "El incentivo busca facilitar la incorporación de nuevos vehículos al ecosistema de pagos electrónicos y apoyar los gastos de movilidad.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Copiloto impulsa la vinculación de empresas con hasta $100.000 por placa para pagar peajes",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Pandora establece la pauta estética reciente para el periodo de diciembre",
+        "url": "https://www.valoraanalitik.com/pandora-marca-el-nuevo-codigo-de-estilo-para-la-temporada-de-diciembre/",
+        "resumen": "Brazaletes y charms se convierten en regalos personales, con símbolos que hablan de quien los elige y de quien los recibe.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Pandora marca el nuevo código de estilo para la temporada de diciembre",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "De esta forma se constituyó la nueva junta directiva de Asointermedias de cara a 2027",
+        "url": "https://www.valoraanalitik.com/asi-quedo-la-nueva-junta-directiva-de-asointermedias-para-2027/",
+        "resumen": "Asointermedias y las entidades participantes acordaron avanzar en mesas técnicas para acompañar estructuración de proyectos.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Así quedó la nueva Junta Directiva de Asointermedias para 2027",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Refisal confirma el retorno de su jabón de sal marina para la mesa y los rituales decembrinos en el país",
+        "url": "https://www.valoraanalitik.com/de-la-mesa-a-los-rituales-colombianos-en-diciembre-refisal-anuncia-el-regreso-de-su-jabon-de-sal-marina/",
+        "resumen": "La marca lleva el producto a una ocasión distinta y conecta su propuesta con una de las tradiciones populares más reconocibles de esta época.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "De la mesa a los rituales colombianos en diciembre: Refisal anuncia el regreso de su jabón de sal marina",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Iván Ramírez asumirá la dirección comercial de Renault Sofasa en Colombia y estas serán sus tareas",
+        "url": "https://www.valoraanalitik.com/nuevo-dir-comercial-renault-sofasa-colombia/",
+        "resumen": "El ejecutivo asumirá el cargo en enero de 2027 y tendrá bajo su responsabilidad las áreas de ventas, marketing, posventa, plan rombo y performance comercial.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Iván Ramírez será el nuevo director comercial de Renault Sofasa en Colombia; estas serán sus funciones",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Gremio empresarial eleva su oferta de sueldo básico al 8,86 % y agremiaciones piden incremento de 14,4 %",
+        "url": "https://www.valoraanalitik.com/empresarios-aumentan-propuesta-de-salario-minimo-sindicatos-piden-alza/",
+        "resumen": "El plazo inicial para lograr un acuerdo se vence este martes, 15 de diciembre. Mañana se retomarán las negociaciones.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Empresarios aumentan propuesta de salario mínimo a 8,86 %, mientras sindicatos piden alza de 14,4 %",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
+      {
+        "titulo": "Cinco tendencias clave para los trabajadores independientes en Colombia que laboran con firmas de afuera",
+        "url": "https://www.valoraanalitik.com/trabajar-para-empresas-extranjeras-cinco-tendencias-que-deben-conocer-los-freelancers-en-colombia/",
+        "resumen": "Trabajar para empresas extranjeras puede abrir nuevas oportunidades para los freelancers colombianos. Vurelo identifica cinco cambios clave para 2027.",
+        "autor": "",
+        "subseccion": "Emprendedores",
+        "publicacion": "",
+        "titulo_fuente": "Trabajar para empresas extranjeras: cinco tendencias que deben conocer los freelancers en Colombia",
+        "capturado": "2026-12-15T06:54:50-05:00"
+      },
       {
         "titulo": "Avianca operará por primera vez en China gracias a una alianza con Air China",
         "url": "https://www.valoraanalitik.com/avianca-llegara-por-primera-vez-a-china-alianza-air-china/",
@@ -1085,126 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "SIC ordena inspección a Tigo y revisará cumplimiento de condiciones de integración con Movistar",
         "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Jamaica busca imitar a ProColombia en medio del cierre del activo estratégico nacional",
-        "url": "https://www.valoraanalitik.com/opinion-jamaica-quiere-replicar-a-procolombia-el-activo-que-colombia-esta-cerrando/",
-        "resumen": "La Junta de Turismo de Jamaica registró 3.841 llegadas de colombianos en septiembre, frente a 682 en el mismo mes de 2025.",
-        "autor": "",
-        "subseccion": "Turismo",
-        "publicacion": "",
-        "titulo_fuente": "Opinión | Jamaica quiere replicar a ProColombia: El activo que Colombia está cerrando",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Grupo Argos progresa en la escisión de Odinsa para lograr dominio directo en vías, aeropuertos y aguas",
-        "url": "https://www.valoraanalitik.com/grupo-argos-avanza-escision-odinsa-para-tener-propiedad-directa-vias-aeropuertos-aguas/",
-        "resumen": "La operación hace parte del programa ACE de la ‘holding’ y llevará a que Odinsa pase a ser Grupo Argos Asset Management.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Grupo Argos avanza en escisión de Odinsa para tener propiedad directa de vías, aeropuertos y aguas",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "Un recorrido al centro navideño: la estrategia del centro comercial Santafé Medellín para la época",
-        "url": "https://www.valoraanalitik.com/un-viaje-al-corazon-de-la-navidad-la-apuesta-del-centro-comercial-santafe-medellin-para-la-temporada/",
-        "resumen": "El concepto de este año narra la historia de un tren que aparece en la víspera de Navidad para llevar a sus pasajeros hasta el corazón mismo de la celebración.",
-        "autor": "",
-        "subseccion": "Importantes fin de semana",
-        "publicacion": "",
-        "titulo_fuente": "Un viaje al corazón de la navidad: la apuesta del centro comercial Santafé Medellín para la temporada",
-        "capturado": "2026-12-09T23:28:44-05:00"
-      },
-      {
-        "titulo": "De la Espriella informa alza de 12,10 % en la UPC para 2027 y expone nuevas disposiciones en salud",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-anuncia-aumento-de-1210-en-la-upc-para-2027-y-revela-nuevas-medidas-en-salud/",
-        "resumen": "El incremento aplicaría para los regímenes contributivo y subsidiado. La resolución que fija el ajuste está en consulta pública.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "De la Espriella anuncia aumento de 12,10 % en la UPC para 2027 y revela nuevas medidas en salud",
-        "capturado": "2026-12-09T08:26:37-05:00"
-      },
-      {
-        "titulo": "Estas compañías lideran la preparación ante los desafíos de 2027 según escalafón del IMD",
-        "url": "https://www.valoraanalitik.com/estas-son-las-empresas-mejor-preparadas-para-enfrentar-los-retos-de-2027-segun-ranking-de-imd/",
-        "resumen": "El ranking de IMD evaluó 128 empresas de cuatro sectores y destacó a las líderes en moda, viajes, consumo masivo y farmacéuticas.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Estas son las empresas mejor preparadas para enfrentar los retos de 2027, según ranking de IMD",
-        "capturado": "2026-12-08T20:25:04-05:00"
-      },
-      {
-        "titulo": "Nubank llega a cinco años en Wall Street y detalla su paso de pérdidas a grandes ganancias",
-        "url": "https://www.valoraanalitik.com/nubank-cumple-cinco-anos-en-wall-street-y-revela-como-paso-de-perdidas-a-ganancias-millonarias/",
-        "resumen": "Nubank cumple cinco años en Wall Street con más de 143 millones de clientes y un cambio significativo en sus resultados financieros. Así evolucionó su negocio.",
-        "autor": "",
-        "subseccion": "Bancarias",
-        "publicacion": "",
-        "titulo_fuente": "Nubank cumple cinco años en Wall Street y revela cómo pasó de pérdidas a ganancias millonarias",
-        "capturado": "2026-12-08T20:25:04-05:00"
-      },
-      {
-        "titulo": "Esta es la estrategia de Nubank para su expansión más allá de América Latina",
-        "url": "https://www.valoraanalitik.com/nubank-revela-su-plan-para-expandirse-fuera-de-america-latina-esta-es-su-apuesta/",
-        "resumen": "Nubank quiere llegar a más de 100 países. Ya tiene una cuenta multidivisa que llega a 37 mercados y prepara nuevos pasos para crecer globalmente.",
-        "autor": "",
-        "subseccion": "Bancarias",
-        "publicacion": "",
-        "titulo_fuente": "Nubank revela su plan para expandirse fuera de América Latina: esta es su apuesta",
-        "capturado": "2026-12-08T20:25:04-05:00"
-      },
-      {
-        "titulo": "Salario mínimo 2027: Ejecutivo prepara iniciativas de concertación con sindicatos divididos",
-        "url": "https://www.valoraanalitik.com/salario-minimo-2027-gobierno-alista-propuestas-para-iniciar-concertacion-en-medio-de-divisiones-sindicales/",
-        "resumen": "El gobierno de Abelardo de la Espriella avanza en la primera discusión de salario mínimo a su cargo.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo 2027: Gobierno alista propuestas para iniciar concertación en medio de divisiones sindicales",
-        "capturado": "2026-12-08T20:25:04-05:00"
-      },
-      {
-        "titulo": "Tributo al carbono en Ley de Rescate Económico: el cobro que podría pasar a energía, vivienda e industria",
-        "url": "https://www.valoraanalitik.com/impuesto-al-carbono-en-ley-de-rescate-economico-el-costo-que-amenaza-con-trasladarse-a-energia-vivienda-e-industria/",
-        "resumen": "Un incremento significativo del impuesto al carbono podría encarecer una fuente energética clave para varios sectores industriales y productivos en el país.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Impuesto al carbono en Ley de Rescate Económico: el costo que amenaza con trasladarse a energía, vivienda e industria",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Renta variable superaría a la renta fija en Colombia en 2027; Aval Asset Management aconseja estos títulos",
-        "url": "https://www.valoraanalitik.com/aval-asset-acciones-recomendadas-2027/",
-        "resumen": "La comisionista de bolsa del Grupo Aval reveló cuál es su expectativa de crecimiento para el mercado accionario local el próximo año.",
-        "autor": "",
-        "subseccion": "Bolsa de valores",
-        "publicacion": "",
-        "titulo_fuente": "Renta variable podría superar a la renta fija en Colombia en 2027; Aval Asset Management recomienda estas acciones",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria de Abelardo de la Espriella irá a plenaria de Cámara el 14 de diciembre",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-de-abelardo-de-la-espriella-llegara-a-plenaria-de-camara-el-14-de-diciembre/",
-        "resumen": "La próxima semana el Congreso tiene previsto reactivar discusiones de ley de rescate, ley antitrámites y control fiscal a Contraloría.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria de Abelardo de la Espriella llegará a plenaria de Cámara el 14 de diciembre",
-        "capturado": "2026-12-07T22:43:16-05:00"
-      },
-      {
-        "titulo": "Salario integral tendrá nueva cifra en Colombia: así se modificará con el mínimo de 2027",
-        "url": "https://www.valoraanalitik.com/salario-integral-tendra-nuevo-valor-en-colombia-asi-cambiara-con-el-minimo-de-2027/",
-        "resumen": "El salario integral está atado al mínimo legal y subirá cuando se defina el ajuste de 2027. Empresas y trabajadores deben revisar sus contratos.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Salario integral tendrá nuevo valor en Colombia: así cambiará con el mínimo de 2027",
-        "capturado": "2026-12-07T22:43:16-05:00"
       }
     ]
   }
