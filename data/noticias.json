@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-16T11:56:12-05:00",
-  "nuevos_en_esta_corrida": 16,
+  "actualizado": "2026-12-16T18:22:59-05:00",
+  "nuevos_en_esta_corrida": 17,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Ecopetrol presenta su estrategia 2027-2030 centrada en gas, fracking y alza financiera",
+        "url": "https://www.valoraanalitik.com/ahora-ecopetrol-revela-plan-2027-2030-con-foco-en-gas-fracking-y-produccion-con-mayor-crecimiento-financiero/",
+        "resumen": "La petrolera colombiana prevé llevar la producción como grupo a 1,3 millones de barriles y mejor su margen financiero.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Ahora | Ecopetrol revela plan 2027-2030 con foco en gas, fracking y producción con mayor crecimiento financiero",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Estados Unidos y Colombia cierran pacto comercial para quitar aranceles a bienes esenciales",
+        "url": "https://www.valoraanalitik.com/colombia-ee-uu-logran-acuerdo-comercial-eliminar-aranceles-productos-clave/",
+        "resumen": "Cerca de US$2.100 millones en exportaciones colombianas dejarán de pagar el arancel recíproco del 12,5 %, informó el presidente.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Ahora | Colombia y EE. UU. logran acuerdo comercial para eliminar aranceles a productos clave",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Cámara suprime de la reforma tributaria el artículo acusado de avalar la mermelada parlamentaria",
+        "url": "https://www.valoraanalitik.com/eliminan-articulo-reforma-tributaria-senalado-legalizar-la-mermelada/",
+        "resumen": "La iniciativa buscaba crear un registro de proyectos postulados por congresistas “en beneficio de las entidades territoriales o de sus habitantes”",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Cámara elimina de reforma tributaria artículo señalado de legalizar la ‘mermelada’ en el Congreso",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "El Ejecutivo tendrá la facultad de recortar o suprimir gastos del Presupuesto avalados por el Congreso",
+        "url": "https://www.valoraanalitik.com/gobierno-podra-aplazar-eliminar-gastos-presupuesto-aun-cuando-hayan-aprobados-congreso/",
+        "resumen": "La Cámara de Representantes aprobó un primer bloque de 14 artículos de la reforma tributaria.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno podrá aplazar o eliminar gastos del Presupuesto aun cuando hayan sido aprobados por ley en el Congreso",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Los embalses de Bogotá continúan bajando: Chingaza desciende a 70 por ciento y sube la alerta por El Niño",
+        "url": "https://www.valoraanalitik.com/embalses-que-abastecen-a-bogota-siguen-perdiendo-agua-chingaza-cayo-a-70-y-crece-preocupacion-por-el-nino/",
+        "resumen": "Uno de los factores detrás de la reducción de los niveles es el déficit de precipitaciones registrado en los últimos meses.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Embalses que abastecen a Bogotá siguen perdiendo agua: Chingaza cayó a 70 % y crece preocupación por El Niño",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Congreso avala los 14 artículos iniciales de la reforma tributaria de De la Espriella y así quedan",
+        "url": "https://www.valoraanalitik.com/arranca-votacion-definitiva-de-la-reforma-tributaria-de-de-la-espriella/",
+        "resumen": "El Congreso tiene hasta el 21 de diciembre para aprobar el proyecto, luego de que se convocara a sesiones extraordinarias.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Congreso aprueba los primeros 14 artículos de la reforma tributaria de De la Espriella: estos son los detalles",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Los rubros más golpeados por el reciente ajuste fiscal de 3,25 billones del Gobierno De la Espriella",
+        "url": "https://www.valoraanalitik.com/los-sectores-mas-afectados-por-el-nuevo-recorte-del-gobierno-de-la-espriella-de-325-billones/",
+        "resumen": "Gobierno ya suma dos recortes presupuestales por cerca de $17 billones en 2026.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Los sectores más afectados por el nuevo recorte del Gobierno De la Espriella de $3,25 billones",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "BVC amplía alternativas financieras con la llegada de dos ETF de robótica y centros de datos",
+        "url": "https://www.valoraanalitik.com/bolsa-de-colombia-sigue-sumando-opciones/",
+        "resumen": "Los dos nuevos fondos bursátiles son creados por la firma VanEck, que ya tiene dos ETF listados en el Mercado Global Colombiano.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Bolsa de Colombia sigue sumando opciones de inversión: Llegan dos ETF enfocados en robótica y centros de datos",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Abren megaobra de salud en Medellín con la nueva clínica de alta complejidad del occidente",
+        "url": "https://www.valoraanalitik.com/inauguran-megaproyecto-medico-en-medellin-asi-es-la-nueva-clinica-de-alta-complejidad-al-occidente-de-la-ciudad/",
+        "resumen": "El nuevo megaproyecto reúne urgencias 24 horas, quirófanos especializados, consultorios y locales comerciales en un complejo que espera generar 1.000 empleos.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Inauguran megaproyecto médico en Medellín: así es la nueva clínica de alta complejidad al occidente de la ciudad",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "CCI exige asegurar el dragado continuo en el Puerto de Barranquilla ante objeciones al proceso",
+        "url": "https://www.valoraanalitik.com/cci-pide-garantizar-continuidad-del-dragado-en-el-puerto-de-barranquilla-tras-reparos-a-licitacion/",
+        "resumen": "Cormagdalena defendió la transparencia del proceso contractual y aseguró haber dado respuesta a los requerimientos presentados por ambos entes de control.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "CCI pide garantizar continuidad del dragado en el Puerto de Barranquilla tras reparos a licitación",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "El peligro inadvertido por muchos al apostar por dólares desde Colombia",
+        "url": "https://www.valoraanalitik.com/invertir-en-dolares-desde-colombia-el-riesgo-que-muchos-podrian-estar-pasando-por-alto/",
+        "resumen": "Invertir en dólares puede proteger parte del patrimonio, pero hay un factor que puede reducir el dinero y cambiar el resultado de la inversión.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Invertir en dólares desde Colombia: el riesgo que muchos podrían estar pasando por alto",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Bia pasa de comercializadora eléctrica a holding en el mercado colombiano",
+        "url": "https://www.valoraanalitik.com/bia-holding-sector-electrico-colombiano/",
+        "resumen": "El recién creado conglomerado tendrá tres líneas de negocio y apunta a duplicar su negocio retail, que ya tiene 4.200 usuarios.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Bia evoluciona de comercializadora de energía a holding en el sector eléctrico colombiano",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
       {
         "titulo": "Salario mínimo 2027: así quedan los pagos por horas extras, noches, recargos y festivos",
         "url": "https://www.valoraanalitik.com/salario-minimo-2027-asi-quedan-los-pagos-por-horas-extras-noches-recargos-y-festivos/",
@@ -483,129 +603,59 @@
         "publicacion": "",
         "titulo_fuente": "Itaú recorta su proyección de crecimiento para Colombia en 2026 y 2027 ante el impacto del ajuste fiscal",
         "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Sueldo básico 2027: lideresa de la ANDI avisa peligros de un incremento superior al IPC y la productividad",
-        "url": "https://www.valoraanalitik.com/salario-minimo-2027-presidenta-de-la-andi-advierte-sobre-riesgos-de-un-aumento-por-encima-de-la-inflacion-y-la-productividad/",
-        "resumen": "Manifestó su preocupación por otras medidas que podrían incrementar los costos laborales de las empresas.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo 2027: presidenta de la ANDI advierte sobre riesgos de un aumento por encima de la inflación y la productividad",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Mandatario Rendón: Antioquia quitará cobro de tasa de seguridad en 2027 tras cumplir metas",
-        "url": "https://www.valoraanalitik.com/gobernador-rendon-antioquia-eliminaria-cobro-de-tasa-de-seguridad-en-2027-tras-cumplir-compromisos/",
-        "resumen": "El mandatario explicó que la decisión responde al cumplimiento de los compromisos adquiridos con los recursos provenientes de este cobro.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Gobernador Rendón: Antioquia eliminará cobro de tasa de seguridad en 2027 tras cumplir compromisos",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Billete de 2.000 a 100.000: ¿cuales son los que mas se producen en Colombia?",
-        "url": "https://www.valoraanalitik.com/cuales-son-los-billetes-y-monedas-que-mas-se-fabrican-en-colombia/",
-        "resumen": "A noviembre de 2026, el Banco de la República fabricó 1.344 millones de billetes y 1.087 millones de monedas. El de $50.000 lideró la producción.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "De $2.000 a $100.000: ¿cuáles son los billetes que más se fabrican en Colombia?",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Mattelsa planea llevar su marca de moda al exterior en 2028 y reinvierte el 100 % de ganancias",
-        "url": "https://www.valoraanalitik.com/entrevista-mattelsa-apunta-a-expandir-negocio-de-ropa-al-extranjero-en-2028-reinvierte-100-de-utilidades-en-empresa-e-iniciativas-sociales/",
-        "resumen": "Bajo la filosofía de capitalismo regenerativo, Mattelsa reinvierte sus utilidades con una apuesta por la sostenibilidad financiera de sus proyectos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Entrevista | Mattelsa apunta a expandir negocio de ropa al extranjero en 2028; reinvierte 100 % de utilidades en empresa e iniciativas sociales",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Venezuela paga pasivo al BID con respaldo de Estados Unidos y habilita nuevos creditos",
-        "url": "https://www.valoraanalitik.com/venezuela-salda-deuda-con-el-bid-tras-apoyo-de-ee-uu-y-abre-la-puerta-a-nuevos-creditos/",
-        "resumen": "La operación cumple con uno de los objetivos estratégicos del Plan Venezuela Renace.",
-        "autor": "",
-        "subseccion": "Insidevenezuela",
-        "publicacion": "",
-        "titulo_fuente": "Venezuela salda deuda con el BID tras apoyo de EE. UU. y abre la puerta a nuevos créditos",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Naves abandonadas en Colombia: vacio legal entorpece su remocion y costaria recursos al pais",
-        "url": "https://www.valoraanalitik.com/el-problema-de-las-embarcaciones-abandonadas-en-colombia-vacio-legal-dificulta-su-retiro-y-podria-terminar-costandole-dinero-al-estado/",
-        "resumen": "El capitán (r) Marco Olier, de Dimar, reveló a Valora Analitik por qué retirar embarcaciones abandonadas podría salirle caro al Estado. Este es el panorama.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "El problema de las embarcaciones abandonadas en Colombia: vacío legal dificulta su retiro y podría terminar costándole dinero al Estado",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Toyota lanza la renovada Hilux en territorio argentino con nuevas funciones y características",
-        "url": "https://www.valoraanalitik.com/toyota-presenta-la-nueva-hilux-en-argentina-novedades-y-funcionalidades/",
-        "resumen": "La novena generación de la Toyota Hilux incorpora cambios en diseño, tecnología, confort y seguridad. Se fabrica en Argentina y se exporta a 22 países.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Toyota presenta la nueva Hilux en Argentina: novedades y funcionalidades",
-        "capturado": "2026-12-13T03:28:07-05:00"
-      },
-      {
-        "titulo": "Agenda 2026 de la cumbre del G20 en Miami girará en torno a innovación, energía y crecimiento",
-        "url": "https://www.valoraanalitik.com/cumbre-del-g20-en-miami-crecimiento-economico-energia-e-innovacion-marcaran-la-agenda-de-2026/",
-        "resumen": "El G20 reúne a economías que representan aproximadamente el 85 % del Producto Interno Bruto (PIB) mundial y dos tercios de la población global.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Cumbre del G20 en Miami: crecimiento económico, energía e innovación marcarán la agenda de 2026",
-        "capturado": "2026-12-13T03:28:07-05:00"
-      },
-      {
-        "titulo": "Descanso colectivo laboral en Colombia: facultades empresariales y límites legales vigentes",
-        "url": "https://www.valoraanalitik.com/vacaciones-colectivas-en-colombia-lo-que-su-empresa-puede-hacer-y-lo-que-no-permite-la-ley/",
-        "resumen": "Las vacaciones colectivas de diciembre tienen reglas sobre avisos, pagos y descansos anticipados. Esto deben saber trabajadores y empresas.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Vacaciones colectivas en Colombia: lo que su empresa puede hacer y lo que no permite la ley",
-        "capturado": "2026-12-13T03:28:07-05:00"
-      },
-      {
-        "titulo": "Ceipa entrega galardón a Valora Analitik durante el evento Poder Hacer Empresa",
-        "url": "https://www.valoraanalitik.com/valora-analitik-recibe-reconocimiento-de-ceipa-en-encuentro-poder-hacer-empresa/",
-        "resumen": "Valora Analitik hizo parte de las 10 organizaciones reconocidas por convertir el conocimiento en resultados reales para sus respectivos sectores.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Valora Analitik recibe reconocimiento de Ceipa en encuentro Poder Hacer Empresa",
-        "capturado": "2026-12-12T14:58:36-05:00"
-      },
-      {
-        "titulo": "Fitch Ratings pronostica petróleo a la baja y gas al alza para el año 2027",
-        "url": "https://www.valoraanalitik.com/fitch-ratings-proyecta-un-2027-de-petroleo-a-la-baja-y-gas-al-alza/",
-        "resumen": "Mientras el barril de crudo tenderá a caer por un exceso de producción, el gas europeo atraviesa una lenta recuperación y bajos niveles de almacenamiento.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Fitch Ratings proyecta un 2027 de petróleo a la baja y gas al alza",
-        "capturado": "2026-12-12T14:58:36-05:00"
-      },
-      {
-        "titulo": "Esto se conoce sobre la posible visita del papa León XIV a Colombia en su próximo viaje",
-        "url": "https://www.valoraanalitik.com/papa-leon-xiv-visitaria-colombia-en-proxima-gira-esto-se-sabe/",
-        "resumen": "La posibilidad tomó fuerza luego de que monseñor Walter Heras Segarra, obispo de Loja (Ecuador), revelara detalles de una conversación.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Papa León XIV visitaría Colombia en próxima gira: esto se sabe",
-        "capturado": "2026-12-12T14:58:36-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Ecopetrol presenta su estrategia 2027-2030 centrada en gas, fracking y alza financiera",
+        "url": "https://www.valoraanalitik.com/ahora-ecopetrol-revela-plan-2027-2030-con-foco-en-gas-fracking-y-produccion-con-mayor-crecimiento-financiero/",
+        "resumen": "La petrolera colombiana prevé llevar la producción como grupo a 1,3 millones de barriles y mejor su margen financiero.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Ahora | Ecopetrol revela plan 2027-2030 con foco en gas, fracking y producción con mayor crecimiento financiero",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Colombia y Estados Unidos pactan tratado comercial para quitar aranceles a bienes esenciales",
+        "url": "https://www.valoraanalitik.com/colombia-ee-uu-logran-acuerdo-comercial-eliminar-aranceles-productos-clave/",
+        "resumen": "Cerca de US$2.100 millones en exportaciones colombianas dejarán de pagar el arancel recíproco del 12,5 %, informó el presidente.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Ahora | Colombia y EE. UU. logran acuerdo comercial para eliminar aranceles a productos clave",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Congreso avala los primeros 14 artículos de la reforma tributaria de De la Espriella: conoce los detalles",
+        "url": "https://www.valoraanalitik.com/arranca-votacion-definitiva-de-la-reforma-tributaria-de-de-la-espriella/",
+        "resumen": "El Congreso tiene hasta el 21 de diciembre para aprobar el proyecto, luego de que se convocara a sesiones extraordinarias.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Congreso aprueba los primeros 14 artículos de la reforma tributaria de De la Espriella: estos son los detalles",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Bia pasa de comercializadora de energía a grupo empresarial del sector eléctrico nacional",
+        "url": "https://www.valoraanalitik.com/bia-holding-sector-electrico-colombiano/",
+        "resumen": "El recién creado conglomerado tendrá tres líneas de negocio y apunta a duplicar su negocio retail, que ya tiene 4.200 usuarios.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Bia evoluciona de comercializadora de energía a holding en el sector eléctrico colombiano",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
+      {
+        "titulo": "Aulas dotadas y energía solar: este es el colegio inaugurado por Grupo Argos y aliados en Nueva Colonia",
+        "url": "https://www.valoraanalitik.com/ambientes-especializados-y-tecnologia-solar-asi-es-el-colegio-que-entregaron-grupo-argos-y-aliados-en-nueva-colonia/",
+        "resumen": "La infraestructura entrará en funcionamiento en enero de 2027, beneficiando a 720 niños y jóvenes del territorio.",
+        "autor": "",
+        "subseccion": "Grupo argos",
+        "publicacion": "",
+        "titulo_fuente": "Ambientes especializados y tecnología solar: así es el colegio que entregaron Grupo Argos y aliados en Nueva Colonia",
+        "capturado": "2026-12-16T18:22:59-05:00"
+      },
       {
         "titulo": "Firma nacional quintuplicó sus ventas y apunta a la expansión por América Latina",
         "url": "https://www.valoraanalitik.com/empresa-colombiana-que-multiplico-por-cinco-su-negocio-va-mercado-latinomaericano/",
@@ -1155,56 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "José Félix Lafaurie renuncia a la presidencia de Fedegán tras 22 años en el cargo",
         "capturado": "2026-12-11T23:01:22-05:00"
-      },
-      {
-        "titulo": "Pei emite papeles para cerrar la mayor transacción inmobiliaria colombiana de 2026 sin nueva deuda",
-        "url": "https://www.valoraanalitik.com/pei-emite-titulos-no-tomara-mas-deuda/",
-        "resumen": "La emisión permite a Pei avanzar en la compra del portafolio de Terranum sin adquirir nueva deuda con el sector financiero.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Pei emite títulos para finiquitar el negocio inmobiliario más grande de Colombia en 2026; no tomará más deuda",
-        "capturado": "2026-12-11T23:01:22-05:00"
-      },
-      {
-        "titulo": "Los motivos de los gremios para elevar el salario mínimo de 2027 en un 6,7 por ciento",
-        "url": "https://www.valoraanalitik.com/las-razones-de-los-gremios-para-aumentar-67-el-salario-minimo-de-2027/",
-        "resumen": "Gremios se alejan de la propuesta sindical y plantean aumento del 6,77 % al salario mínimo: quedaría en $1,86 millones.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Las razones de los gremios para aumentar 6,7 % el salario mínimo de 2027",
-        "capturado": "2026-12-11T23:01:22-05:00"
-      },
-      {
-        "titulo": "Pei planea colocar papeles por $777.000 millones respaldados en centros comerciales",
-        "url": "https://www.valoraanalitik.com/pei-prepara-emision-de-titulos-por-777-000-millones-respaldada-por-centros-comerciales/",
-        "resumen": "Pei incorporará activos de los centros comerciales Único Cali y Único Barranquilla a su portafolio mediante una nueva emisión de títulos participativos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Pei prepara emisión de títulos por $777.000 millones respaldada por centros comerciales",
-        "capturado": "2026-12-11T05:33:31-05:00"
-      },
-      {
-        "titulo": "Wingo transporta más de 28.000 mascotas este 2026 y da consejos para su viaje",
-        "url": "https://www.valoraanalitik.com/mas-de-28-000-mascotas-han-volado-con-wingo-en-2026/",
-        "resumen": "Wingo presentó nuevas funcionalidades en su aplicación móvil para anticiparse al viaje, gestionar el equipaje y evitar gastos adicionales.",
-        "autor": "",
-        "subseccion": "Aerolineas colombia",
-        "publicacion": "",
-        "titulo_fuente": "Más de 28.000 mascotas han volado con Wingo en 2026: recomendaciones para viajar con ellas en vacaciones",
-        "capturado": "2026-12-11T05:33:31-05:00"
-      },
-      {
-        "titulo": "Gobierno dejaría de percibir hasta $15 billones anuales al conservar subsidios",
-        "url": "https://www.valoraanalitik.com/hasta-15-billones-anuales-dejaria-de-recaudar-el-gobierno-por-mantener-beneficios-al-diesel-y-motos/",
-        "resumen": "Este sería el hueco que deja mantener los subsidios al diésel y el SOAT para las motos de bajo cilindraje.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Hasta $15 billones anuales dejaría de recaudar el Gobierno por mantener beneficios al diésel y motos",
-        "capturado": "2026-12-11T05:33:31-05:00"
       }
     ]
   }
