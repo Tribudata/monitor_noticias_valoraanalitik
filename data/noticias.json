@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-16T22:27:13-05:00",
-  "nuevos_en_esta_corrida": 9,
+  "actualizado": "2026-12-17T05:26:19-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Reforma tributaria: se mantiene el subsidio de SOAT para motos y el Senado frena alzas al diésel y cambios en cajas",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-subsidio-soat-seguira-vigente-senado-tumba-aumentos-diesel-cambios-cajas-compensacion/",
+        "resumen": "Ambas cámaras rechazaron la medida de quitar los subsidios para el seguro obligatorio. Avanza la discusión del articulado.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria: subsidio de SOAT para motos seguirá vigente y Senado tumba aumentos al diésel y cambios en cajas de compensación",
+        "capturado": "2026-12-17T05:26:19-05:00"
+      },
       {
         "titulo": "Ejecutivo conservaría exención de IVA para entradas a espectáculos, partidos y conciertos",
         "url": "https://www.valoraanalitik.com/gobierno-habria-aceptado-mantener-sin-iva-boletas-de-conciertos-partidos-y-espectaculos/",
@@ -593,19 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Fitch: Tasas de interés e inflación presionarán a los bancos colombianos en 2027; activos y liquidez seguirán estables",
         "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Centro Democrático fija exigencias para la tributaria previo a su segundo debate",
-        "url": "https://www.valoraanalitik.com/centro-democratico-pone-condiciones-a-la-reforma-tributaria-antes-de-su-segundo-debate/",
-        "resumen": "Con cerca de 3.000 proposiciones radicadas y diferencias entre las bancadas, el proyecto entra en una etapa determinante para su aprobación.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Centro Democrático pone condiciones a la reforma tributaria antes de su segundo debate",
-        "capturado": "2026-12-14T09:45:54-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Reforma tributaria mantiene subsidio de SOAT a motos y Senado frena alza al diésel y cambios en cajas",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-subsidio-soat-seguira-vigente-senado-tumba-aumentos-diesel-cambios-cajas-compensacion/",
+        "resumen": "Ambas cámaras rechazaron la medida de quitar los subsidios para el seguro obligatorio. Avanza la discusión del articulado.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria: subsidio de SOAT para motos seguirá vigente y Senado tumba aumentos al diésel y cambios en cajas de compensación",
+        "capturado": "2026-12-17T05:26:19-05:00"
+      },
       {
         "titulo": "Cervecerías artesanales presentan alternativa frente al nuevo tributo de la reforma fiscal",
         "url": "https://www.valoraanalitik.com/cervecerias-contrapropuesta-tributaria/",
@@ -1194,16 +1204,6 @@
         "subseccion": "Sostenibilidad",
         "publicacion": "",
         "titulo_fuente": "Grupo GreenLand recibe reconocimiento nacional por su compromiso con la sostenibilidad",
-        "capturado": "2026-12-11T23:01:22-05:00"
-      },
-      {
-        "titulo": "Relevante | PazdelRío informa canje de títulos y designación de Jorge Mario Velásquez en su Junta Directiva",
-        "url": "https://www.valoraanalitik.com/pazdelrio-conversion-acciones-junta/",
-        "resumen": "La siderúrgica informó que la relación de conversión aprobada por los accionistas y será uno a uno, es decir, un título ordinario por uno preferencial.",
-        "autor": "",
-        "subseccion": "Bolsa de valores",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | PazdelRío anuncia conversión de acciones y nombramiento de Jorge Mario Velásquez en su Junta Directiva",
         "capturado": "2026-12-11T23:01:22-05:00"
       }
     ]
