@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-16T18:22:59-05:00",
-  "nuevos_en_esta_corrida": 17,
+  "actualizado": "2026-12-16T22:27:13-05:00",
+  "nuevos_en_esta_corrida": 9,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Ejecutivo conservaría exención de IVA para entradas a espectáculos, partidos y conciertos",
+        "url": "https://www.valoraanalitik.com/gobierno-habria-aceptado-mantener-sin-iva-boletas-de-conciertos-partidos-y-espectaculos/",
+        "resumen": "El recaudo se compensará mediante un incremento en la retención en la fuente a artistas extranjeros, según la propuesta del Centro Democrático.",
+        "autor": "",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno habría aceptado mantener sin IVA boletas de conciertos, partidos y espectáculos",
+        "capturado": "2026-12-16T22:27:13-05:00"
+      },
+      {
+        "titulo": "PIB de Argentina cae 1,6 % en el tercer trimestre de 2026 y el país cae en recesión técnica",
+        "url": "https://www.valoraanalitik.com/argentina-recesion-tecnica-caida-pib-3t2026/",
+        "resumen": "La economía acumula dos trimestres consecutivos de contracción, mientras la inversión fija retrocedió 11,3 % interanual.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Argentina entra en recesión técnica tras caída de 1,6 % del PIB en tercer trimestre de 2026",
+        "capturado": "2026-12-16T22:27:13-05:00"
+      },
+      {
+        "titulo": "Aumento del diésel en 2027 subiría 17 % los gastos transportadores y la inflación, avisan",
+        "url": "https://www.valoraanalitik.com/transportadores-diesel-inflacion-tributaria/",
+        "resumen": "Defencarga y Fedetranscol estiman que el combustible podría subir 36 % en Bogotá y piden revisar el ritmo de los ajustes previstos en la Ley de Rescate Fiscal.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Transportadores advierten que alza del diésel elevaría 17 % sus costos en 2027 y presionaría la inflación",
+        "capturado": "2026-12-16T22:27:13-05:00"
+      },
+      {
+        "titulo": "Nuevos tributos de la reforma tributaria generan contrapropuesta de cervecerías artesanales",
+        "url": "https://www.valoraanalitik.com/cervecerias-contrapropuesta-tributaria/",
+        "resumen": "La iniciativa propone tarifas progresivas según el volumen de producción y busca preservar el recaudo sin afectar la competencia en el mercado cervecero.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Cervecerías artesanales lanzan contrapropuesta para nuevo impuesto en reforma tributaria",
+        "capturado": "2026-12-16T22:27:13-05:00"
+      },
+      {
+        "titulo": "Gobierno cede en reforma tributaria y reduce cargas de renta, salud y parafiscales a naturales",
+        "url": "https://www.valoraanalitik.com/gobierno-cede-reforma-tributaria-alivia-cargas-salud-parafiscales-renta-a-personas-naturales/",
+        "resumen": "El coordinador ponente en Senado reveló que los cambios serán positivos para millones de colombianos y empresas.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Gobierno cede en reforma tributaria: alivia cargas de salud, parafiscales y renta a personas naturales",
+        "capturado": "2026-12-16T22:27:13-05:00"
+      },
+      {
+        "titulo": "Paneles solares tendrían IVA del 19 % desde 2028 por nuevos gravámenes a la energía solar",
+        "url": "https://www.valoraanalitik.com/energia-solar-tendria-nuevos-impuestos-paneles-solares-pagarian-iva-del-19-desde-2028/",
+        "resumen": "Cinco organizaciones ambientales encendieron las alertas por el posible encarecimiento de la instalación de energía solar en hogares y pequeños negocios.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Energía solar tendría nuevos impuestos: paneles solares pagarían IVA del 19 % desde 2028",
+        "capturado": "2026-12-16T22:27:13-05:00"
+      },
+      {
+        "titulo": "Ecopetrol disminuye sus vicepresidencias y reestructura su organización para evitar duplicidades",
+        "url": "https://www.valoraanalitik.com/ecopetrol-reduce-sus-vicepresidencias-2026/",
+        "resumen": "La decisión aprobada por la Junta Directiva también busca agilizar la toma de decisiones, para mejorar eficiencia y reducción de costos.",
+        "autor": "",
+        "subseccion": "Ecopetrol",
+        "publicacion": "",
+        "titulo_fuente": "Ecopetrol reduce sus vicepresidencias y reorganiza su estructura organizacional para reducir duplicidades",
+        "capturado": "2026-12-16T22:27:13-05:00"
+      },
       {
         "titulo": "Ecopetrol presenta su estrategia 2027-2030 centrada en gas, fracking y alza financiera",
         "url": "https://www.valoraanalitik.com/ahora-ecopetrol-revela-plan-2027-2030-con-foco-en-gas-fracking-y-produccion-con-mayor-crecimiento-financiero/",
@@ -533,79 +603,29 @@
         "publicacion": "",
         "titulo_fuente": "Centro Democrático pone condiciones a la reforma tributaria antes de su segundo debate",
         "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Alza en la inflación colombiana dependerá de este elemento y se prevé otro incremento",
-        "url": "https://www.valoraanalitik.com/cierre-de-la-inflacion-en-colombia-estara-condicionado-por-este-factor-es-inevitable-un-nuevo-repunte/",
-        "resumen": "El golpe por la inflación en Colombia lo sentirán los hogares hasta casi mediados del año entrante",
-        "autor": "",
-        "subseccion": "Inflación",
-        "publicacion": "",
-        "titulo_fuente": "Cierre de la inflación en Colombia estará condicionado por este factor: Es inevitable un nuevo repunte",
-        "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Premercado | Mercados inician semana arriba: Asia sube y futuros de Wall Street proyectan alzas",
-        "url": "https://www.valoraanalitik.com/premercado-bolsas-arrancan-semana-al-alza-asia-repunta-y-futuros-de-wall-street-anticipan-ganancias/",
-        "resumen": "También habrá atención sobre el encuentro entre Donald Trump y Xi Jinping, en el marco de las reuniones del G20 en Miami.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Bolsas arrancan semana al alza: Asia repunta y futuros de Wall Street anticipan ganancias",
-        "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Augusto Beltrán, nuevo líder de Fedegán, centra su labor en productividad y ventas externas",
-        "url": "https://www.valoraanalitik.com/augusto-beltran-nuevo-presidente-de-fedegan-pone-foco-en-la-productividad-y-exportaciones/",
-        "resumen": "Beltrán asumirá la representación de los productores ganaderos y la interlocución institucional del gremio.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Augusto Beltrán, nuevo presidente de Fedegán, pone foco en la productividad y exportaciones",
-        "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Detalles del millonario recorte de gasto del gobierno De la Espriella: el ahorro en personal",
-        "url": "https://www.valoraanalitik.com/asi-sera-el-billonario-recorte-en-el-gasto-del-gobierno-de-la-espriella-cuanto-se-recortara-en-nomina/",
-        "resumen": "El gobierno De la Espriella ha dejado en claro que el rescate fiscal, en su mayor proporción, llegará desde el Estado",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Así será el billonario recorte en el gasto del gobierno De la Espriella: ¿Cuánto se ahorrará en nómina?",
-        "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Norma de salvamento en fase decisiva: pasará a debates en plenarias del Legislativo este 15 de diciembre",
-        "url": "https://www.valoraanalitik.com/ley-de-rescate-en-recta-final-entrara-a-discusiones-en-plenarias-del-congreso-este-15-de-diciembre/",
-        "resumen": "El proyecto será anunciado mañana lunes 14 de diciembre en las plenarias de Cámara y Senado.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Ley de rescate en recta final: entrará a discusiones en plenarias del Congreso este 15 de diciembre",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Presidente De la Espriella señala a Gustavo Petro e Iván Cepeda de impulsar aliados para que lo maten",
-        "url": "https://www.valoraanalitik.com/presidente-de-la-espriella-acusa-a-gustavo-petro-e-ivan-cepeda-de-aupar-a-sus-complices-para-que-me-asesinen/",
-        "resumen": "Explicó que el modus operandi es el mismo que se usó con el magnicidio del senador Miguel Uribe Turbay.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Presidente De la Espriella acusa a Gustavo Petro e Iván Cepeda de “aupar a sus cómplices para que me asesinen”",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Itaú baja su pronóstico de expansión para el país en 2026 y 2027 por efecto del recorte fiscal",
-        "url": "https://www.valoraanalitik.com/itau-recorta-su-proyeccion-de-crecimiento-para-colombia-en-2026-y-2027-ante-el-impacto-del-ajuste-fiscal/",
-        "resumen": "La entidad argumentó efectos rezagados de las altas tasas de interés, una menor demanda interna y la consolidación de las finanzas públicas.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Itaú recorta su proyección de crecimiento para Colombia en 2026 y 2027 ante el impacto del ajuste fiscal",
-        "capturado": "2026-12-13T19:04:01-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Cervecerías artesanales presentan alternativa frente al nuevo tributo de la reforma fiscal",
+        "url": "https://www.valoraanalitik.com/cervecerias-contrapropuesta-tributaria/",
+        "resumen": "La iniciativa propone tarifas progresivas según el volumen de producción y busca preservar el recaudo sin afectar la competencia en el mercado cervecero.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Cervecerías artesanales lanzan contrapropuesta para nuevo impuesto en reforma tributaria",
+        "capturado": "2026-12-16T22:27:13-05:00"
+      },
+      {
+        "titulo": "Gobierno flexibiliza cargas de renta, salud y parafiscales a naturales en la reforma tributaria",
+        "url": "https://www.valoraanalitik.com/gobierno-cede-reforma-tributaria-alivia-cargas-salud-parafiscales-renta-a-personas-naturales/",
+        "resumen": "El coordinador ponente en Senado reveló que los cambios serán positivos para millones de colombianos y empresas.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Gobierno cede en reforma tributaria: alivia cargas de salud, parafiscales y renta a personas naturales",
+        "capturado": "2026-12-16T22:27:13-05:00"
+      },
       {
         "titulo": "Ecopetrol presenta su estrategia 2027-2030 centrada en gas, fracking y alza financiera",
         "url": "https://www.valoraanalitik.com/ahora-ecopetrol-revela-plan-2027-2030-con-foco-en-gas-fracking-y-produccion-con-mayor-crecimiento-financiero/",
@@ -1184,26 +1204,6 @@
         "subseccion": "Bolsa de valores",
         "publicacion": "",
         "titulo_fuente": "Relevante | PazdelRío anuncia conversión de acciones y nombramiento de Jorge Mario Velásquez en su Junta Directiva",
-        "capturado": "2026-12-11T23:01:22-05:00"
-      },
-      {
-        "titulo": "Ron Viejo de Caldas y Aguardiente Amarillo rebasan los 11 millones de unidades vendidas en Antioquia",
-        "url": "https://www.valoraanalitik.com/ron-viejo-de-caldas-y-aguardiente-amarillo-superaron-los-11-millones-de-botellas-vendidas-en-antioquia/",
-        "resumen": "La Industria Licorera de Caldas reportó un crecimiento del 27 % en su red de tenderos en el departamento, que llegó a 6.400 establecimientos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Ron Viejo de Caldas y Aguardiente Amarillo superaron los 11 millones de botellas vendidas en Antioquia",
-        "capturado": "2026-12-11T23:01:22-05:00"
-      },
-      {
-        "titulo": "José Félix Lafaurie dimite a la dirección de Fedegán tras 22 años en el puesto",
-        "url": "https://www.valoraanalitik.com/jose-felix-lafaurie-renuncia-a-la-presidencia-de-fedegan-tras-22-anos-en-el-cargo/",
-        "resumen": "La Junta Directiva deberá definir quién asumirá su reemplazo, la elección estaría prevista para el próximo 15 de diciembre.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "José Félix Lafaurie renuncia a la presidencia de Fedegán tras 22 años en el cargo",
         "capturado": "2026-12-11T23:01:22-05:00"
       }
     ]
