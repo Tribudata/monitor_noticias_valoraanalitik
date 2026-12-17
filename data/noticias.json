@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-17T11:51:39-05:00",
-  "nuevos_en_esta_corrida": 20,
+  "actualizado": "2026-12-17T16:00:21-05:00",
+  "nuevos_en_esta_corrida": 9,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Gustavo Turquia asume la gerencia general de Visa en Colombia para fomentar los pagos digitales",
+        "url": "https://www.valoraanalitik.com/gustavo-turquia-nuevo-gerente-visa-colombia/",
+        "resumen": "Turquia asume este rol después de liderar durante tres años el negocio de Visa en República Dominicana.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Gustavo Turquia es el nuevo gerente general de Visa para Colombia; impulsará los pagos digitales",
+        "capturado": "2026-12-17T16:00:21-05:00"
+      },
+      {
+        "titulo": "El cuestionado artículo de la reforma tributaria que permitiría captar dineros públicos sin control",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-captacion-de-dineros/",
+        "resumen": "El artículo 101 permitiría a empresas no vigiladas captar dinero de inversionistas profesionales por fuera de la regulación; advierten riesgos.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "El polémico artículo de la reforma tributaria que facilitaría la captación de dineros del público sin supervisión",
+        "capturado": "2026-12-17T16:00:21-05:00"
+      },
+      {
+        "titulo": "Remuneración básica de 2027: millones de empleados se quedarían sin el aumento",
+        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-millones-de-trabajadores-quedarian-por-fuera-del-incremento/",
+        "resumen": "El aumento del 10,1 % elevará el ingreso de quienes reciben el salario mínimo, pero más de la mitad de los ocupados no sentiría ese ajuste. Esta es la razón.",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo de 2027: millones de trabajadores quedarían por fuera del incremento",
+        "capturado": "2026-12-17T16:00:21-05:00"
+      },
+      {
+        "titulo": "En directo | Congreso reinicia discusión de reforma tributaria: Senado avala votación de casi 50 artículos juntos",
+        "url": "https://www.valoraanalitik.com/congreso-retoma-debate-reforma-tributaria-senado-alista-votacion-camara-arranca-discusion/",
+        "resumen": "La ley de rescate deberá ser aprobada como máximo el próximo 21 de diciembre. Se prevén cambios en el articulado del Gobierno.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "En vivo | Congreso retoma debate de reforma tributaria: Senado aprueba votación de casi 50 artículos en bloque y Cámara avanza en discusión",
+        "capturado": "2026-12-17T16:00:21-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio en Colombia finaliza a la baja en $3.458 al tiempo que el crudo sube",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-a-la-baja-en-3-458-mientras-el-petroleo-repunta/",
+        "resumen": "La divisa abrió a la baja en $3.440, nivel que coincidió con el piso intradiario, y posteriormente escaló hasta marcar un techo máximo de $3.474,44.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia cierra a la baja en $3.458 mientras el petróleo repunta",
+        "capturado": "2026-12-17T16:00:21-05:00"
+      },
+      {
+        "titulo": "Entes territoriales principales logran destrabar fondos del Fonpet para costear proyectos viales",
+        "url": "https://www.valoraanalitik.com/ciudades-capitales-avanzan-en-flexibilizar-uso-de-recursos-del-fonpet-para-financiar-obras/",
+        "resumen": "Santamaría también anunció el desarrollo de un ecosistema de inteligencia artificial para integrar información de las 32 ciudades capitales.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Ciudades capitales avanzan en flexibilizar uso de recursos del Fonpet para financiar obras",
+        "capturado": "2026-12-17T16:00:21-05:00"
+      },
+      {
+        "titulo": "Novedad | Vanessa Palacio toma el liderazgo de Valora Sports, pionera en economía deportiva local",
+        "url": "https://www.valoraanalitik.com/vanessa-palacio-asume-la-gerencia-de-valora-sports-la-primera-gran-plataforma-en-colombia-de-economia-del-deporte/",
+        "resumen": "Vanessa Palacio llega a Valora Sports tras más de 20 años de trayectoria en el periodismo deportivo y la dirección de medios de comunicación.",
+        "autor": "",
+        "subseccion": "Valorasports",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Vanessa Palacio asume la gerencia de Valora Sports, la primera gran plataforma en Colombia de economía del deporte",
+        "capturado": "2026-12-17T16:00:21-05:00"
+      },
       {
         "titulo": "MinHacienda prevé avalar hoy la tributaria y contempla un recorte presupuestal en 2027 por menor recaudo",
         "url": "https://www.valoraanalitik.com/minhacienda-ve-posible-aprobar-hoy-la-reforma-tributaria-no-descarta-ajuste-presupuestal-en-2027-por-menor-recaudo/",
@@ -533,79 +603,29 @@
         "publicacion": "",
         "titulo_fuente": "Estas multas en Colombia van a ser más caras en 2027 con el nuevo salario mínimo",
         "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Cuales son las tarifas que incrementan al mismo ritmo del salario minimo colombiano",
-        "url": "https://www.valoraanalitik.com/estos-son-los-precios-que-suben-igual-que-el-aumento-del-salario-minimo-en-colombia/",
-        "resumen": "El ajuste del salario mínimo en Colombia define, por ley, varios de los precios de la economía nacional",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Estos son los precios que suben igual que el aumento del salario mínimo en Colombia",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio en Colombia termina reduciendose pero se mantiene arriba de 3500 pesos",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-a-la-baja-pero-logra-sostenerse-por-encima-de-los-3-500/",
-        "resumen": "La divisa abrió ligeramente al alza en $3.515, tocó un techo intradiario de $3.520 y descendió hasta un piso de $3.490,70.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia cierra a la baja, pero logra sostenerse por encima de los $3.500",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Ejecutivo conserva modificaciones al gravamen al carbono en el país y advierten sobre alzas de precios",
-        "url": "https://www.valoraanalitik.com/gobierno-mantiene-cambios-en-el-impuesto-al-carbono-en-colombia-hay-alerta-por-importantes-alzas-de-precios/",
-        "resumen": "Industrias y expertos piden revisar el cambio sobre el impuesto al carbono en Colombia con la reforma tributaria",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno mantiene cambios en el impuesto al carbono en Colombia: Hay alerta por importantes alzas de precios",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Premercado | Futuros de Wall Street prevén repunte y crudo continúa cerca de mínimos de cuatro meses",
-        "url": "https://www.valoraanalitik.com/premercado-futuros-de-wall-street-anticipan-rebote-petroleo-sigue-cerca-de-minimos-de-cuatro-meses/",
-        "resumen": "Los precios internacionales del petróleo registraban nuevos retrocesos, en medio de las expectativas de un exceso de oferta mundial durante 2027.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Futuros de Wall Street anticipan rebote; petróleo sigue cerca de mínimos de cuatro meses",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Administración De la Espriella ratifica los departamentos que sufrirían mayor impacto por El Niño",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-confirma-las-regiones-que-serian-mas-afectadas-por-el-fenomeno-de-el-nino/",
-        "resumen": "El fenómeno de El Niño se siente con más fuerza, en algunas partes del país, desde hace semanas.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella confirma las regiones que serían más afectadas por el fenómeno de El Niño",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate avanza a plenarias del legislativo y modifica condiciones para las empresas locales",
-        "url": "https://www.valoraanalitik.com/ley-de-rescate-llega-a-plenarias-del-congreso-lo-que-cambiaria-para-las-empresas-en-colombia/",
-        "resumen": "Las plenarias discutirán el texto de la ponencia mayoritaria, que cuenta con el respaldo del Ministerio de Hacienda.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Ley de Rescate llega a plenarias del Congreso: lo que cambiaría para las empresas en Colombia",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Así variará el desembolso de mesadas pensionales en el país para 2027 y si Colpensiones las asumirá",
-        "url": "https://www.valoraanalitik.com/esto-cambia-en-el-pago-de-las-pensiones-en-colombia-para-2027-colpensiones-asume-todas-las-mesadas/",
-        "resumen": "El pago de las pensiones en Colombia cambiaría sustancialmente durante el próximo año.",
-        "autor": "",
-        "subseccion": "Reforma pensional",
-        "publicacion": "",
-        "titulo_fuente": "Esto cambia en el pago de las pensiones en Colombia para 2027: ¿Colpensiones asume todas las mesadas?",
-        "capturado": "2026-12-15T06:54:50-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "En directo | Congreso retoma discusión de reforma tributaria: Senado avala votación de cerca de 50 artículos juntos y Cámara avanza en debate",
+        "url": "https://www.valoraanalitik.com/congreso-retoma-debate-reforma-tributaria-senado-alista-votacion-camara-arranca-discusion/",
+        "resumen": "La ley de rescate deberá ser aprobada como máximo el próximo 21 de diciembre. Se prevén cambios en el articulado del Gobierno.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "En vivo | Congreso retoma debate de reforma tributaria: Senado aprueba votación de casi 50 artículos en bloque y Cámara avanza en discusión",
+        "capturado": "2026-12-17T16:00:21-05:00"
+      },
+      {
+        "titulo": "Ingeomega integra drones y tecnología RTK en iniciativa eléctrica antioqueña",
+        "url": "https://www.valoraanalitik.com/ingeomega-incorpora-drones-y-tecnologia-rtk-en-proyecto-electrico-de-antioquia/",
+        "resumen": "El proyecto contempla 72 torres de soporte, tecnología de precisión y la participación de cerca de 180 trabajadores en su ejecución.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Ingeomega incorpora drones y tecnología RTK en proyecto eléctrico de Antioquia",
+        "capturado": "2026-12-17T16:00:21-05:00"
+      },
       {
         "titulo": "MinHacienda cree factible aprobar hoy la tributaria y prevé posible ajuste presupuestal en 2027 por bajo recaudo",
         "url": "https://www.valoraanalitik.com/minhacienda-ve-posible-aprobar-hoy-la-reforma-tributaria-no-descarta-ajuste-presupuestal-en-2027-por-menor-recaudo/",
@@ -1185,26 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Vacaciones colectivas en Colombia: lo que su empresa puede hacer y lo que no permite la ley",
         "capturado": "2026-12-13T03:28:07-05:00"
-      },
-      {
-        "titulo": "Ceipa entrega galardón a Valora Analitik en el evento Poder Hacer Empresa",
-        "url": "https://www.valoraanalitik.com/valora-analitik-recibe-reconocimiento-de-ceipa-en-encuentro-poder-hacer-empresa/",
-        "resumen": "Valora Analitik hizo parte de las 10 organizaciones reconocidas por convertir el conocimiento en resultados reales para sus respectivos sectores.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Valora Analitik recibe reconocimiento de Ceipa en encuentro Poder Hacer Empresa",
-        "capturado": "2026-12-12T14:58:36-05:00"
-      },
-      {
-        "titulo": "Medellín encabeza la densidad empresarial nacional y llega a una inversión récord de $1,64 billones",
-        "url": "https://www.valoraanalitik.com/medellin-lidera-densidad-empresarial-en-colombia-y-alcanza-record-de-inversion-de-164-billones/",
-        "resumen": "Este clima de confianza se tradujo en un total de 129.027 empresas activas a noviembre de 2026.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Medellín lidera densidad empresarial en Colombia y alcanza récord de inversión de $1,64 billones",
-        "capturado": "2026-12-12T14:58:36-05:00"
       }
     ]
   }
