@@ -1,9 +1,109 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-18T13:18:21-05:00",
+  "actualizado": "2026-12-18T17:19:45-05:00",
   "nuevos_en_esta_corrida": 16,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Arrancan trabajos del puente río Fundación, Magdalena, con presupuesto de $44.564 millones",
+        "url": "https://www.valoraanalitik.com/iniciaron-obras-del-puente-rio-fundacion-magadalena-tendra-inversion-de-44-564-millones/",
+        "resumen": "Presidente De La Espriella participó en el inicio de las obras del puente que conectará a Fundación y Aracataca.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Iniciaron obras del puente río Fundación, Magadalena: tendrá inversión de $44.564 millones",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Fabricato progresa en su reestructuración y alista la entrega de su pacto a los acreedores",
+        "url": "https://www.valoraanalitik.com/fabricato-reorganizacion-acuerdo-acreedores/",
+        "resumen": "La empresa textil pedirá a sus accionistas aval para suspender temporalmente el proceso en la SuperSociedades, mientras se aprueba el cálculo actuarial.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Fabricato avanza en su reorganización y se prepara para presentar acuerdo ante acreedores",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Canacol firma tratos con nueve empresas y dialoga por el contrato de Cerro Matoso",
+        "url": "https://www.valoraanalitik.com/canacol-logra-acuerdos-sigue-negociando/",
+        "resumen": "La SuperSociedades aplazó la audiencia para reconocer las órdenes canadienses que autorizaron terminar 19 contratos de suministro y transporte de gas.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Canacol logra acuerdos con nueve compañías y sigue negociando contrato para Cerro Matoso: estos son los detalles",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Ministerio de Hacienda de Colombia finaliza la agenda de subastas de TES largos de 2026",
+        "url": "https://www.valoraanalitik.com/minhacienda-de-colombia-culmina-el-programa-de-subastas-de-tes-de-largo-plazo-de-2026/",
+        "resumen": "Durante el transcurso de 2026, las emisiones acumuladas a través de este mecanismo alcanzaron un total de $82,1 billones en TES de largo plazo.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "MinHacienda de Colombia culmina el programa de subastas de TES de largo plazo de 2026",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "MinHacienda concluyó subastas de TES de largo plazo de 2026 por un total de $82,1 billones",
+        "url": "https://www.valoraanalitik.com/minhacienda-termino-subastas-de-tes-de-largo-plazo-2026-emisiones-821-billones/",
+        "resumen": "Las operaciones se reanudarán el próximo 6 de enero de 2027 con una colocación en UVR, según el Gobierno.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Ministerio de Hacienda terminó subastas de TES de largo plazo de 2026 con emisiones por $82,1 billones",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Director del BanRep dice que la tributaria es clave pero el déficit nacional sigue siendo enorme",
+        "url": "https://www.valoraanalitik.com/gerente-banrep-destaca-reforma-tributaria-advierte-desajuste-es-muy-grande/",
+        "resumen": "Leonardo Villar señaló que los recortes al proyecto que fue radicado inicialmente por el Ejecutivo obligarán a evaluar nuevas medidas en el futuro.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Gerente del BanRep: reforma tributaria es un paso clave, pero el desajuste de Colombia sigue siendo “muy grande”",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "El valor invisible del sueldo básico: aportes de las pymes por su personal en el año 2027",
+        "url": "https://www.valoraanalitik.com/el-costo-oculto-del-salario-minimo-lo-que-deberan-pagar-las-pequenas-empresas-por-sus-trabajadores-en-2027/",
+        "resumen": "El salario mínimo de 2027 elevará los costos de las pequeñas empresas. Un análisis advierte que sus utilidades caerían casi a la mitad si no ajustan finanzas.",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "El costo oculto del salario mínimo: lo que deberán pagar las pequeñas empresas por sus trabajadores en 2027",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio termina debajo de $3.450 antes del fallo sobre tipos de interés en Colombia",
+        "url": "https://www.valoraanalitik.com/dolar-cierra-la-semana-por-debajo-de-los-3-450-previo-a-la-decision-de-tasas-de-interes-en-colombia/",
+        "resumen": "La divisa estadounidense cerró el balance semanal con un retroceso acumulado de $60,10 respecto al cierre del pasado viernes ($3.489,10).",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar cierra la semana por debajo de los $3.450 previo a la decisión de tasas de interés en Colombia",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Importante | Jefe del BanRep avisa de más presión inflacionaria y alza de tasas globales",
+        "url": "https://www.valoraanalitik.com/relevante-gerente-banrep-advierte-mayores-presiones-para-la-inflacion-y-expectativa-de-tasas-mas-altas-en-el-mundo/",
+        "resumen": "Villar advierte factores que pueden conducir a mecanismos de indexación, a niveles de inflación más altos de lo que estaba previsto.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Gerente BanRep advierte mayores presiones para la inflación y expectativa de tasas más altas en el mundo",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Alerta | BanRep asombra a inversores al subir los tipos de interés hasta el 12,50 por ciento",
+        "url": "https://www.valoraanalitik.com/banco-de-la-republica-define-tasas-de-interes-ultima-reunion-del-2026/",
+        "resumen": "Más del 60 % de las entidades consultadas por ANIF preveía que los tipos se mantendrían en el nivel actual.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Banco de la República sorprende al mercado con aumento de tasas de interés a 12,50 %",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
       {
         "titulo": "En vivo | Cámara de Representantes comienza sesión clave para finalizar el debate de la reforma tributaria",
         "url": "https://www.valoraanalitik.com/en-vivo-camara-de-representantes-vota-la-reforma-tributaria/",
@@ -503,109 +603,69 @@
         "publicacion": "",
         "titulo_fuente": "Cervecerías artesanales lanzan contrapropuesta para nuevo impuesto en reforma tributaria",
         "capturado": "2026-12-16T22:27:13-05:00"
-      },
-      {
-        "titulo": "Gobierno cede en reforma tributaria y reduce cargas de renta, salud y parafiscales a naturales",
-        "url": "https://www.valoraanalitik.com/gobierno-cede-reforma-tributaria-alivia-cargas-salud-parafiscales-renta-a-personas-naturales/",
-        "resumen": "El coordinador ponente en Senado reveló que los cambios serán positivos para millones de colombianos y empresas.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Gobierno cede en reforma tributaria: alivia cargas de salud, parafiscales y renta a personas naturales",
-        "capturado": "2026-12-16T22:27:13-05:00"
-      },
-      {
-        "titulo": "Paneles solares tendrían IVA del 19 % desde 2028 por nuevos gravámenes a la energía solar",
-        "url": "https://www.valoraanalitik.com/energia-solar-tendria-nuevos-impuestos-paneles-solares-pagarian-iva-del-19-desde-2028/",
-        "resumen": "Cinco organizaciones ambientales encendieron las alertas por el posible encarecimiento de la instalación de energía solar en hogares y pequeños negocios.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Energía solar tendría nuevos impuestos: paneles solares pagarían IVA del 19 % desde 2028",
-        "capturado": "2026-12-16T22:27:13-05:00"
-      },
-      {
-        "titulo": "Ecopetrol disminuye sus vicepresidencias y reestructura su organización para evitar duplicidades",
-        "url": "https://www.valoraanalitik.com/ecopetrol-reduce-sus-vicepresidencias-2026/",
-        "resumen": "La decisión aprobada por la Junta Directiva también busca agilizar la toma de decisiones, para mejorar eficiencia y reducción de costos.",
-        "autor": "",
-        "subseccion": "Ecopetrol",
-        "publicacion": "",
-        "titulo_fuente": "Ecopetrol reduce sus vicepresidencias y reorganiza su estructura organizacional para reducir duplicidades",
-        "capturado": "2026-12-16T22:27:13-05:00"
-      },
-      {
-        "titulo": "Ecopetrol presenta su estrategia 2027-2030 centrada en gas, fracking y alza financiera",
-        "url": "https://www.valoraanalitik.com/ahora-ecopetrol-revela-plan-2027-2030-con-foco-en-gas-fracking-y-produccion-con-mayor-crecimiento-financiero/",
-        "resumen": "La petrolera colombiana prevé llevar la producción como grupo a 1,3 millones de barriles y mejor su margen financiero.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Ahora | Ecopetrol revela plan 2027-2030 con foco en gas, fracking y producción con mayor crecimiento financiero",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Estados Unidos y Colombia cierran pacto comercial para quitar aranceles a bienes esenciales",
-        "url": "https://www.valoraanalitik.com/colombia-ee-uu-logran-acuerdo-comercial-eliminar-aranceles-productos-clave/",
-        "resumen": "Cerca de US$2.100 millones en exportaciones colombianas dejarán de pagar el arancel recíproco del 12,5 %, informó el presidente.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Ahora | Colombia y EE. UU. logran acuerdo comercial para eliminar aranceles a productos clave",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Cámara suprime de la reforma tributaria el artículo acusado de avalar la mermelada parlamentaria",
-        "url": "https://www.valoraanalitik.com/eliminan-articulo-reforma-tributaria-senalado-legalizar-la-mermelada/",
-        "resumen": "La iniciativa buscaba crear un registro de proyectos postulados por congresistas “en beneficio de las entidades territoriales o de sus habitantes”",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Cámara elimina de reforma tributaria artículo señalado de legalizar la ‘mermelada’ en el Congreso",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "El Ejecutivo tendrá la facultad de recortar o suprimir gastos del Presupuesto avalados por el Congreso",
-        "url": "https://www.valoraanalitik.com/gobierno-podra-aplazar-eliminar-gastos-presupuesto-aun-cuando-hayan-aprobados-congreso/",
-        "resumen": "La Cámara de Representantes aprobó un primer bloque de 14 artículos de la reforma tributaria.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno podrá aplazar o eliminar gastos del Presupuesto aun cuando hayan sido aprobados por ley en el Congreso",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Los embalses de Bogotá continúan bajando: Chingaza desciende a 70 por ciento y sube la alerta por El Niño",
-        "url": "https://www.valoraanalitik.com/embalses-que-abastecen-a-bogota-siguen-perdiendo-agua-chingaza-cayo-a-70-y-crece-preocupacion-por-el-nino/",
-        "resumen": "Uno de los factores detrás de la reducción de los niveles es el déficit de precipitaciones registrado en los últimos meses.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Embalses que abastecen a Bogotá siguen perdiendo agua: Chingaza cayó a 70 % y crece preocupación por El Niño",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Congreso avala los 14 artículos iniciales de la reforma tributaria de De la Espriella y así quedan",
-        "url": "https://www.valoraanalitik.com/arranca-votacion-definitiva-de-la-reforma-tributaria-de-de-la-espriella/",
-        "resumen": "El Congreso tiene hasta el 21 de diciembre para aprobar el proyecto, luego de que se convocara a sesiones extraordinarias.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Congreso aprueba los primeros 14 artículos de la reforma tributaria de De la Espriella: estos son los detalles",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Los rubros más golpeados por el reciente ajuste fiscal de 3,25 billones del Gobierno De la Espriella",
-        "url": "https://www.valoraanalitik.com/los-sectores-mas-afectados-por-el-nuevo-recorte-del-gobierno-de-la-espriella-de-325-billones/",
-        "resumen": "Gobierno ya suma dos recortes presupuestales por cerca de $17 billones en 2026.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Los sectores más afectados por el nuevo recorte del Gobierno De la Espriella de $3,25 billones",
-        "capturado": "2026-12-16T18:22:59-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Fabricato progresa en su proceso de reestructuración y alista la presentación de su pacto a acreedores",
+        "url": "https://www.valoraanalitik.com/fabricato-reorganizacion-acuerdo-acreedores/",
+        "resumen": "La empresa textil pedirá a sus accionistas aval para suspender temporalmente el proceso en la SuperSociedades, mientras se aprueba el cálculo actuarial.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Fabricato avanza en su reorganización y se prepara para presentar acuerdo ante acreedores",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Canacol pacta con nueve firmas y prosigue charlas para contrato de Cerro Matoso con estos detalles",
+        "url": "https://www.valoraanalitik.com/canacol-logra-acuerdos-sigue-negociando/",
+        "resumen": "La SuperSociedades aplazó la audiencia para reconocer las órdenes canadienses que autorizaron terminar 19 contratos de suministro y transporte de gas.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Canacol logra acuerdos con nueve compañías y sigue negociando contrato para Cerro Matoso: estos son los detalles",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Copiloto mejora gastos y logística vial empresarial mediante pago electrónico con estas ventajas",
+        "url": "https://www.valoraanalitik.com/con-copiloto-empresas-optimizan-costos-y-operacion-en-carretera-estos-son-los-beneficios-del-pago-electronico/",
+        "resumen": "Copiloto ofrece soluciones que buscan atender las necesidades de las empresas y centralizar diferentes transacciones relacionadas con la movilidad.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Con Copiloto, empresas optimizan costos y operación en carretera: estos son los beneficios del pago electrónico",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "El valor implícito del salario mínimo: pagos exigidos a pymes por sus empleados para 2027",
+        "url": "https://www.valoraanalitik.com/el-costo-oculto-del-salario-minimo-lo-que-deberan-pagar-las-pequenas-empresas-por-sus-trabajadores-en-2027/",
+        "resumen": "El salario mínimo de 2027 elevará los costos de las pequeñas empresas. Un análisis advierte que sus utilidades caerían casi a la mitad si no ajustan finanzas.",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "El costo oculto del salario mínimo: lo que deberán pagar las pequeñas empresas por sus trabajadores en 2027",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Relevante | Líder del BanRep alerta mayor presión inflacionaria y previsión de tasas globales al alza",
+        "url": "https://www.valoraanalitik.com/relevante-gerente-banrep-advierte-mayores-presiones-para-la-inflacion-y-expectativa-de-tasas-mas-altas-en-el-mundo/",
+        "resumen": "Villar advierte factores que pueden conducir a mecanismos de indexación, a niveles de inflación más altos de lo que estaba previsto.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Gerente BanRep advierte mayores presiones para la inflación y expectativa de tasas más altas en el mundo",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
+      {
+        "titulo": "Alerta: Banco de la República sorprende al mercado con subida de tasas de interés a 12,50 %",
+        "url": "https://www.valoraanalitik.com/banco-de-la-republica-define-tasas-de-interes-ultima-reunion-del-2026/",
+        "resumen": "Más del 60 % de las entidades consultadas por ANIF preveía que los tipos se mantendrían en el nivel actual.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Banco de la República sorprende al mercado con aumento de tasas de interés a 12,50 %",
+        "capturado": "2026-12-18T17:19:45-05:00"
+      },
       {
         "titulo": "Impacto en cotizaciones de salud para independientes según la reforma tributaria y quiénes desembolsarán más",
         "url": "https://www.valoraanalitik.com/asi-quedarian-los-aportes-a-salud-de-independientes-con-la-reforma-tributaria-quienes-pagarian-mas/",
@@ -1145,66 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "De la mesa a los rituales colombianos en diciembre: Refisal anuncia el regreso de su jabón de sal marina",
         "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Iván Ramírez asumirá la dirección comercial de Renault Sofasa en Colombia y estas serán sus tareas",
-        "url": "https://www.valoraanalitik.com/nuevo-dir-comercial-renault-sofasa-colombia/",
-        "resumen": "El ejecutivo asumirá el cargo en enero de 2027 y tendrá bajo su responsabilidad las áreas de ventas, marketing, posventa, plan rombo y performance comercial.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Iván Ramírez será el nuevo director comercial de Renault Sofasa en Colombia; estas serán sus funciones",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Gremio empresarial eleva su oferta de sueldo básico al 8,86 % y agremiaciones piden incremento de 14,4 %",
-        "url": "https://www.valoraanalitik.com/empresarios-aumentan-propuesta-de-salario-minimo-sindicatos-piden-alza/",
-        "resumen": "El plazo inicial para lograr un acuerdo se vence este martes, 15 de diciembre. Mañana se retomarán las negociaciones.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Empresarios aumentan propuesta de salario mínimo a 8,86 %, mientras sindicatos piden alza de 14,4 %",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Cinco tendencias clave para los trabajadores independientes en Colombia que laboran con firmas de afuera",
-        "url": "https://www.valoraanalitik.com/trabajar-para-empresas-extranjeras-cinco-tendencias-que-deben-conocer-los-freelancers-en-colombia/",
-        "resumen": "Trabajar para empresas extranjeras puede abrir nuevas oportunidades para los freelancers colombianos. Vurelo identifica cinco cambios clave para 2027.",
-        "autor": "",
-        "subseccion": "Emprendedores",
-        "publicacion": "",
-        "titulo_fuente": "Trabajar para empresas extranjeras: cinco tendencias que deben conocer los freelancers en Colombia",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Avianca operará por primera vez en China gracias a una alianza con Air China",
-        "url": "https://www.valoraanalitik.com/avianca-llegara-por-primera-vez-a-china-alianza-air-china/",
-        "resumen": "Con este acuerdo, la firma ofrecerá vuelos hacia Pekín operados por Air China en conexión vía Madrid, Barcelona y Londres.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Avianca llegará por primera vez a China mediante alianza con Air China",
-        "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Latam Airlines Colombia considera el SAF como vía para fomentar producción y exportación local",
-        "url": "https://www.valoraanalitik.com/latam-airlines-colombia-ve-en-el-saf-una-oportunidad/",
-        "resumen": "La aerolínea propone medidas para desarrollar la cadena de valor de este combustible, atraer inversiones y vincular a pequeños y medianos proveedores.",
-        "autor": "",
-        "subseccion": "Sostenibilidad",
-        "publicacion": "",
-        "titulo_fuente": "Latam Airlines Colombia ve en el SAF una oportunidad para impulsar la producción y exportación en Colombia",
-        "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "De la Espriella anulará la reforma al aseo de Petro este año y estas serán las modificaciones",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-derogara-reforma-al-servicio-de-aseo-de-petro/",
-        "resumen": "El Ministerio de Vivienda señala que la norma del Gobierno anterior carece de «justificación debida y rigurosa para su expedición».",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "De la Espriella derogará reforma al servicio de aseo decretada por Petro este año: los cambios que se reversarán",
-        "capturado": "2026-12-14T09:45:54-05:00"
       }
     ]
   }
