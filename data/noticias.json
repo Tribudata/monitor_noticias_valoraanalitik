@@ -1,9 +1,109 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-18T08:13:23-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-18T13:18:21-05:00",
+  "nuevos_en_esta_corrida": 16,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "En vivo | Cámara de Representantes comienza sesión clave para finalizar el debate de la reforma tributaria",
+        "url": "https://www.valoraanalitik.com/en-vivo-camara-de-representantes-vota-la-reforma-tributaria/",
+        "resumen": "Entre las sesiones del miércoles y el jueves de esta semana la corporación logró evacuar y aprobar el 50 % del articulado.",
+        "autor": "",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "",
+        "titulo_fuente": "En vivo | Cámara de Representantes inicia la jornada decisiva para concluir el trámite de la reforma tributaria",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella alista nueva norma para definir los beneficiarios de la pensión de invalidez",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-prepara-nueva-regulacion-para-determinar-quien-puede-recibir-una-pension-de-invalidez/",
+        "resumen": "La pensión de invalidez depende de una calificación médica y laboral. El Gobierno De la Espriella prepara cambios que podrían modificar esta evaluación.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella prepara nueva regulación para determinar quién puede recibir una pensión de invalidez",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Así cambiarían los pagos a salud de independientes según la reforma tributaria: quiénes abonarán más",
+        "url": "https://www.valoraanalitik.com/asi-quedarian-los-aportes-a-salud-de-independientes-con-la-reforma-tributaria-quienes-pagarian-mas/",
+        "resumen": "La reforma tributaria definió los compromisos que tendrán los trabajadores independientes en Colombia.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Así quedarían los aportes a salud de independientes con la reforma tributaria: ¿quiénes pagarían más?",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Economía colombiana perdió dinamismo en octubre y registró un crecimiento de solo 0,59 %",
+        "url": "https://www.valoraanalitik.com/actividad-economica-de-colombia-se-desacelero-en-octubre-apenas-crecio-059/",
+        "resumen": "El dato evidencia una desaceleración frente al 1,44 % registrado en septiembre de 2026 y al 3,24 % reportado en octubre de 2025.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Actividad económica de Colombia se desaceleró en octubre: apenas creció 0,59 %",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Congreso radicó 821 proyectos en 2026 y únicamente 141 pasaron el primer debate",
+        "url": "https://www.valoraanalitik.com/congreso-radico-821-proyectos-en-2026-pero-solo-141-superaron-el-primer-debate/",
+        "resumen": "Uno de los aspectos que destaca Sonar es la velocidad con la que avanzaron estas iniciativas. Ninguna tardó más de 83 días entre su radicación y aprobación.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Congreso radicó 821 proyectos en 2026, pero solo 141 superaron el primer debate",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Colpensiones y fondos privados: consecuencias de un traslado sin la debida orientación",
+        "url": "https://www.valoraanalitik.com/colpensiones-y-fondos-privados-que-pasa-si-se-cambio-de-regimen-sin-recibir-asesoria-adecuada/",
+        "resumen": "El traslado entre Colpensiones y fondos privados exige asesoría clara. Si no la recibió, podría tener opciones para reclamar, según su situación pensional.",
+        "autor": "",
+        "subseccion": "Reforma pensional",
+        "publicacion": "",
+        "titulo_fuente": "Colpensiones y fondos privados: qué pasa si se cambió de régimen sin recibir asesoría adecuada",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Culminada excavación del túnel Seminario 2: avance de la doble calzada Medellín-Rionegro",
+        "url": "https://www.valoraanalitik.com/lista-excavacion-tunel-seminario-2-megaproyecto-de-doble-calzada-entre-medellin-y-rionegro/",
+        "resumen": "Este viernes, la concesionaria concretará el ‘cale’ de esta infraestructura, es decir, la unión de los dos frentes de obra.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Lista excavación del túnel Seminario 2: así va el megaproyecto de doble calzada entre Medellín y Rionegro",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "De qué manera Toyota fusiona inteligencia artificial y recurso humano en su planta argentina",
+        "url": "https://www.valoraanalitik.com/asi-combina-toyota-la-inteligencia-artificial-y-el-talento-humano-en-su-planta-de-argentina/",
+        "resumen": "Toyota apuesta por la automatización, la inteligencia artificial y una inversión de US$1.300 millones para ampliar su capacidad de producción en Argentina.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Así combina Toyota la inteligencia artificial y el talento humano en su planta de Argentina",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Detalles de la aprobada reforma tributaria de De la Espriella y pasos faltantes para su vigencia",
+        "url": "https://www.valoraanalitik.com/asi-quedo-aprobada-la-reforma-tributaria-de-de-la-espriella-que-falta-para-que-entre-en-vigor/",
+        "resumen": "La discusión se concentra en la Cámara de Representantes, cuya plenaria retomará el debate este viernes a las 9:00 am.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Así quedó aprobada la reforma tributaria de De la Espriella: ¿qué falta para que entre en vigor?",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Dólar en Colombia abre al alza a la espera de la tributaria y tasa del BanRep",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-pendiente-de-tributaria-y-decision-de-tasas-del-banrep/",
+        "resumen": "Esto es lo que mueve al dólar en Colombia al arranque de la jornada.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia arranca al alza pendiente de tributaria y decisión de tasas del BanRep",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
       {
         "titulo": "Senado avala modificaciones fiscales corporativas: recargo de renta variará según el avance del PIB",
         "url": "https://www.valoraanalitik.com/senado-aprueba-cambios-tributarios-para-empresas-sobretasa-de-renta-dependera-del-crecimiento-del-pib/",
@@ -503,109 +603,69 @@
         "publicacion": "",
         "titulo_fuente": "Los sectores más afectados por el nuevo recorte del Gobierno De la Espriella de $3,25 billones",
         "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "BVC amplía alternativas financieras con la llegada de dos ETF de robótica y centros de datos",
-        "url": "https://www.valoraanalitik.com/bolsa-de-colombia-sigue-sumando-opciones/",
-        "resumen": "Los dos nuevos fondos bursátiles son creados por la firma VanEck, que ya tiene dos ETF listados en el Mercado Global Colombiano.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Bolsa de Colombia sigue sumando opciones de inversión: Llegan dos ETF enfocados en robótica y centros de datos",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Abren megaobra de salud en Medellín con la nueva clínica de alta complejidad del occidente",
-        "url": "https://www.valoraanalitik.com/inauguran-megaproyecto-medico-en-medellin-asi-es-la-nueva-clinica-de-alta-complejidad-al-occidente-de-la-ciudad/",
-        "resumen": "El nuevo megaproyecto reúne urgencias 24 horas, quirófanos especializados, consultorios y locales comerciales en un complejo que espera generar 1.000 empleos.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Inauguran megaproyecto médico en Medellín: así es la nueva clínica de alta complejidad al occidente de la ciudad",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "CCI exige asegurar el dragado continuo en el Puerto de Barranquilla ante objeciones al proceso",
-        "url": "https://www.valoraanalitik.com/cci-pide-garantizar-continuidad-del-dragado-en-el-puerto-de-barranquilla-tras-reparos-a-licitacion/",
-        "resumen": "Cormagdalena defendió la transparencia del proceso contractual y aseguró haber dado respuesta a los requerimientos presentados por ambos entes de control.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "CCI pide garantizar continuidad del dragado en el Puerto de Barranquilla tras reparos a licitación",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "El peligro inadvertido por muchos al apostar por dólares desde Colombia",
-        "url": "https://www.valoraanalitik.com/invertir-en-dolares-desde-colombia-el-riesgo-que-muchos-podrian-estar-pasando-por-alto/",
-        "resumen": "Invertir en dólares puede proteger parte del patrimonio, pero hay un factor que puede reducir el dinero y cambiar el resultado de la inversión.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Invertir en dólares desde Colombia: el riesgo que muchos podrían estar pasando por alto",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Bia pasa de comercializadora eléctrica a holding en el mercado colombiano",
-        "url": "https://www.valoraanalitik.com/bia-holding-sector-electrico-colombiano/",
-        "resumen": "El recién creado conglomerado tendrá tres líneas de negocio y apunta a duplicar su negocio retail, que ya tiene 4.200 usuarios.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Bia evoluciona de comercializadora de energía a holding en el sector eléctrico colombiano",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Salario mínimo 2027: así quedan los pagos por horas extras, noches, recargos y festivos",
-        "url": "https://www.valoraanalitik.com/salario-minimo-2027-asi-quedan-los-pagos-por-horas-extras-noches-recargos-y-festivos/",
-        "resumen": "El salario mínimo de 2027 también cambia el valor de las horas extras y los recargos. Estas son las cuentas para saber cuánto deben pagarle.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo 2027: así quedan los pagos por horas extras, noches, recargos y festivos",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Confirmado: estos serán los montos de los subsidios de vivienda que tendrá Colombia en 2027",
-        "url": "https://www.valoraanalitik.com/confirmado-estos-seran-los-montos-de-los-subsidios-de-vivienda-que-tendra-colombia-en-2027/",
-        "resumen": "El nuevo valor también tendrá efectos sobre los subsidios de vivienda que el Gobierno Nacional proyecta reactivar desde 2027.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Confirmado: estos serán los montos de los subsidios de vivienda que tendrá Colombia en 2027",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Trabajadores independientes pueden afiliarse a una caja de compensación por menos de $400 diarios",
-        "url": "https://www.valoraanalitik.com/trabajadores-independientes-pueden-afiliarse-a-una-caja-de-compensacion-por-menos-de-400-diarios/",
-        "resumen": "Una caja de compensación también ofrece beneficios a quienes trabajan por cuenta propia, pero acceder a ellas implica asumir un aporte mensual.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Trabajadores independientes pueden afiliarse a una caja de compensación por menos de $400 diarios",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Toyota anuncia inversión de US$1.300 millones para su nueva planta Zárate 2 en Argentina",
-        "url": "https://www.valoraanalitik.com/toyota-anuncia-inversion-de-us1-300-millones-para-su-nueva-planta-zarate-2-en-argentina/",
-        "resumen": "Toyota construirá una nueva fábrica en Argentina, donde producirá la Tacoma híbrida y fortalecerá su operación en América Latina.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Toyota anuncia inversión de US$1.300 millones para su nueva planta Zárate 2 en Argentina",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Carolina Nieto será la nueva vicepresidenta de Reputación y Comunicaciones de Bancolombia",
-        "url": "https://www.valoraanalitik.com/carolina-nieto-sera-la-nueva-vicepresidenta-de-reputacion-y-comunicaciones-de-bancolombia/",
-        "resumen": "Durante su carrera ha asesorado a presidentes, juntas directivas y equipos de alta dirección de empresas nacionales y multinacionales.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Carolina Nieto será la nueva vicepresidenta de Reputación y Comunicaciones de Bancolombia",
-        "capturado": "2026-12-16T11:56:12-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Impacto en cotizaciones de salud para independientes según la reforma tributaria y quiénes desembolsarán más",
+        "url": "https://www.valoraanalitik.com/asi-quedarian-los-aportes-a-salud-de-independientes-con-la-reforma-tributaria-quienes-pagarian-mas/",
+        "resumen": "La reforma tributaria definió los compromisos que tendrán los trabajadores independientes en Colombia.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Así quedarían los aportes a salud de independientes con la reforma tributaria: ¿quiénes pagarían más?",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Grupo Aval amplía su cobertura con más de 97.000 corresponsales en cerca del 93 % de municipios nacionales",
+        "url": "https://www.valoraanalitik.com/grupo-aval-fortalece-su-red-de-corresponsales/",
+        "resumen": "Más de 13.000 tenderos aliados y redes como Tiendas D1, Efecty, SuperGIROS, Puntored y Grupo Éxito hacen parte de este ecosistema.",
+        "autor": "",
+        "subseccion": "Grupo aval",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Aval fortalece su red de más de 97.000 corresponsales en cerca del 93 % de los municipios del país",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Expansión de Wingo en 2026 mediante un aumento de trayectos desde las regiones y reducción de escalas",
+        "url": "https://www.valoraanalitik.com/mas-rutas-crecimiento-wingo-2026/",
+        "resumen": "Wingo inauguró tres rutas nacionales y siete internacionales. Siete de las 10 nuevas conexiones permiten viajar desde las regiones sin pasar por Bogotá.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Más rutas desde las regiones y menos escalas: así creció Wingo en 2026",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Culmina la excavación del túnel Seminario 2 en el megaproyecto vial de doble calzada Medellín-Rionegro",
+        "url": "https://www.valoraanalitik.com/lista-excavacion-tunel-seminario-2-megaproyecto-de-doble-calzada-entre-medellin-y-rionegro/",
+        "resumen": "Este viernes, la concesionaria concretará el ‘cale’ de esta infraestructura, es decir, la unión de los dos frentes de obra.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Lista excavación del túnel Seminario 2: así va el megaproyecto de doble calzada entre Medellín y Rionegro",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Estrategia de Toyota en su planta argentina al integrar inteligencia artificial con capital humano",
+        "url": "https://www.valoraanalitik.com/asi-combina-toyota-la-inteligencia-artificial-y-el-talento-humano-en-su-planta-de-argentina/",
+        "resumen": "Toyota apuesta por la automatización, la inteligencia artificial y una inversión de US$1.300 millones para ampliar su capacidad de producción en Argentina.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Así combina Toyota la inteligencia artificial y el talento humano en su planta de Argentina",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
+      {
+        "titulo": "Puntos Colombia transforma información de compras en opciones de expansión empresarial",
+        "url": "https://www.valoraanalitik.com/puntos-colombia-convierte-los-datos-de-consumo-en-oportunidades-de-crecimiento-para-las-marcas/",
+        "resumen": "El desafío no consiste únicamente en alcanzar a más personas, sino en comprender sus intereses.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Puntos Colombia convierte los datos de consumo en oportunidades de crecimiento para las marcas",
+        "capturado": "2026-12-18T13:18:21-05:00"
+      },
       {
         "titulo": "Senado avala modificaciones fiscales corporativas: sobretasa de renta estará sujeta al incremento del PIB",
         "url": "https://www.valoraanalitik.com/senado-aprueba-cambios-tributarios-para-empresas-sobretasa-de-renta-dependera-del-crecimiento-del-pib/",
@@ -1145,66 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "De la Espriella derogará reforma al servicio de aseo decretada por Petro este año: los cambios que se reversarán",
         "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Estrategia para transformar los incentivos laborales de los trabajadores en ahorro y eficiencia tributaria",
-        "url": "https://www.valoraanalitik.com/como-convertir-los-incentivos-laborales-para-los-empleados-en-una-estrategia-de-ahorro/",
-        "resumen": "El cierre fiscal abre una oportunidad para que las empresas integren la planeación tributaria con estrategias de ahorro, inversión y retención del talento.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "¿Cómo convertir los incentivos laborales para los empleados en una estrategia de ahorro y eficiencia tributaria?",
-        "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Augusto Beltrán asume la presidencia de Fedegán enfocándose en productividad y ventas externas",
-        "url": "https://www.valoraanalitik.com/augusto-beltran-nuevo-presidente-de-fedegan-pone-foco-en-la-productividad-y-exportaciones/",
-        "resumen": "Beltrán asumirá la representación de los productores ganaderos y la interlocución institucional del gremio.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Augusto Beltrán, nuevo presidente de Fedegán, pone foco en la productividad y exportaciones",
-        "capturado": "2026-12-14T09:45:54-05:00"
-      },
-      {
-        "titulo": "Directora de la ANDI alerta peligros si el salario mínimo 2027 sube más que la inflación y productividad",
-        "url": "https://www.valoraanalitik.com/salario-minimo-2027-presidenta-de-la-andi-advierte-sobre-riesgos-de-un-aumento-por-encima-de-la-inflacion-y-la-productividad/",
-        "resumen": "Manifestó su preocupación por otras medidas que podrían incrementar los costos laborales de las empresas.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo 2027: presidenta de la ANDI advierte sobre riesgos de un aumento por encima de la inflación y la productividad",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Compras a crédito en menos de un minuto mediante alianza del Éxito con la fintech SUMAS y su operación",
-        "url": "https://www.valoraanalitik.com/alianza-exito-fintech-sumas-financia-compra/",
-        "resumen": "La nueva modalidad reduce el tiempo promedio del pago a crédito de 3,5 minutos a menos de uno y permite elegir el plazo de financiación en la caja.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Alianza entre Éxito y la fintech SUMAS permite financiar compras en menos de un minuto; así funciona",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Mattelsa planea internacionalizar su marca de ropa en 2028 y reinvierte todas sus ganancias en la firma",
-        "url": "https://www.valoraanalitik.com/entrevista-mattelsa-apunta-a-expandir-negocio-de-ropa-al-extranjero-en-2028-reinvierte-100-de-utilidades-en-empresa-e-iniciativas-sociales/",
-        "resumen": "Bajo la filosofía de capitalismo regenerativo, Mattelsa reinvierte sus utilidades con una apuesta por la sostenibilidad financiera de sus proyectos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Entrevista | Mattelsa apunta a expandir negocio de ropa al extranjero en 2028; reinvierte 100 % de utilidades en empresa e iniciativas sociales",
-        "capturado": "2026-12-13T19:04:01-05:00"
-      },
-      {
-        "titulo": "Condecoran al CEO de BeatHub por su contribución cultural y regional impulsada con DAVIarena",
-        "url": "https://www.valoraanalitik.com/ceo-de-beathub-recibe-reconocimiento-por-aporte-a-la-cultura-y-al-desarrollo-de-la-region-con-daviarena/",
-        "resumen": "DAVIarena contó con una inversión privada de $320.000 millones y tiene capacidad para recibir cerca de 17.900 espectadores.",
-        "autor": "",
-        "subseccion": "Especiales",
-        "publicacion": "",
-        "titulo_fuente": "CEO de BeatHub recibe reconocimiento por aporte a la cultura y al desarrollo de la región con DAVIarena",
-        "capturado": "2026-12-13T19:04:01-05:00"
       }
     ]
   }
