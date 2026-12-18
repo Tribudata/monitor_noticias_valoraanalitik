@@ -1,9 +1,99 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-17T16:00:21-05:00",
-  "nuevos_en_esta_corrida": 9,
+  "actualizado": "2026-12-17T19:55:38-05:00",
+  "nuevos_en_esta_corrida": 11,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "BBVA saca tarjeta de crédito respaldada por cuenta de ahorros que produce rentabilidad",
+        "url": "https://www.valoraanalitik.com/bbva-tarjeta-credito-respaldada-ahorros/",
+        "resumen": "El producto funciona con una cuenta de respaldo que exige un depósito inicial desde $100.000 y permite ampliar el cupo con más aportes.",
+        "autor": "",
+        "subseccion": "Bancarias",
+        "publicacion": "",
+        "titulo_fuente": "BBVA lanza tarjeta de crédito respaldada por cuenta de ahorros que genera rentabilidad",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
+      {
+        "titulo": "El calor persistirá en Colombia según el pronóstico para los siguientes meses",
+        "url": "https://www.valoraanalitik.com/el-calor-no-terminara-pronto-en-colombia-esto-dice-el-pronostico-para-los-proximos-meses/",
+        "resumen": "El fenómeno de El Niño mantiene en alerta a las autoridades. Hay regiones que tendrán menos lluvias y temperaturas más altas al comenzar 2027.",
+        "autor": "",
+        "subseccion": "Cambio climatico",
+        "publicacion": "",
+        "titulo_fuente": "El calor no terminará pronto en Colombia: esto dice el pronóstico para los próximos meses",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
+      {
+        "titulo": "Utilidades de los bancos a octubre de 2026 alcanzaron $14,16 billones y subieron 29,5 %; así quedó el ranking",
+        "url": "https://www.valoraanalitik.com/ganancias-bancos-octubre-2026-ranking/",
+        "resumen": "Sin embargo, cuatro de las 30 entidades bancarias que operan en Colombia registraron pérdidas entre enero y octubre de 2026.",
+        "autor": "",
+        "subseccion": "Bancarias",
+        "publicacion": "",
+        "titulo_fuente": "Ganancias de los bancos a octubre de 2026 llegaron a $14,16 billones y crecieron 29,5 %; así quedó el ranking",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
+      {
+        "titulo": "Los tributos que le aportaron $8 billones a Colombia y tendrían fin",
+        "url": "https://www.valoraanalitik.com/los-impuestos-que-le-dejaron-8-billones-a-colombia-y-podrian-desaparecer/",
+        "resumen": "Los impuestos saludables ya recaudaron $8,17 billones, pero una iniciativa busca eliminarlos. Su futuro también se juega en la Ley de Rescate Económico.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Los impuestos que le dejaron $8 billones a Colombia y podrían desaparecer",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
+      {
+        "titulo": "Gobierno informa inversiones en agua potable, vías y vivienda para Antioquia: estos son los proyectos",
+        "url": "https://www.valoraanalitik.com/gobierno-anuncia-inversiones-en-agua-potable-vias-y-vivienda-para-antioquia-estos-son-los-proyectos/",
+        "resumen": "De la Espriella anunció que El Sable, el acueducto del Eje Bananero, tiene sus recursos asegurados gracias a las rentas de Hidroituango y del IDEA.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno anuncia inversiones en agua potable, vías y vivienda para Antioquia: estos son los proyectos",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
+      {
+        "titulo": "Las ganancias del sistema financiero para sus usuarios bajaron 35 % de enero a octubre y sumaron $67 billones",
+        "url": "https://www.valoraanalitik.com/rendimientos-sistema-financiero-clientes-octubre/",
+        "resumen": "A octubre de 2025, se reportaron utilidades de recursos de terceros por $104,52 billones. Fondos de pensiones, los que más rendimientos logran.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Rendimientos del sistema financiero a sus clientes cayeron 35 % entre enero y octubre; llegaron a $67 billones",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
+      {
+        "titulo": "Alerta: Moody’s bajó la perspectiva de Colombia a negativa y conservó la nota en grado de inversión",
+        "url": "https://www.valoraanalitik.com/atencion-moodys-rebajo-la-perspectiva-de-colombia-a-negativa-pero-mantuvo-la-calificacion-en-grado-de-inversion/",
+        "resumen": "Advierte que el ajuste fiscal del Gobierno De La Espriella podría quedarse corto para frenar el ritmo de endeudamiento.",
+        "autor": "",
+        "subseccion": "Monedas",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Moody’s rebajó la perspectiva de Colombia a negativa, pero mantuvo la calificación en grado de inversión",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
+      {
+        "titulo": "Gremios critican tratado comercial con EE. UU. y alertan peligros para leche, pollo y arroz",
+        "url": "https://www.valoraanalitik.com/gremios-cuestionan-acuerdo-comercial-con-estados-unidos-y-advierten-riesgos-para-arroz-pollo-y-lacteos/",
+        "resumen": "El ART coexistirá con el Tratado de Libre Comercio (TLC) entre Colombia y Estados Unidos, vigente desde el 15 de mayo de 2012.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Gremios cuestionan acuerdo comercial con Estados Unidos y advierten riesgos para arroz, pollo y lácteos",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
+      {
+        "titulo": "Centro oncológico expande sus servicios en el país con nueva infraestructura y terapias avanzadas",
+        "url": "https://www.valoraanalitik.com/instituto-oncologico-amplia-su-operacion-en-colombia-con-nueva-sede-y-tratamientos-especializados/",
+        "resumen": "La nueva sede ofrecerá 12 servicios especializados y tratamientos contra el cáncer. Conozca qué atención estará disponible y cómo funcionará.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Instituto oncológico amplía su operación en Colombia con nueva sede y tratamientos especializados",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
       {
         "titulo": "Gustavo Turquia asume la gerencia general de Visa en Colombia para fomentar los pagos digitales",
         "url": "https://www.valoraanalitik.com/gustavo-turquia-nuevo-gerente-visa-colombia/",
@@ -513,99 +603,29 @@
         "publicacion": "",
         "titulo_fuente": "En vivo | Reforma tributaria se conciliará en sesiones extraordinarias; votación en plenarias continuará mañana",
         "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "En diciembre Davivienda planea repartir entre accionistas 708.336 millones de pesos en dividendos",
-        "url": "https://www.valoraanalitik.com/davivienda-propone-distribuir-a-sus-accionistas-708-336-millones-en-dividendos-en-diciembre/",
-        "resumen": "La propuesta será sometida a votación el próximo 21 de diciembre, en el marco de la Asamblea General Extraordinaria de Accionistas.",
-        "autor": "",
-        "subseccion": "Bancarias",
-        "publicacion": "",
-        "titulo_fuente": "Davivienda propone distribuir a sus accionistas $708.336 millones en dividendos en diciembre",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Por llamar sin permiso a usuarios ajenos, la SIC sancionó a Claro con 2.809 millones de pesos",
-        "url": "https://www.valoraanalitik.com/sic-multa-a-claro-con-2-809-millones-por-contactar-a-usuarios-de-otros-operadores-sin-autorizacion/",
-        "resumen": "La Autoridad de Protección de Datos Personales estableció que Claro utilizaba procesos de depuración de la base de datos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "SIC multa a Claro con $2.809 millones por contactar a usuarios de otros operadores sin autorización",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Promigas nombró como nueva vicepresidenta financiera a María Catalina Escobar, ex Ecopetrol",
-        "url": "https://www.valoraanalitik.com/maria-catalina-escobar-ex-ecopetrol-es-la-nueva-vicepresidenta-financiera-de-promigas/",
-        "resumen": "Reemplazará a Aquiles Mercado, quien dejará el cargo para disfrutar de su jubilación, tras 40 años en la compañía.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "María Catalina Escobar, ex Ecopetrol, es la nueva vicepresidenta financiera de Promigas",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Nueva EPS destinó 1,81 billones de pesos para cancelar deudas a más de 1.600 clínicas y hospitales",
-        "url": "https://www.valoraanalitik.com/nueva-eps-postulo-181-billones-para-pagar-a-mas-de-1-600-hospitales-y-clinicas-en-colombia/",
-        "resumen": "Nueva EPS señala que los $1,81 billones ya fueron destinados y reportados, aunque la ejecución de los giros depende de la Adres.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Nueva EPS postuló $1,81 billones para pagar a más de 1.600 hospitales y clínicas en Colombia",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Consejo de Estado determinó el plazo límite para el cobro de deudas antiguas",
-        "url": "https://www.valoraanalitik.com/le-cobran-una-deuda-de-hace-anos-consejo-de-estado-aclaro-hasta-cuando-pueden-hacerlo/",
-        "resumen": "El Consejo de Estado fijó un límite para los cobros coactivos. Conozca cuándo una obligación o deuda puede prescribir y qué revisar si le exigen pagar.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "¿Le cobran una deuda de hace años? Consejo de Estado aclaró hasta cuándo pueden hacerlo",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Expertos analizan los aspectos positivos y negativos del salario mínimo 2027",
-        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-lo-bueno-y-lo-malo-del-nuevo-incremento/",
-        "resumen": "El salario mínimo de 2027 tendrá efectos en el bolsillo de trabajadores y empresas. Expertos advierten qué podría pasar con el empleo, precios y el ahorro.",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo de 2027: lo bueno y lo malo del nuevo incremento, según expertos",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "El auxilio de transporte 2027 cubriría el alza proyectada del pasaje de TransMilenio",
-        "url": "https://www.valoraanalitik.com/auxilio-de-transporte-de-2027-alcanza-para-pagar-el-incremento-que-tendria-el-pasaje-de-transmilenio/",
-        "resumen": "El auxilio de transporte subió a $294.254, pero TransMilenio estudia un incremento de pasaje importante. Esta es la cuenta para quienes viajan a diario.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Auxilio de transporte de 2027: ¿alcanza para pagar el incremento que tendría el pasaje de TransMilenio?",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Proyecto de ley presentado al Congreso por Bogotá para agilizar juicios por hurto",
-        "url": "https://www.valoraanalitik.com/bogota-lleva-al-congreso-proyecto-de-ley-para-acelerar-juicios-por-hurto-y-otros-delitos-de-alto-impacto/",
-        "resumen": "La iniciativa de Carlos Fernando Galán propone reducir los tiempos de los procesos penales y facilitar el acceso a cámaras de seguridad.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Bogotá lleva al Congreso proyecto de ley para acelerar juicios por hurto y otros delitos de alto impacto",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "El incremento del salario mínimo encarecerá estas sanciones en Colombia para 2027",
-        "url": "https://www.valoraanalitik.com/estas-multas-en-colombia-van-a-ser-mas-caras-en-2027-con-el-nuevo-salario-minimo/",
-        "resumen": "El salario mínimo de 2027 subirá 10,1 % y cambiará el valor de decensas de multas. Conozca cuánto costarán y qué comportamientos las generan.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Estas multas en Colombia van a ser más caras en 2027 con el nuevo salario mínimo",
-        "capturado": "2026-12-16T00:46:43-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Gremios dudan del tratado comercial con Estados Unidos y alertan peligros para leche, pollo y arroz",
+        "url": "https://www.valoraanalitik.com/gremios-cuestionan-acuerdo-comercial-con-estados-unidos-y-advierten-riesgos-para-arroz-pollo-y-lacteos/",
+        "resumen": "El ART coexistirá con el Tratado de Libre Comercio (TLC) entre Colombia y Estados Unidos, vigente desde el 15 de mayo de 2012.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Gremios cuestionan acuerdo comercial con Estados Unidos y advierten riesgos para arroz, pollo y lácteos",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
+      {
+        "titulo": "Centro oncológico expande su presencia en Colombia mediante una nueva sede y atención especializada",
+        "url": "https://www.valoraanalitik.com/instituto-oncologico-amplia-su-operacion-en-colombia-con-nueva-sede-y-tratamientos-especializados/",
+        "resumen": "La nueva sede ofrecerá 12 servicios especializados y tratamientos contra el cáncer. Conozca qué atención estará disponible y cómo funcionará.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Instituto oncológico amplía su operación en Colombia con nueva sede y tratamientos especializados",
+        "capturado": "2026-12-17T19:55:38-05:00"
+      },
       {
         "titulo": "En directo | Congreso retoma discusión de reforma tributaria: Senado avala votación de cerca de 50 artículos juntos y Cámara avanza en debate",
         "url": "https://www.valoraanalitik.com/congreso-retoma-debate-reforma-tributaria-senado-alista-votacion-camara-arranca-discusion/",
@@ -1184,26 +1204,6 @@
         "subseccion": "",
         "publicacion": "",
         "titulo_fuente": "Toyota presenta la nueva Hilux en Argentina: novedades y funcionalidades",
-        "capturado": "2026-12-13T03:28:07-05:00"
-      },
-      {
-        "titulo": "Alpina trasladará su iniciativa de Navidad hacia Sopó y cuatro zonas colombianas",
-        "url": "https://www.valoraanalitik.com/alpina-llevara-su-campana-navidena-a-sopo-y-cuatro-regiones-de-colombia/",
-        "resumen": "Alpina apuesta por los reencuentros con una villa navideña y jornadas de voluntariado.",
-        "autor": "",
-        "subseccion": "Estilo de vida",
-        "publicacion": "",
-        "titulo_fuente": "Alpina llevará su campaña navideña a Sopó y cuatro regiones de Colombia",
-        "capturado": "2026-12-13T03:28:07-05:00"
-      },
-      {
-        "titulo": "Descanso colectivo laboral en Colombia: autorizaciones y prohibiciones legales actuales",
-        "url": "https://www.valoraanalitik.com/vacaciones-colectivas-en-colombia-lo-que-su-empresa-puede-hacer-y-lo-que-no-permite-la-ley/",
-        "resumen": "Las vacaciones colectivas de diciembre tienen reglas sobre avisos, pagos y descansos anticipados. Esto deben saber trabajadores y empresas.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Vacaciones colectivas en Colombia: lo que su empresa puede hacer y lo que no permite la ley",
         "capturado": "2026-12-13T03:28:07-05:00"
       }
     ]
