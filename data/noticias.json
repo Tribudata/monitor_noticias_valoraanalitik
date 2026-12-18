@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-17T19:55:38-05:00",
-  "nuevos_en_esta_corrida": 11,
+  "actualizado": "2026-12-18T01:23:56-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Títulos de Moderna y Merck ascienden por progreso de inmunización propia frente al tumor de vejiga",
+        "url": "https://www.valoraanalitik.com/acciones-de-moderna-y-merck-suben-tras-avances-de-vacuna-personalizada-contra-el-cancer-de-vejiga/",
+        "resumen": "Un análisis preliminar mostró señales de que el tratamiento experimental combinado con Keytruda podría retrasar la recurrencia de esta enfermedad.",
+        "autor": "",
+        "subseccion": "Financieras internacionales",
+        "publicacion": "",
+        "titulo_fuente": "Acciones de Moderna y Merck suben tras avances de vacuna personalizada contra el cáncer de vejiga",
+        "capturado": "2026-12-18T01:23:56-05:00"
+      },
+      {
+        "titulo": "Acciones & Valores advierte sobre canales falsos en Telegram que imitan su firma en diciembre",
+        "url": "https://www.valoraanalitik.com/acciones-valores-alerta-por-grupos-falsos/",
+        "resumen": "La comisionista recomienda verificar cuentas receptoras, desconfiar de ganancias extraordinarias y no realizar pagos para retirar supuestos rendimientos.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Acciones & Valores alerta por grupos falsos en Telegram que suplantan su marca en Navidad",
+        "capturado": "2026-12-18T01:23:56-05:00"
+      },
       {
         "titulo": "BBVA saca tarjeta de crédito respaldada por cuenta de ahorros que produce rentabilidad",
         "url": "https://www.valoraanalitik.com/bbva-tarjeta-credito-respaldada-ahorros/",
@@ -583,26 +603,6 @@
         "publicacion": "",
         "titulo_fuente": "Gobierno De la Espriella citó a sesiones extraordinarias del Congreso por reforma tributaria",
         "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Proyección de los votos del Emisor para la reunión final sobre tipos de interés",
-        "url": "https://www.valoraanalitik.com/asi-votaria-la-junta-del-banco-de-la-republica-en-la-ultima-decision-de-tasas-de-interes/",
-        "resumen": "Para el próximo año el mercado espera que las tasas de interés en Colombia vuelvan a ver recortes.",
-        "autor": "",
-        "subseccion": "Banco de la republica",
-        "publicacion": "",
-        "titulo_fuente": "Así votaría la Junta del Banco de la República en la última decisión de tasas de interés",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria irá a extraordinarias para su conciliación y las plenarias votarán mañana",
-        "url": "https://www.valoraanalitik.com/en-vivo-arranca-discusion-de-la-reforma-tributaria-en-las-plenarias-de-senado-y-camara-de-forma-simultanea/",
-        "resumen": "La plenaria de la Cámara negó tres proposiciones de archivo y votará mañana la proposición mayoritaria. Senado no ha empezado votaciones.",
-        "autor": "",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "",
-        "titulo_fuente": "En vivo | Reforma tributaria se conciliará en sesiones extraordinarias; votación en plenarias continuará mañana",
-        "capturado": "2026-12-16T00:46:43-05:00"
       }
     ],
     "Empresariales": [
