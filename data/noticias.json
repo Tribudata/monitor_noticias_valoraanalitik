@@ -1,9 +1,49 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-19T08:57:30-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-19T13:14:31-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Auditoría forense examina supuestas fallas en la costosa adquisición de Brava Energy por parte de Ecopetrol",
+        "url": "https://www.valoraanalitik.com/auditoria-forense-investiga-presuntas-inconsistencias-en-la-millonaria-compra-de-brava-energy-por-ecopetrol/",
+        "resumen": "La investigación interna lleva al menos dos meses en desarrollo y se enfoca en verificar la precisión de los datos técnicos y financieros entregados.",
+        "autor": "",
+        "subseccion": "Acciones ecopetrol",
+        "publicacion": "",
+        "titulo_fuente": "Auditoría forense investiga presuntas inconsistencias en la millonaria compra de Brava Energy por Ecopetrol",
+        "capturado": "2026-12-19T13:14:31-05:00"
+      },
+      {
+        "titulo": "El tiempo que toma a una fintech alcanzar US$100 millones en ingresos: el caso de Nubank, Revolut y Pomelo",
+        "url": "https://www.valoraanalitik.com/fintech-us100-millones-nubank-revout-pomelo/",
+        "resumen": "Estas fintech, con presencia relevante en Colombia, tomaron menos de cinco años en lograr una base de ingresos anual recurrente.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "¿Cuánto tiempo tarda una fintech en lograr US$100 millones en ingresos? Así le fue a Nubank, Revout y Pomelo",
+        "capturado": "2026-12-19T13:14:31-05:00"
+      },
+      {
+        "titulo": "DHL apunta a Colombia: prevé triplicar el ritmo de la economía y expone tendencias de comercio exterior",
+        "url": "https://www.valoraanalitik.com/dhl-apuesta-por-colombia-proyecta-crecer-hasta-tres-veces-mas-que-la-economia-y-revela-las-nuevas-tendencias-del-comercio-exterior/",
+        "resumen": "Erik Meade, CEO de DHL Global Forwarding para Latinoamérica, y Alejandro Bachs, Country Manager para Colombia, explicaron las apuestas para 2027.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "DHL apuesta por Colombia: proyecta crecer hasta tres veces más que la economía y revela las nuevas tendencias del comercio exterior",
+        "capturado": "2026-12-19T13:14:31-05:00"
+      },
+      {
+        "titulo": "United Airlines expande su presencia en Colombia con Cartagena y expone su estrategia de crecimiento a 2027",
+        "url": "https://www.valoraanalitik.com/united-airlines-amplia-su-operacion-en-colombia-con-cartagena-y-revela-sus-planes-de-expansion-para-2027/",
+        "resumen": "Francisco Trujillo, Colombia country sales manager de United Airlines, explicó las perspectivas de la nueva operación.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "United Airlines amplía su operación en Colombia con Cartagena y revela sus planes de expansión para 2027",
+        "capturado": "2026-12-19T13:14:31-05:00"
+      },
       {
         "titulo": "Caminos alternativos por bloqueo total en la Autopista Norte debido a volcamiento de camión con gas",
         "url": "https://www.valoraanalitik.com/vias-cierre-autopista-norte-camion-gas/",
@@ -563,49 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Inflación en Colombia subiría más por aumento mayor al esperado del salario mínimo del 2027",
         "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "El próximo año los tipos de interés en Colombia descenderían hasta el 11 por ciento",
-        "url": "https://www.valoraanalitik.com/tasas-de-interes-en-colombia-podrian-bajar-hasta-el-11-el-proximo-ano/",
-        "resumen": "El gerente del Banco de la República, Leonardo Villar, dijo que el movimiento de las tasas de interés en Colombia va a depender de lo que pase con la inflación",
-        "autor": "",
-        "subseccion": "Tasas de interes en colombia",
-        "publicacion": "",
-        "titulo_fuente": "Tasas de interés en Colombia podrían bajar hasta el 11 % el próximo año",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Los acuerdos adquiridos por Colombia con Estados Unidos para disminuir aranceles a sus ventas externas",
-        "url": "https://www.valoraanalitik.com/estos-son-los-compromisos-que-asumio-colombia-con-estados-unidos-para-reducir-aranceles-a-sus-exportaciones/",
-        "resumen": "Colombia cederá en barreras agrícolas, comercio digital y normas laborales para lograr acuerdo con EE. UU.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Estos son los compromisos que asumió Colombia con Estados Unidos para reducir aranceles a sus exportaciones",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Plan de acción de Ecopetrol para 2027: destinará hasta 25 billones de pesos y reactivará la exploración",
-        "url": "https://www.valoraanalitik.com/ecopetrol-traza-su-hoja-de-ruta-para-2027-invertira-hasta-25-billones-y-retomara-fuerza-en-exploracion/",
-        "resumen": "Al negocio de exploración y producción, Ecopetrol destinará cerca de US$4.000 millones.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Ecopetrol traza su hoja de ruta para 2027: invertirá hasta $25 billones y retomará fuerza en exploración",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Cerro Matoso opera a media marcha por escasez de gas y el país pierde cerca de $230.000 millones",
-        "url": "https://www.valoraanalitik.com/falta-de-gas-tiene-a-cerro-matoso-operando-al-50-perdidas-para-colombia-ya-rondan-los-230-000-millones/",
-        "resumen": "La falta de suministro de gas mantiene en riesgo la operación de Cerro Matoso y más de 2.000 empleos.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Falta de gas tiene a Cerro Matoso operando al 50%: pérdidas para Colombia ya rondan los $230.000 millones",
-        "capturado": "2026-12-17T11:51:39-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "DHL proyecta triplicar el crecimiento de la economía en Colombia y expone tendencias del comercio exterior",
+        "url": "https://www.valoraanalitik.com/dhl-apuesta-por-colombia-proyecta-crecer-hasta-tres-veces-mas-que-la-economia-y-revela-las-nuevas-tendencias-del-comercio-exterior/",
+        "resumen": "Erik Meade, CEO de DHL Global Forwarding para Latinoamérica, y Alejandro Bachs, Country Manager para Colombia, explicaron las apuestas para 2027.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "DHL apuesta por Colombia: proyecta crecer hasta tres veces más que la economía y revela las nuevas tendencias del comercio exterior",
+        "capturado": "2026-12-19T13:14:31-05:00"
+      },
+      {
+        "titulo": "Promueven programas en Colombia para la sostenibilidad de emprendedores y la limpieza de plásticos",
+        "url": "https://www.valoraanalitik.com/colgas-y-the-ocean-cleanup-impulsan-la-sostenibilidad-en-colombia/",
+        "resumen": "Colgas apoya a 250 negocios de comida con energía limpia, mientras The Ocean Cleanup llega al Caribe para frenar la llegada de plásticos al mar.",
+        "autor": "",
+        "subseccion": "Sostenibilidad",
+        "publicacion": "",
+        "titulo_fuente": "Impulsan en Colombia iniciativas para hacer más sostenibles a los emprendedores y limpiar de plásticos ríos y mares",
+        "capturado": "2026-12-19T13:14:31-05:00"
+      },
+      {
+        "titulo": "United Airlines incrementa sus vuelos en Colombia hacia Cartagena y anuncia su expansión al 2027",
+        "url": "https://www.valoraanalitik.com/united-airlines-amplia-su-operacion-en-colombia-con-cartagena-y-revela-sus-planes-de-expansion-para-2027/",
+        "resumen": "Francisco Trujillo, Colombia country sales manager de United Airlines, explicó las perspectivas de la nueva operación.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "United Airlines amplía su operación en Colombia con Cartagena y revela sus planes de expansión para 2027",
+        "capturado": "2026-12-19T13:14:31-05:00"
+      },
       {
         "titulo": "Fabricato progresa en su proceso de reestructuración y alista la presentación de su pacto a acreedores",
         "url": "https://www.valoraanalitik.com/fabricato-reorganizacion-acuerdo-acreedores/",
@@ -1174,36 +1204,6 @@
         "subseccion": "",
         "publicacion": "",
         "titulo_fuente": "Copiloto impulsa la vinculación de empresas con hasta $100.000 por placa para pagar peajes",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Pandora establece la pauta estética reciente para el periodo de diciembre",
-        "url": "https://www.valoraanalitik.com/pandora-marca-el-nuevo-codigo-de-estilo-para-la-temporada-de-diciembre/",
-        "resumen": "Brazaletes y charms se convierten en regalos personales, con símbolos que hablan de quien los elige y de quien los recibe.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Pandora marca el nuevo código de estilo para la temporada de diciembre",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "De esta forma se constituyó la nueva junta directiva de Asointermedias de cara a 2027",
-        "url": "https://www.valoraanalitik.com/asi-quedo-la-nueva-junta-directiva-de-asointermedias-para-2027/",
-        "resumen": "Asointermedias y las entidades participantes acordaron avanzar en mesas técnicas para acompañar estructuración de proyectos.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Así quedó la nueva Junta Directiva de Asointermedias para 2027",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Refisal confirma el retorno de su jabón de sal marina para la mesa y los rituales decembrinos en el país",
-        "url": "https://www.valoraanalitik.com/de-la-mesa-a-los-rituales-colombianos-en-diciembre-refisal-anuncia-el-regreso-de-su-jabon-de-sal-marina/",
-        "resumen": "La marca lleva el producto a una ocasión distinta y conecta su propuesta con una de las tradiciones populares más reconocibles de esta época.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "De la mesa a los rituales colombianos en diciembre: Refisal anuncia el regreso de su jabón de sal marina",
         "capturado": "2026-12-15T06:54:50-05:00"
       }
     ]
