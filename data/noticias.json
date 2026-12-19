@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-18T20:32:24-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-19T02:38:53-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Caminos alternativos por bloqueo total en la Autopista Norte debido a volcamiento de camión con gas",
+        "url": "https://www.valoraanalitik.com/vias-cierre-autopista-norte-camion-gas/",
+        "resumen": "El vehículo movilizaba gas licuado de petróleo (GLP), lo que ha dificultado los trabajos para retirar el combusrtible.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Estas son las vías alternas ante cierre total de la Autopista Norte por volcamiento de camión que transportaba gas",
+        "capturado": "2026-12-19T02:38:53-05:00"
+      },
       {
         "titulo": "Manuel Villa, exsecretario privado de Federico Gutiérrez, será el candidato de Creemos a la Alcaldía de Medellín en 2027",
         "url": "https://www.valoraanalitik.com/manuel-villa-candidato-alcaldia-medellin/",
@@ -592,16 +602,6 @@
         "subseccion": "Minería y energía",
         "publicacion": "",
         "titulo_fuente": "Falta de gas tiene a Cerro Matoso operando al 50%: pérdidas para Colombia ya rondan los $230.000 millones",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Premercado | Acciones al alza por rally tecnológico en EE UU a la espera de banca europea",
-        "url": "https://www.valoraanalitik.com/premercado-bolsas-suben-tras-rally-tecnologico-de-wall-street-y-pendientes-a-decision-de-bancos-en-europa/",
-        "resumen": "Se espera ampliamente que tanto el Banco Central Europeo como el Banco de Inglaterra suban los tipos de interés en 25 puntos básicos.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Bolsas suben tras rally tecnológico de Wall Street y pendientes a decisión de bancos en Europa",
         "capturado": "2026-12-17T11:51:39-05:00"
       }
     ],
