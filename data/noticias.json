@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-19T13:14:31-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-19T16:36:31-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Asi quedaria el tributo a la renta corporativa y de personas naturales tras aprobarse la reforma fiscal",
+        "url": "https://www.valoraanalitik.com/asi-quedaria-el-impuesto-de-renta-para-personas-y-empresas-tras-la-aprobacion-de-la-reforma-tributaria/",
+        "resumen": "Las plenarias del Congreso avalaron ajustes que calculan nuevas escalas tarifarias, modifican algunas reglas y establecen sobretasas.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Así quedaría el impuesto de renta para personas y empresas tras la aprobación de la reforma tributaria",
+        "capturado": "2026-12-19T16:36:31-05:00"
+      },
+      {
+        "titulo": "Seis alternativas en Florida que van mas alla de sus famosos parques de diversiones",
+        "url": "https://www.valoraanalitik.com/planes-florida-mas-alla-parques-tematicos/",
+        "resumen": "Caimanes, cohetes, cabalgatas y una subasta con 4.500 autos: ideas para los colombianos que viajan a Florida en diciembre y enero.",
+        "autor": "",
+        "subseccion": "Turismo",
+        "publicacion": "",
+        "titulo_fuente": "Seis planes en la Florida más allá de los parques temáticos",
+        "capturado": "2026-12-19T16:36:31-05:00"
+      },
+      {
+        "titulo": "Migracion, tasa de cambio baja, orden publico y gravámenes: factores de menor ocupacion hotelera",
+        "url": "https://www.valoraanalitik.com/diaspora-dolar-barato-seguridad-e-impuestos-razones-de-caida-de-ingresos-de-hoteleria-en-colombia/",
+        "resumen": "Los ingresos reales de los hoteles caerían 8,5 % en 2026 y el empleo 5,7 %, según Cotelco.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Diáspora, dólar barato, seguridad e impuestos: razones de caída de ingresos de hotelería en Colombia",
+        "capturado": "2026-12-19T16:36:31-05:00"
+      },
       {
         "titulo": "Auditoría forense examina supuestas fallas en la costosa adquisición de Brava Energy por parte de Ecopetrol",
         "url": "https://www.valoraanalitik.com/auditoria-forense-investiga-presuntas-inconsistencias-en-la-millonaria-compra-de-brava-energy-por-ecopetrol/",
@@ -573,39 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Venezuela plantea que fintech recauden impuestos y respondan por obligaciones tributarias de sus clientes",
         "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Estado de aprobación de artículos de la reforma tributaria en Senado y Cámara: qué avanza y qué resta",
-        "url": "https://www.valoraanalitik.com/asi-va-aprobacion-articulos-reforma-tributaria-senado-camara-que-esta-listo-y-que-falta/",
-        "resumen": "Los congresistas retomarán este jueves la discusión del proyecto a partir de las 10 a.m.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Así va la aprobación de artículos de la reforma tributaria en Senado y Cámara: ¿qué está ya listo y qué falta?",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Críticas y demandas genera la Ley de Rescate por facultades extraordinarias otorgadas a De la Espriella",
-        "url": "https://www.valoraanalitik.com/facultades-extraordinarias-a-de-la-espriella-desatan-criticas-y-anuncian-demandas-contra-la-ley-de-rescate/",
-        "resumen": "Las facultades extraordinarias le permiten al presidente: suprimir, fusionar y escindir entidades.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Facultades extraordinarias a De la Espriella desatan críticas y anuncian demandas contra la Ley de Rescate",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "El costo de vida en Colombia repuntaría debido al incremento superior al previsto del salario mínimo para 2027",
-        "url": "https://www.valoraanalitik.com/inflacion-en-colombia-subiria-mas-por-aumento-mayor-al-esperado-del-salario-minimo-del-2027/",
-        "resumen": "La inflación en Colombia depende, en muchos aspectos, del aumento del salario mínimo definido para 2027",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Inflación en Colombia subiría más por aumento mayor al esperado del salario mínimo del 2027",
-        "capturado": "2026-12-17T11:51:39-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Factores de la baja hotelera en Colombia: impuestos, seguridad, divisa barata y éxodo",
+        "url": "https://www.valoraanalitik.com/diaspora-dolar-barato-seguridad-e-impuestos-razones-de-caida-de-ingresos-de-hoteleria-en-colombia/",
+        "resumen": "Los ingresos reales de los hoteles caerían 8,5 % en 2026 y el empleo 5,7 %, según Cotelco.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Diáspora, dólar barato, seguridad e impuestos: razones de caída de ingresos de hotelería en Colombia",
+        "capturado": "2026-12-19T16:36:31-05:00"
+      },
       {
         "titulo": "DHL proyecta triplicar el crecimiento de la economía en Colombia y expone tendencias del comercio exterior",
         "url": "https://www.valoraanalitik.com/dhl-apuesta-por-colombia-proyecta-crecer-hasta-tres-veces-mas-que-la-economia-y-revela-las-nuevas-tendencias-del-comercio-exterior/",
@@ -1194,16 +1204,6 @@
         "subseccion": "Restaurantes gastronomia",
         "publicacion": "",
         "titulo_fuente": "Entrevista | Así va la transformación de Archies tras venta de Alsea; menú renovado y más tiendas en Colombia",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Copiloto fomenta la afiliación de firmas otorgando hasta $100.000 por placa para el pago de peajes",
-        "url": "https://www.valoraanalitik.com/copiloto-impulsa-la-vinculacion-de-empresas-con-hasta-100-000-por-placa-para-pagar-peajes/",
-        "resumen": "El incentivo busca facilitar la incorporación de nuevos vehículos al ecosistema de pagos electrónicos y apoyar los gastos de movilidad.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Copiloto impulsa la vinculación de empresas con hasta $100.000 por placa para pagar peajes",
         "capturado": "2026-12-15T06:54:50-05:00"
       }
     ]
