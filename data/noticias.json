@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-20T12:11:09-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-20T15:38:47-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Medellín levanta transitoriamente la restricción vehicular por fin de año: conozca fechas, horas y datos",
+        "url": "https://www.valoraanalitik.com/medellin-suspende-temporalmente-el-pico-y-placa-por-festividades-de-fin-de-ano-conozca-fechas-horarios-y-detalles-de-la-medida/",
+        "resumen": "Un análisis técnico de la Secretaría de Movilidad evidenció una reducción del 21 % en el tránsito vehicular de los principales corredores.",
+        "autor": "",
+        "subseccion": "Alcaldia de medellin",
+        "publicacion": "",
+        "titulo_fuente": "Medellín suspende temporalmente el pico y placa por festividades de fin de año: conozca fechas, horarios y detalles de la medida",
+        "capturado": "2026-12-20T15:38:47-05:00"
+      },
+      {
+        "titulo": "Aprobada en la Cámara la reforma tributaria; 36 puntos pendientes de conciliación con el Senado",
+        "url": "https://www.valoraanalitik.com/esta-es-la-reforma-tributaria-que-aprobo-la-camara-de-representantes-36-articulos-deberan-ser-conciliados-con-senado/",
+        "resumen": "Al comparar el documento con el texto final de Senado es posible concluir que se aprobaron 101 artículos exactamente como venían en la ponencia.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Esta es la reforma tributaria que aprobó la Cámara de Representantes; 36 artículos deberán ser conciliados con Senado",
+        "capturado": "2026-12-20T15:38:47-05:00"
+      },
+      {
+        "titulo": "Conectividad, eventos y nuevos clientes: el plan de Hilton Bogotá para su expansión",
+        "url": "https://www.valoraanalitik.com/la-estrategia-de-hilton-bogota-para-crecer/",
+        "resumen": "Tras la pandemia, el hotel fortaleció su oferta para grupos y eventos, un segmento que hoy alcanza cifras históricas en su operación.",
+        "autor": "",
+        "subseccion": "Turismo",
+        "publicacion": "",
+        "titulo_fuente": "Eventos, conectividad y nuevos clientes: la estrategia de Hilton Bogotá para crecer",
+        "capturado": "2026-12-20T15:38:47-05:00"
+      },
       {
         "titulo": "Assist Card planea llegar a Asia y busca un crecimiento de dos dígitos en 2027",
         "url": "https://www.valoraanalitik.com/entrevista-assist-card-apuesta-asia-planes-2026/",
@@ -573,39 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "El polémico artículo de la reforma tributaria que facilitaría la captación de dineros del público sin supervisión",
         "capturado": "2026-12-17T16:00:21-05:00"
-      },
-      {
-        "titulo": "Remuneración básica de 2027: millones de empleados se quedarían sin el aumento",
-        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-millones-de-trabajadores-quedarian-por-fuera-del-incremento/",
-        "resumen": "El aumento del 10,1 % elevará el ingreso de quienes reciben el salario mínimo, pero más de la mitad de los ocupados no sentiría ese ajuste. Esta es la razón.",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo de 2027: millones de trabajadores quedarían por fuera del incremento",
-        "capturado": "2026-12-17T16:00:21-05:00"
-      },
-      {
-        "titulo": "En directo | Congreso reinicia discusión de reforma tributaria: Senado avala votación de casi 50 artículos juntos",
-        "url": "https://www.valoraanalitik.com/congreso-retoma-debate-reforma-tributaria-senado-alista-votacion-camara-arranca-discusion/",
-        "resumen": "La ley de rescate deberá ser aprobada como máximo el próximo 21 de diciembre. Se prevén cambios en el articulado del Gobierno.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "En vivo | Congreso retoma debate de reforma tributaria: Senado aprueba votación de casi 50 artículos en bloque y Cámara avanza en discusión",
-        "capturado": "2026-12-17T16:00:21-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio en Colombia finaliza a la baja en $3.458 al tiempo que el crudo sube",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-a-la-baja-en-3-458-mientras-el-petroleo-repunta/",
-        "resumen": "La divisa abrió a la baja en $3.440, nivel que coincidió con el piso intradiario, y posteriormente escaló hasta marcar un techo máximo de $3.474,44.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia cierra a la baja en $3.458 mientras el petróleo repunta",
-        "capturado": "2026-12-17T16:00:21-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Estrategia de Hilton Bogotá para su crecimiento: conectividad, nuevos clientes y eventos",
+        "url": "https://www.valoraanalitik.com/la-estrategia-de-hilton-bogota-para-crecer/",
+        "resumen": "Tras la pandemia, el hotel fortaleció su oferta para grupos y eventos, un segmento que hoy alcanza cifras históricas en su operación.",
+        "autor": "",
+        "subseccion": "Turismo",
+        "publicacion": "",
+        "titulo_fuente": "Eventos, conectividad y nuevos clientes: la estrategia de Hilton Bogotá para crecer",
+        "capturado": "2026-12-20T15:38:47-05:00"
+      },
       {
         "titulo": "Entrevista | Assist Card planea llegar a Asia y busca un crecimiento de dos dígitos para 2027",
         "url": "https://www.valoraanalitik.com/entrevista-assist-card-apuesta-asia-planes-2026/",
@@ -1195,16 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Centro Democrático abre la puerta a apoyar la reforma tributaria de De la Espriella: votos serán clave en el Congreso",
         "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Plenarias del Congreso debatirán la Ley de Rescate y sus modificaciones para las empresas colombianas",
-        "url": "https://www.valoraanalitik.com/ley-de-rescate-llega-a-plenarias-del-congreso-lo-que-cambiaria-para-las-empresas-en-colombia/",
-        "resumen": "Las plenarias discutirán el texto de la ponencia mayoritaria, que cuenta con el respaldo del Ministerio de Hacienda.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Ley de Rescate llega a plenarias del Congreso: lo que cambiaría para las empresas en Colombia",
-        "capturado": "2026-12-15T06:54:50-05:00"
       }
     ]
   }
