@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-19T16:36:31-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-19T19:37:06-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Reforma tributaria incrementó exigencias a la regla fiscal y metas financieras de administraciones futuras",
+        "url": "https://www.valoraanalitik.com/tributaria-elevo-exigencias-a-regla-fiscal-y-metas-fiscales-de-proximos-gobiernos/",
+        "resumen": "El proyecto está a una sesión de alcanzar su versión final, cuando se logre la conciliación de los textos construidos en Cámara y Senado el próximo lunes.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Tributaria elevó exigencias a Regla Fiscal y metas fiscales de próximos gobiernos",
+        "capturado": "2026-12-19T19:37:06-05:00"
+      },
       {
         "titulo": "Asi quedaria el tributo a la renta corporativa y de personas naturales tras aprobarse la reforma fiscal",
         "url": "https://www.valoraanalitik.com/asi-quedaria-el-impuesto-de-renta-para-personas-y-empresas-tras-la-aprobacion-de-la-reforma-tributaria/",
@@ -593,19 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Bancos en Colombia lanzan estrategia para sacar del gota a gota a cinco millones de colombianos en 4 años",
         "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Venezuela propone que fintech recauden tributos y asuman las obligaciones fiscales de sus usuarios",
-        "url": "https://www.valoraanalitik.com/venezuela-plantea-que-fintech-recauden-impuestos-y-respondan-por-obligaciones-tributarias-de-sus-clientes/",
-        "resumen": "Sonar analizó las propuestas con las que Venezuela plantea que fintech recauden impuestos.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Venezuela plantea que fintech recauden impuestos y respondan por obligaciones tributarias de sus clientes",
-        "capturado": "2026-12-17T11:51:39-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Claro empresas presenta herramienta corporativa con inteligencia artificial y detalla sus funciones",
+        "url": "https://www.valoraanalitik.com/claro-empresas-lanza-plataforma-con-modelos-de-ia-para-negocios-estas-son-las-funcionalidades-que-ofrece/",
+        "resumen": "La solución puede utilizarse desde computadores, tabletas y teléfonos móviles con conexión a internet.",
+        "autor": "",
+        "subseccion": "Ultimas tecnologia",
+        "publicacion": "",
+        "titulo_fuente": "Claro empresas lanza plataforma con modelos de IA para negocios; estas son las funcionalidades que ofrece",
+        "capturado": "2026-12-19T19:37:06-05:00"
+      },
       {
         "titulo": "Factores de la baja hotelera en Colombia: impuestos, seguridad, divisa barata y éxodo",
         "url": "https://www.valoraanalitik.com/diaspora-dolar-barato-seguridad-e-impuestos-razones-de-caida-de-ingresos-de-hoteleria-en-colombia/",
@@ -1194,16 +1204,6 @@
         "subseccion": "Turismo",
         "publicacion": "",
         "titulo_fuente": "NH Collection Bogotá recibirá 2027 con una fiesta inspirada en los años 2000",
-        "capturado": "2026-12-15T06:54:50-05:00"
-      },
-      {
-        "titulo": "Entrevista sobre el cambio de Archies tras salir de Alsea con nuevo menú y locales en Colombia",
-        "url": "https://www.valoraanalitik.com/transformacion-archies-menu-tiendas/",
-        "resumen": "La tradicional cadena también tendrá una nueva mascota, un gato romano, como parte de la fidelización de sus clientes y actualización de la marca.",
-        "autor": "",
-        "subseccion": "Restaurantes gastronomia",
-        "publicacion": "",
-        "titulo_fuente": "Entrevista | Así va la transformación de Archies tras venta de Alsea; menú renovado y más tiendas en Colombia",
         "capturado": "2026-12-15T06:54:50-05:00"
       }
     ]
