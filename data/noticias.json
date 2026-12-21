@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-21T10:59:24-05:00",
-  "nuevos_en_esta_corrida": 11,
+  "actualizado": "2026-12-21T17:56:55-05:00",
+  "nuevos_en_esta_corrida": 18,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Credicorp Capital prevé menor crecimiento del PIB nacional para 2027 por ajuste fiscal y clima",
+        "url": "https://www.valoraanalitik.com/credicorp-capital-proyecta-desaceleracion-del-pib-colombiano-en-2027-en-medio-del-ajuste-fiscal-y-choques-climaticos/",
+        "resumen": "La firma anticipa un escenario de menor dinamismo para los próximos dos años, con un crecimiento económico moderado y el reto inflacionario.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Credicorp Capital proyecta desaceleración del PIB colombiano en 2027 en medio del ajuste fiscal y choques climáticos",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Administración De la Espriella enajenará bienes estatales para captar fondos: este es el esquema",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-podra-vender-activos-del-estado-para-conseguir-recursos-asi-sera-el-plan/",
+        "resumen": "El Gobierno De la Espriella tendrá nuevas reglas para convertir bienes públicos en dinero. La ley fija controles y una destinación clave para esos recursos.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella podrá vender activos del Estado para conseguir recursos: así será el plan",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Este monto lograrán ahorrar los nacionales al cancelar abroad sin recargos bancarios",
+        "url": "https://www.valoraanalitik.com/ahorro-colombianos-pagos-exterior-comisiones/",
+        "resumen": "La fintech supera los 500.000 usuarios y sus compras internacionales crecieron 72 % entre enero y noviembre de 2026.",
+        "autor": "",
+        "subseccion": "Bancarias",
+        "publicacion": "",
+        "titulo_fuente": "Este dinero se pueden ahorran los colombianos al pagar en el exterior sin comisiones bancarias",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Obligaciones con la DIAN: conozca cómo usar el beneficio de la Ley de Rescate Económico",
+        "url": "https://www.valoraanalitik.com/deudas-con-la-dian-asi-puede-aprovechar-el-alivio-que-trae-la-ley-de-rescate-economico/",
+        "resumen": "Las deudas con la DIAN tendrán alivios en sanciones e intereses con la Ley de Rescate Económico. Hay una plazo específico y condiciones para acceder.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Deudas con la DIAN: así puede aprovechar el alivio que trae la Ley de Rescate Económico",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Administración oficializa estrategia de 5,3 billones para intervenir La Mojana y sellar Caregato",
+        "url": "https://www.valoraanalitik.com/gobierno-anuncia-plan-de-53-billones-para-transformar-la-mojana-y-cerrar-caregato/",
+        "resumen": "La propuesta busca mejorar la coordinación entre las entidades que tienen responsabilidades en la región.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno anuncia plan de $5,3 billones para transformar La Mojana y cerrar Caregato",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Tarifas de IVA para licores, vinos y aperitivos registrarán fuerte aumento en el año 2027",
+        "url": "https://www.valoraanalitik.com/precio-de-licores-vinos-y-aperitivos-subira-con-fuerza-en-2027-asi-quedaran-nuevas-tarifas-de-iva/",
+        "resumen": "La reforma tributaria también explica cómo se distribuirán el dinero recaudado.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Precio de licores, vinos y aperitivos subirá con fuerza en 2027: así quedarán nuevas tarifas de IVA",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Impuesto de renta aplicará a quienes ganen cinco millones de pesos o más, con menos beneficios",
+        "url": "https://www.valoraanalitik.com/colombianos-que-ganen-5-millones-o-mas-pagaran-impuesto-renta/",
+        "resumen": "La reforma tributaria incluye una base gravable más amplia de ciudadanos que deberán ser responsables de este impuesto.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Colombianos que ganen $5 millones o más al mes pagarán impuesto de renta; beneficios se reducirán y habrá cambios en Retefuente",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Dólar repunta en Colombia a 3.443 pesos por efecto de tasas del BanRep y la tributaria",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-rebota-y-sube-a-3-443-alza-de-tasas-del-banrep-y-aprobacion-de-la-tributaria-impactan-el-mercado/",
+        "resumen": "La divisa abrió a la baja en $3.410 y profundizó su corrección en la primera parte de la jornada hasta marcar un piso de $3.385.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia rebota y sube a $3.443; alza de tasas del BanRep y aprobación de la tributaria impactan el mercado",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Acuerdo de financiación entre AIP Capital y JetSmart busca respaldar el crecimiento de flota",
+        "url": "https://www.valoraanalitik.com/aip-capital-jetsmart-acuerdo-financiamiento/",
+        "resumen": "JetSmart espera cerrar 2026 con una flota de 62 aviones Airbus y tiene como objetivo superar las 100 aeronaves para 2030.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "AIP Capital y JetSmart concretan un acuerdo de financiamiento para respaldar la expansión de flota",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Ley de Rescate Económico introduce una modificación en el subsidio al desempleo colombiano",
+        "url": "https://www.valoraanalitik.com/subsidio-al-desempleo-en-colombia-el-cambio-que-trae-la-ley-de-rescate-economico/",
+        "resumen": "El subsidio al desempleo en Colombia tendrá un cambio clave en la administración de sus recursos. Esto es lo que deben saber los trabajadores.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Subsidio al desempleo en Colombia: el cambio que trae la Ley de Rescate Económico",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Sondeo de Bank of America muestra menor confianza en la bolsa colombiana; Chile y Perú van al frente",
+        "url": "https://www.valoraanalitik.com/cayo-optimismo-colombia-bank-of-america/",
+        "resumen": "La proporción de gestores que espera un mejor desempeño del mercado colombiano para los próximos seis meses se redujo.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Cayó optimismo sobre desempeño del mercado colombiano, según encuesta de Bank of America; Chile y Perú lideran",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Novedad | Conozca cómo variarán desde 2027 los pagos a salud de independientes y contratistas en la PILA",
+        "url": "https://www.valoraanalitik.com/asi-quedaran-aportes-a-salud-de-independientes-y-contratistas-2027/",
+        "resumen": "Las cotizaciones se harán por rangos de ingresos y también habrá novedades sobre quién debe hacer los pagos.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Así quedarán los aportes a salud de independientes y contratistas desde 2027: ¿qué pasará con la PILA?",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
       {
         "titulo": "Facultades extraordinarias por seis meses para modificar ministerios y entidades por medio de la tributaria",
         "url": "https://www.valoraanalitik.com/por-seis-meses-de-la-espriella-podra-eliminar-unir-o-modificar-ministerios-y-entidades-gracias-a-la-tributaria/",
@@ -483,129 +603,69 @@
         "publicacion": "",
         "titulo_fuente": "Así combina Toyota la inteligencia artificial y el talento humano en su planta de Argentina",
         "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Detalles de la aprobada reforma tributaria de De la Espriella y pasos faltantes para su vigencia",
-        "url": "https://www.valoraanalitik.com/asi-quedo-aprobada-la-reforma-tributaria-de-de-la-espriella-que-falta-para-que-entre-en-vigor/",
-        "resumen": "La discusión se concentra en la Cámara de Representantes, cuya plenaria retomará el debate este viernes a las 9:00 am.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Así quedó aprobada la reforma tributaria de De la Espriella: ¿qué falta para que entre en vigor?",
-        "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Dólar en Colombia abre al alza a la espera de la tributaria y tasa del BanRep",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-pendiente-de-tributaria-y-decision-de-tasas-del-banrep/",
-        "resumen": "Esto es lo que mueve al dólar en Colombia al arranque de la jornada.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia arranca al alza pendiente de tributaria y decisión de tasas del BanRep",
-        "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Senado avala modificaciones fiscales corporativas: recargo de renta variará según el avance del PIB",
-        "url": "https://www.valoraanalitik.com/senado-aprueba-cambios-tributarios-para-empresas-sobretasa-de-renta-dependera-del-crecimiento-del-pib/",
-        "resumen": "Uno de los cambios más relevantes para las empresas quedó incluido en el artículo 79, que modifica la aplicación de la sobretasa de renta.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Senado aprueba cambios tributarios para empresas: sobretasa de renta dependerá del crecimiento del PIB",
-        "capturado": "2026-12-18T08:13:23-05:00"
-      },
-      {
-        "titulo": "Premercado | Bolsas mundiales diversas ante alzas de tasas, miedos por IA y conflictos geopolíticos",
-        "url": "https://www.valoraanalitik.com/premercado-mercados-globales-mixtos-entre-alzas-de-tasas-temores-por-ia-y-tensiones-geopoliticas/",
-        "resumen": "El Banco de Japón elevó su tipo de interés de referencia a corto plazo en 25 puntos básicos hasta el 1,5 %, su nivel más alto desde 1995.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Mercados globales mixtos entre alzas de tasas, temores por IA y tensiones geopolíticas",
-        "capturado": "2026-12-18T08:13:23-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella adopta clave mecanismo de ahorro energético en Colombia para prevenir apagón",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-implementa-importante-herramienta-para-ahorro-de-energia-en-colombia-y-evitar-un-apagon/",
-        "resumen": "De acuerdo con el gobierno De la Espriella, el golpe más complejo del fenómeno de El Niño se va a sentir en diciembre y enero",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella implementa importante herramienta para ahorro de energía en Colombia y evitar un apagón",
-        "capturado": "2026-12-18T08:13:23-05:00"
-      },
-      {
-        "titulo": "Nuevo reporte advierte afectación laboral por incremento no técnico del salario mínimo nacional en 2027",
-        "url": "https://www.valoraanalitik.com/nuevo-informe-alerta-por-golpe-al-empleo-por-aumento-no-tecnico-del-salario-minimo-en-colombia-para-2027/",
-        "resumen": "El ajuste del salario mínimo en Colombia estuvo por encima de las recomendaciones técnicas de los analistas locales.",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Nuevo informe alerta por golpe al empleo por aumento “no técnico” del salario mínimo en Colombia para 2027",
-        "capturado": "2026-12-18T08:13:23-05:00"
-      },
-      {
-        "titulo": "Lo aprobado por plenarias de Senado y Cámara sobre tributaria del gobierno De la Espriella: impuestos firmes",
-        "url": "https://www.valoraanalitik.com/esto-es-lo-que-las-plenarias-de-senado-y-camara-han-aprobado-de-la-reforma-tributaria-del-gobierno-de-la-espriella-que-impuestos-estan-en-firme/",
-        "resumen": "La reforma tributaria sigue sus debates y tiene como plazo máximo el próximo 21 de diciembre.",
-        "autor": "",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "",
-        "titulo_fuente": "Esto es lo que las plenarias de Senado y Cámara han aprobado de la reforma tributaria del gobierno De la Espriella: ¿Qué impuestos están en firme?",
-        "capturado": "2026-12-18T08:13:23-05:00"
-      },
-      {
-        "titulo": "Títulos de Moderna y Merck ascienden por progreso de inmunización propia frente al tumor de vejiga",
-        "url": "https://www.valoraanalitik.com/acciones-de-moderna-y-merck-suben-tras-avances-de-vacuna-personalizada-contra-el-cancer-de-vejiga/",
-        "resumen": "Un análisis preliminar mostró señales de que el tratamiento experimental combinado con Keytruda podría retrasar la recurrencia de esta enfermedad.",
-        "autor": "",
-        "subseccion": "Financieras internacionales",
-        "publicacion": "",
-        "titulo_fuente": "Acciones de Moderna y Merck suben tras avances de vacuna personalizada contra el cáncer de vejiga",
-        "capturado": "2026-12-18T01:23:56-05:00"
-      },
-      {
-        "titulo": "Acciones & Valores advierte sobre canales falsos en Telegram que imitan su firma en diciembre",
-        "url": "https://www.valoraanalitik.com/acciones-valores-alerta-por-grupos-falsos/",
-        "resumen": "La comisionista recomienda verificar cuentas receptoras, desconfiar de ganancias extraordinarias y no realizar pagos para retirar supuestos rendimientos.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Acciones & Valores alerta por grupos falsos en Telegram que suplantan su marca en Navidad",
-        "capturado": "2026-12-18T01:23:56-05:00"
-      },
-      {
-        "titulo": "BBVA saca tarjeta de crédito respaldada por cuenta de ahorros que produce rentabilidad",
-        "url": "https://www.valoraanalitik.com/bbva-tarjeta-credito-respaldada-ahorros/",
-        "resumen": "El producto funciona con una cuenta de respaldo que exige un depósito inicial desde $100.000 y permite ampliar el cupo con más aportes.",
-        "autor": "",
-        "subseccion": "Bancarias",
-        "publicacion": "",
-        "titulo_fuente": "BBVA lanza tarjeta de crédito respaldada por cuenta de ahorros que genera rentabilidad",
-        "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "El calor persistirá en Colombia según el pronóstico para los siguientes meses",
-        "url": "https://www.valoraanalitik.com/el-calor-no-terminara-pronto-en-colombia-esto-dice-el-pronostico-para-los-proximos-meses/",
-        "resumen": "El fenómeno de El Niño mantiene en alerta a las autoridades. Hay regiones que tendrán menos lluvias y temperaturas más altas al comenzar 2027.",
-        "autor": "",
-        "subseccion": "Cambio climatico",
-        "publicacion": "",
-        "titulo_fuente": "El calor no terminará pronto en Colombia: esto dice el pronóstico para los próximos meses",
-        "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "Utilidades de los bancos a octubre de 2026 alcanzaron $14,16 billones y subieron 29,5 %; así quedó el ranking",
-        "url": "https://www.valoraanalitik.com/ganancias-bancos-octubre-2026-ranking/",
-        "resumen": "Sin embargo, cuatro de las 30 entidades bancarias que operan en Colombia registraron pérdidas entre enero y octubre de 2026.",
-        "autor": "",
-        "subseccion": "Bancarias",
-        "publicacion": "",
-        "titulo_fuente": "Ganancias de los bancos a octubre de 2026 llegaron a $14,16 billones y crecieron 29,5 %; así quedó el ranking",
-        "capturado": "2026-12-17T19:55:38-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "ProBarranquilla promueve 19 iniciativas de inversión por más de US$605 millones y apoya 48 eventos en 2026",
+        "url": "https://www.valoraanalitik.com/probarranquilla-impulsa-19-proyectos-de-inversion-por-mas-de-us605-millones-y-acompana-48-eventos-en-2026/",
+        "resumen": "Esta cifra acompañada por ProBarranquilla representa un crecimiento del 34 % frente a 2025 y la generación de más de 3.200 empleos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "ProBarranquilla impulsa 19 proyectos de inversión por más de US$605 millones y acompaña 48 eventos en 2026",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "María Clara Múnera se apartará de la gerencia ejecutiva de AmCham Antioquia y Caldas",
+        "url": "https://www.valoraanalitik.com/cambio-direccion-amcham-antioquia-caldas/",
+        "resumen": "La Cámara informó que la salida de la ejecutiva se produjo el 18 de diciembre. La Junta Directiva anunciará en los próximos días quién asumirá el cargo.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "María Clara Múnera dejará la dirección ejecutiva de AmCham Antioquia y Caldas",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Valor de licores, vinos y aperitivos aumentará fuerte en 2027: así quedarán nuevas tasas de IVA",
+        "url": "https://www.valoraanalitik.com/precio-de-licores-vinos-y-aperitivos-subira-con-fuerza-en-2027-asi-quedaran-nuevas-tarifas-de-iva/",
+        "resumen": "La reforma tributaria también explica cómo se distribuirán el dinero recaudado.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Precio de licores, vinos y aperitivos subirá con fuerza en 2027: así quedarán nuevas tarifas de IVA",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "AIP Capital y JetSmart cierran un pacto de financiación para apoyar el crecimiento de flota",
+        "url": "https://www.valoraanalitik.com/aip-capital-jetsmart-acuerdo-financiamiento/",
+        "resumen": "JetSmart espera cerrar 2026 con una flota de 62 aviones Airbus y tiene como objetivo superar las 100 aeronaves para 2030.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "AIP Capital y JetSmart concretan un acuerdo de financiamiento para respaldar la expansión de flota",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Éxito y Carulla robustecen su propuesta en Navidad para ser socios en las tradiciones que unen hogares",
+        "url": "https://www.valoraanalitik.com/exito-y-carulla-fortalecen-su-oferta-en-navidad-para-ser-aliados-en-las-tradiciones-que-reunen-a-las-familias/",
+        "resumen": "Grupo Éxito, a través de sus marcas Éxito y Carulla, se consolida como un destino de compra integral para la temporada navideña.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Éxito y Carulla fortalecen su oferta en Navidad para ser aliados en las tradiciones que reúnen a las familias",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
+      {
+        "titulo": "Cómo cambiarán los aportes a salud de independientes y contratistas en 2027 y el futuro de la PILA",
+        "url": "https://www.valoraanalitik.com/asi-quedaran-aportes-a-salud-de-independientes-y-contratistas-2027/",
+        "resumen": "Las cotizaciones se harán por rangos de ingresos y también habrá novedades sobre quién debe hacer los pagos.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Relevante | Así quedarán los aportes a salud de independientes y contratistas desde 2027: ¿qué pasará con la PILA?",
+        "capturado": "2026-12-21T17:56:55-05:00"
+      },
       {
         "titulo": "Denarius Metals hara perforaciones de 12.000 metros en Espana para impulsar su iniciativa aurifera",
         "url": "https://www.valoraanalitik.com/denarius-metals-espana-proyecto-oro-2027/",
@@ -1144,66 +1204,6 @@
         "subseccion": "",
         "publicacion": "",
         "titulo_fuente": "SIC multa a Claro con $2.809 millones por contactar a usuarios de otros operadores sin autorización",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Promigas designa a María Catalina Escobar, anteriormente en Ecopetrol, como su nueva vicepresidente financiera",
-        "url": "https://www.valoraanalitik.com/maria-catalina-escobar-ex-ecopetrol-es-la-nueva-vicepresidenta-financiera-de-promigas/",
-        "resumen": "Reemplazará a Aquiles Mercado, quien dejará el cargo para disfrutar de su jubilación, tras 40 años en la compañía.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "María Catalina Escobar, ex Ecopetrol, es la nueva vicepresidenta financiera de Promigas",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Santander impulsa estrategia con grandes eventos para captar cuantiosas inversiones y dinamizar su economía",
-        "url": "https://www.valoraanalitik.com/santander-busca-atraer-millonarias-inversiones-y-fortalecer-su-economia-con-grandes-eventos-esta-es-la-estrategia-que-se-lidera-en-la-region/",
-        "resumen": "A través de Invest in Santander y Convention Bureau, Destino Santander impulsa la atracción de capital, generación de empleo y posicionamiento.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Santander busca atraer millonarias inversiones y fortalecer su economía con grandes eventos: esta es la estrategia que se lidera en la región",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Ministerio de Vivienda galardona a Grupo Argos por su contribución al desarrollo regional vía Obras por Impuestos",
-        "url": "https://www.valoraanalitik.com/minvivienda-entrega-reconocimiento-a-grupo-argos-por-su-aporte-al-desarrollo-territorial-mediante-obras-por-impuestos/",
-        "resumen": "La distinción se entregó a Juan Esteban Calle, presidente del conglomerado empresarial.",
-        "autor": "",
-        "subseccion": "Grupo argos",
-        "publicacion": "",
-        "titulo_fuente": "MinVivienda entrega reconocimiento a Grupo Argos por su aporte al desarrollo territorial mediante Obras por Impuestos",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Postobón aporta 300 muebles escolares en Nueva Colonia dentro de la iniciativa Juntos por Urabá de Grupo Argos",
-        "url": "https://www.valoraanalitik.com/postobon-se-suma-a-juntos-por-uraba-de-grupo-argos-con-la-entrega-de-300-piezas-de-mobiliario-escolar-en-nueva-colonia/",
-        "resumen": "Las piezas de mobiliario fueron fabricadas a partir de envases de Tetra Pak reciclados de bebidas como HIT, Tutti Frutti, Hatsu y Mr. Tea.",
-        "autor": "",
-        "subseccion": "Valorasostenible",
-        "publicacion": "",
-        "titulo_fuente": "Postobón se suma a Juntos por Urabá de Grupo Argos con la entrega de 300 piezas de mobiliario escolar en Nueva Colonia",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Mercado Libre llega a un máximo histórico y pasa de 1.900 tiendas oficiales en Colombia al sumar 725 marcas en 2026",
-        "url": "https://www.valoraanalitik.com/mercado-libre-alcanza-record-historico-y-supera-las-1-900-tiendas-oficiales-en-colombia-tras-sumar-725-nuevas-marcas-en-2026/",
-        "resumen": "Tras 26 años en el país, Mercado Libre registra en 2026 su mayor ingreso histórico de tiendas oficiales.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Mercado Libre alcanza récord histórico y supera las 1.900 tiendas oficiales en Colombia tras sumar 725 nuevas marcas en 2026",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Grupo Argos, Gobierno, Antioquia y aliados entregaron nuevo colegio y comenzaron las obras del alcantarillado en Nueva Colonia",
-        "url": "https://www.valoraanalitik.com/grupo-argos-gobierno-antioquia-y-aliados-entregaron-nuevo-colegio-e-iniciaron-la-construccion-del-alcantarillado-de-nueva-colonia/",
-        "resumen": "Ambos proyectos, que representan una inversión superior a los $128.000 millones, son el resultado de la articulación de voluntades, recursos y capacidades.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Grupo Argos, Gobierno, Antioquia y aliados entregaron nuevo colegio e iniciaron la construcción del alcantarillado de Nueva Colonia",
         "capturado": "2026-12-16T00:46:43-05:00"
       }
     ]
