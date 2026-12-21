@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-20T15:38:47-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-20T19:18:05-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Ofertas de trabajo en el Metro de Bogotá con sueldos de hasta 10 millones de pesos",
+        "url": "https://www.valoraanalitik.com/vacantes-de-empleo-para-trabajar-con-el-metro-de-bogota-hay-salarios-de-hasta-10-millones/",
+        "resumen": "Las vacantes de empleo para trabajar con el Metro de Bogotá tienen requisitos específicos y beneficios atractivos.",
+        "autor": "",
+        "subseccion": "Empleos",
+        "publicacion": "",
+        "titulo_fuente": "Vacantes de empleo para trabajar con el Metro de Bogotá: hay salarios de hasta $10 millones",
+        "capturado": "2026-12-20T19:18:05-05:00"
+      },
       {
         "titulo": "Medellín levanta transitoriamente la restricción vehicular por fin de año: conozca fechas, horas y datos",
         "url": "https://www.valoraanalitik.com/medellin-suspende-temporalmente-el-pico-y-placa-por-festividades-de-fin-de-ano-conozca-fechas-horarios-y-detalles-de-la-medida/",
@@ -593,19 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Gustavo Turquia es el nuevo gerente general de Visa para Colombia; impulsará los pagos digitales",
         "capturado": "2026-12-17T16:00:21-05:00"
-      },
-      {
-        "titulo": "El cuestionado artículo de la reforma tributaria que permitiría captar dineros públicos sin control",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-captacion-de-dineros/",
-        "resumen": "El artículo 101 permitiría a empresas no vigiladas captar dinero de inversionistas profesionales por fuera de la regulación; advierten riesgos.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "El polémico artículo de la reforma tributaria que facilitaría la captación de dineros del público sin supervisión",
-        "capturado": "2026-12-17T16:00:21-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Visa patrocinará el retorno de Rawayana al territorio venezolano previsto para 2027",
+        "url": "https://www.valoraanalitik.com/visa-sera-nuevo-patrocinador-de-rawayana-para-su-regreso-a-venezuela-en-2027/",
+        "resumen": "La alianza hace parte de la estrategia de Visa para fortalecer su presencia en Venezuela y vincularse con experiencias culturales y de entretenimiento.",
+        "autor": "",
+        "subseccion": "Conciertos eventos",
+        "publicacion": "",
+        "titulo_fuente": "Visa será nuevo patrocinador de Rawayana para su regreso a Venezuela en 2027",
+        "capturado": "2026-12-20T19:18:05-05:00"
+      },
       {
         "titulo": "Estrategia de Hilton Bogotá para su crecimiento: conectividad, nuevos clientes y eventos",
         "url": "https://www.valoraanalitik.com/la-estrategia-de-hilton-bogota-para-crecer/",
@@ -1194,16 +1204,6 @@
         "subseccion": "Minería y energía",
         "publicacion": "",
         "titulo_fuente": "Fitch advierte: El Niño eleva riesgos del sector eléctrico colombiano y estas son las empresas más expuestas",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Centro Democrático contempla respaldar tributaria de De la Espriella y sus votos definirán el Congreso",
-        "url": "https://www.valoraanalitik.com/centro-democratico-abre-la-puerta-a-apoyar-reforma-tributaria-de-de-la-espriella/",
-        "resumen": "La posición del partido cobra importancia porque es el partido más grande de la coalición de Gobierno.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Centro Democrático abre la puerta a apoyar la reforma tributaria de De la Espriella: votos serán clave en el Congreso",
         "capturado": "2026-12-16T00:46:43-05:00"
       }
     ]
