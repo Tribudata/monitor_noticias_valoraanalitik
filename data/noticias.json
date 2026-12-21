@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-21T01:06:11-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-21T10:59:24-05:00",
+  "nuevos_en_esta_corrida": 11,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Facultades extraordinarias por seis meses para modificar ministerios y entidades por medio de la tributaria",
+        "url": "https://www.valoraanalitik.com/por-seis-meses-de-la-espriella-podra-eliminar-unir-o-modificar-ministerios-y-entidades-gracias-a-la-tributaria/",
+        "resumen": "La Ley de Rescate contempla seis meses de facultades para que De la Espriella reorganice ministerios, fusionar entidades y modificar plantas de personal.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Por seis meses, De la Espriella podrá eliminar, unir o modificar ministerios y entidades gracias a la tributaria",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
+      {
+        "titulo": "Dólar en Colombia cae fuerte tras luz verde a reforma tributaria y baja 34 pesos al comenzar este lunes",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-desploma-tras-aprobacion-de-reforma-tributaria-ya-ha-perdido-34-al-inicio-de-este-lunes/",
+        "resumen": "El mercado asimila tanto el aval legislativo a la reforma tributaria como el alza de 25 puntos a las tasas de interés.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia se desploma tras aprobación de reforma tributaria: ya ha perdido $34 al inicio de este lunes",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
+      {
+        "titulo": "Nuevas tarifas de aportes en salud para empleados desde 2027 en Colombia aumentarán por reforma tributaria",
+        "url": "https://www.valoraanalitik.com/asi-sera-el-nuevo-descuento-por-salud-a-trabajadores-en-colombia-desde-2027-porcentajes-subiran-por-la-reforma-tributaria/",
+        "resumen": "Los aportes y pagos por salud cambian con la reforma para trabajadores dependientes e independientes; también aumentan para los empleadores",
+        "autor": "",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "",
+        "titulo_fuente": "Así será el nuevo descuento por salud a trabajadores en Colombia desde 2027: Porcentajes subirán por la reforma tributaria",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
+      {
+        "titulo": "ISQ Sabana Holdings adquiere el control accionario de Vanti tras la venta de la participación de Brookfield",
+        "url": "https://www.valoraanalitik.com/brookfield-vende-su-participacion-mayoritaria-en-vanti-isq-sabana-holdings-sera-el-nuevo-inversionista-de-la-empresa-de-gas-en-colombia/",
+        "resumen": "El fondo canadiense acordó la venta de cerca del 75 % de las acciones de Vanti, uno de los principales jugadores del sector de gas en Colombia.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Brookfield vende su participación mayoritaria en Vanti: ISQ Sabana Holdings será el nuevo inversionista de la empresa de gas en Colombia",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
+      {
+        "titulo": "De la Espriella celebró la aprobación de la reforma tributaria y la calificó de iniciativa histórica",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-celebro-aprobacion-de-su-reforma-tributaria-la-califico-como-un-plan-historico/",
+        "resumen": "El presidente sumó otra victoria legislativa con su reforma tributaria que pasará a sanción presidencial.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella celebró aprobación de su reforma tributaria: la calificó como un plan «histórico»",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
+      {
+        "titulo": "Alerta | Este es el contenido íntegro de la reforma tributaria del Gobierno De la Espriella aprobada en el Congreso",
+        "url": "https://www.valoraanalitik.com/atencion-quedo-lista-y-aprobada-la-reforma-tributaria-del-gobierno-de-la-espriella-pasa-a-sancion-presidencial/",
+        "resumen": "La reforma tributaria del gobierno De la Espriella cambia puntos clave sobre la renta a empresas y personas naturales.",
+        "autor": "",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Este es el texto completo de la reforma tributaria del Gobierno De la Espriella que fue aprobada por el Congreso",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
+      {
+        "titulo": "Los dos renglones que impulsarán la economía colombiana en 2027: ¿Producirán puestos de trabajo?",
+        "url": "https://www.valoraanalitik.com/los-dos-sectores-que-van-a-fortalecer-la-economia-de-colombia-en-2027-generaran-empleo/",
+        "resumen": "La economía de Colombia el año entrante va a depender menos del consumo de los hogares y el gasto público",
+        "autor": "",
+        "subseccion": "Pib",
+        "publicacion": "",
+        "titulo_fuente": "Los dos sectores que van a fortalecer la economía de Colombia en 2027: ¿Generarán empleo?",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
       {
         "titulo": "Ofertas de trabajo en el Metro de Bogotá con sueldos de hasta 10 millones de pesos",
         "url": "https://www.valoraanalitik.com/vacantes-de-empleo-para-trabajar-con-el-metro-de-bogota-hay-salarios-de-hasta-10-millones/",
@@ -533,79 +603,49 @@
         "publicacion": "",
         "titulo_fuente": "Ganancias de los bancos a octubre de 2026 llegaron a $14,16 billones y crecieron 29,5 %; así quedó el ranking",
         "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "Los tributos que le aportaron $8 billones a Colombia y tendrían fin",
-        "url": "https://www.valoraanalitik.com/los-impuestos-que-le-dejaron-8-billones-a-colombia-y-podrian-desaparecer/",
-        "resumen": "Los impuestos saludables ya recaudaron $8,17 billones, pero una iniciativa busca eliminarlos. Su futuro también se juega en la Ley de Rescate Económico.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Los impuestos que le dejaron $8 billones a Colombia y podrían desaparecer",
-        "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "Gobierno informa inversiones en agua potable, vías y vivienda para Antioquia: estos son los proyectos",
-        "url": "https://www.valoraanalitik.com/gobierno-anuncia-inversiones-en-agua-potable-vias-y-vivienda-para-antioquia-estos-son-los-proyectos/",
-        "resumen": "De la Espriella anunció que El Sable, el acueducto del Eje Bananero, tiene sus recursos asegurados gracias a las rentas de Hidroituango y del IDEA.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno anuncia inversiones en agua potable, vías y vivienda para Antioquia: estos son los proyectos",
-        "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "Las ganancias del sistema financiero para sus usuarios bajaron 35 % de enero a octubre y sumaron $67 billones",
-        "url": "https://www.valoraanalitik.com/rendimientos-sistema-financiero-clientes-octubre/",
-        "resumen": "A octubre de 2025, se reportaron utilidades de recursos de terceros por $104,52 billones. Fondos de pensiones, los que más rendimientos logran.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Rendimientos del sistema financiero a sus clientes cayeron 35 % entre enero y octubre; llegaron a $67 billones",
-        "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "Alerta: Moody’s bajó la perspectiva de Colombia a negativa y conservó la nota en grado de inversión",
-        "url": "https://www.valoraanalitik.com/atencion-moodys-rebajo-la-perspectiva-de-colombia-a-negativa-pero-mantuvo-la-calificacion-en-grado-de-inversion/",
-        "resumen": "Advierte que el ajuste fiscal del Gobierno De La Espriella podría quedarse corto para frenar el ritmo de endeudamiento.",
-        "autor": "",
-        "subseccion": "Monedas",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Moody’s rebajó la perspectiva de Colombia a negativa, pero mantuvo la calificación en grado de inversión",
-        "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "Gremios critican tratado comercial con EE. UU. y alertan peligros para leche, pollo y arroz",
-        "url": "https://www.valoraanalitik.com/gremios-cuestionan-acuerdo-comercial-con-estados-unidos-y-advierten-riesgos-para-arroz-pollo-y-lacteos/",
-        "resumen": "El ART coexistirá con el Tratado de Libre Comercio (TLC) entre Colombia y Estados Unidos, vigente desde el 15 de mayo de 2012.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Gremios cuestionan acuerdo comercial con Estados Unidos y advierten riesgos para arroz, pollo y lácteos",
-        "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "Centro oncológico expande sus servicios en el país con nueva infraestructura y terapias avanzadas",
-        "url": "https://www.valoraanalitik.com/instituto-oncologico-amplia-su-operacion-en-colombia-con-nueva-sede-y-tratamientos-especializados/",
-        "resumen": "La nueva sede ofrecerá 12 servicios especializados y tratamientos contra el cáncer. Conozca qué atención estará disponible y cómo funcionará.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Instituto oncológico amplía su operación en Colombia con nueva sede y tratamientos especializados",
-        "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "Gustavo Turquia asume la gerencia general de Visa en Colombia para fomentar los pagos digitales",
-        "url": "https://www.valoraanalitik.com/gustavo-turquia-nuevo-gerente-visa-colombia/",
-        "resumen": "Turquia asume este rol después de liderar durante tres años el negocio de Visa en República Dominicana.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Gustavo Turquia es el nuevo gerente general de Visa para Colombia; impulsará los pagos digitales",
-        "capturado": "2026-12-17T16:00:21-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Denarius Metals hara perforaciones de 12.000 metros en Espana para impulsar su iniciativa aurifera",
+        "url": "https://www.valoraanalitik.com/denarius-metals-espana-proyecto-oro-2027/",
+        "resumen": "Denarius vendió US$16,5 millones con Zancudo hasta septiembre y espera tener lista su nueva planta a comienzos de 2027.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Denarius Metals perforará 12.000 metros en España para avanzar en su proyecto de oro",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
+      {
+        "titulo": "Dolar en Colombia se desploma tras aprobacion de reforma tributaria: ya ha perdido $34 al inicio de este lunes",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-desploma-tras-aprobacion-de-reforma-tributaria-ya-ha-perdido-34-al-inicio-de-este-lunes/",
+        "resumen": "El mercado asimila tanto el aval legislativo a la reforma tributaria como el alza de 25 puntos a las tasas de interés.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia se desploma tras aprobación de reforma tributaria: ya ha perdido $34 al inicio de este lunes",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
+      {
+        "titulo": "Kapital consigue recursos por US$80 millones para incrementar prestamos a pymes en Colombia",
+        "url": "https://www.valoraanalitik.com/kapital-us80-millones-credito-colombia/",
+        "resumen": "La fintech, que se encuentra en proceso para ser compañía de financiamiento, ha financiado a más de 1.800 empresas en el país desde 2022.",
+        "autor": "",
+        "subseccion": "Bancarias",
+        "publicacion": "",
+        "titulo_fuente": "Kapital obtiene financiación por US$80 millones para ampliar crédito a pymes en Colombia",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
+      {
+        "titulo": "Brookfield cede su control mayoritario en Vanti: ISQ Sabana Holdings sera el nuevo socio de la gasifera en Colombia",
+        "url": "https://www.valoraanalitik.com/brookfield-vende-su-participacion-mayoritaria-en-vanti-isq-sabana-holdings-sera-el-nuevo-inversionista-de-la-empresa-de-gas-en-colombia/",
+        "resumen": "El fondo canadiense acordó la venta de cerca del 75 % de las acciones de Vanti, uno de los principales jugadores del sector de gas en Colombia.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Brookfield vende su participación mayoritaria en Vanti: ISQ Sabana Holdings será el nuevo inversionista de la empresa de gas en Colombia",
+        "capturado": "2026-12-21T10:59:24-05:00"
+      },
       {
         "titulo": "Visa patrocinará el retorno de Rawayana al territorio venezolano previsto para 2027",
         "url": "https://www.valoraanalitik.com/visa-sera-nuevo-patrocinador-de-rawayana-para-su-regreso-a-venezuela-en-2027/",
@@ -1164,46 +1204,6 @@
         "subseccion": "Infraestructura",
         "publicacion": "",
         "titulo_fuente": "Grupo Argos, Gobierno, Antioquia y aliados entregaron nuevo colegio e iniciaron la construcción del alcantarillado de Nueva Colonia",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Atención | Salario mínimo en Colombia aumentará 10,1 % para 2027: se ubicará en $2.222.000 con auxilio de transporte",
-        "url": "https://www.valoraanalitik.com/atencion-salario-minimo-en-colombia-subira-11-para-2027-quedara-en-1-943-505/",
-        "resumen": "El aumento se logra por acuerdo entre las partes, tras tres años de que diera solo por decreto.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Salario mínimo en Colombia subirá 10,1 % para 2027: quedará en $2.222.000 con auxilio de transporte",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Así será el cambio de Presto bajo la administración de Nutresa (Gilinski); recupera su logo tradicional y modifica el menú",
-        "url": "https://www.valoraanalitik.com/presto-control-nutresa-gilinski-logo/",
-        "resumen": "A menos de 45 días después del rescate de la cadena de restaurantes, la marca presenta sus apuestas en la nueva administración.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Así será la transformación de Presto bajo el control de Nutresa (Gilinski); rescata su logo original y ajusta el menú",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Gobierno presenta paquete de acciones para quitar obstáculos a proyectos estratégicos en Colombia",
-        "url": "https://www.valoraanalitik.com/gobierno-lanza-paquete-de-medidas-para-eliminar-trabas-a-proyectos-estrategicos-en-colombia/",
-        "resumen": "Los avances y compromisos del encuentro serán retomados en las mesas de destrabe y en las reuniones regionales de Misión Crecer Regiones.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno lanza paquete de medidas para eliminar trabas a proyectos estratégicos en Colombia",
-        "capturado": "2026-12-16T00:46:43-05:00"
-      },
-      {
-        "titulo": "Fitch señala que El Niño aumenta riesgos energéticos en Colombia y detalla las firmas más vulnerables",
-        "url": "https://www.valoraanalitik.com/fitch-advierte-el-nino-eleva-riesgos-del-sector-electrico-colombiano-y-estas-son-las-empresas-mas-expuestas/",
-        "resumen": "La agencia dice que las generadoras aún tienen margen para resistir la sequía, pero ese colchón podría reducirse rápidamente.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Fitch advierte: El Niño eleva riesgos del sector eléctrico colombiano y estas son las empresas más expuestas",
         "capturado": "2026-12-16T00:46:43-05:00"
       }
     ]
