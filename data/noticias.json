@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-22T06:13:31-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-22T13:09:33-05:00",
+  "nuevos_en_esta_corrida": 22,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Cobro de automotores 2027: conozca las nuevas bases para liquidar el monto a cancelar",
+        "url": "https://www.valoraanalitik.com/impuesto-vehicular-2027-estos-son-los-nuevos-valores-para-calcular-cuanto-debe-pagar/",
+        "resumen": "El impuesto vehicular tendrá nuevos rangos de valor en 2027. La cifra que determina cuánto debe pagar cada propietario ya quedó definida.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Impuesto vehicular 2027: estos son los nuevos valores para calcular cuánto debe pagar",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Firma Lovelytics, de origen colomboargentino, comprada por compañía del S&P 500 por US$525 millones",
+        "url": "https://www.valoraanalitik.com/lovelytics-tecnologica-adquirida-sp-500/",
+        "resumen": "Lovelytics venía de surtir un proceso de fusión en enero de 2025. Desde entonces la compañía había crecido en un 118 %.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Tecnológica Lovelytics, con raíces colomboargentinas, es adquirida por empresa del S&P 500 en una transacción por US$525 millones",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Sectores vulnerables quedarían exentos de IVA según nuevo plan piloto del Gobierno De la Espriella",
+        "url": "https://www.valoraanalitik.com/poblaciones-vulnerables-no-pagarian-iva-con-nuevo-plan-piloto-que-preparara-el-gobierno-de-la-espriella/",
+        "resumen": "Gobierno reglamentará piloto de IVA Cero para población vulnerable tras aprobación de la Ley de Rescate Económico.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Poblaciones vulnerables no pagarían IVA con nuevo plan piloto que preparará el Gobierno De la Espriella",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Inscribir un signo distintivo subirá de precio en Colombia: estas son las tarifas para 2027",
+        "url": "https://www.valoraanalitik.com/registrar-una-marca-sera-mas-costoso-en-colombia-estas-son-las-nuevas-tarifas-de-2027/",
+        "resumen": "Registrar una marca exige revisar algo más que el costo inicial: la SIC fijó cobros distintos según el trámite, el número de clases y el canal de solicitud.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Registrar una marca será más costoso en Colombia: estas son las nuevas tarifas de 2027",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Esteban Botero Álvarez asume como nuevo presidente de la Financiera de Desarrollo Nacional FDN",
+        "url": "https://www.valoraanalitik.com/esteban-botero-alvarez-nuevo-presidente-de-la-financiera-de-desarrollo-nacional/",
+        "resumen": "El ejecutivo liderará una de las entidades financieras más importantesen estructuración, asesoría y financiación de megaproyectos.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Esteban Botero Álvarez es el nuevo presidente de la Financiera de Desarrollo Nacional (FDN)",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Bienes y servicios sujetos a gravámenes desde 2027 en el país",
+        "url": "https://www.valoraanalitik.com/los-productos-y-servicios-que-tendran-nuevos-impuestos-en-colombia-a-partir-de-2027/",
+        "resumen": "La Ley de Rescate prepara cambios que llegarán al bolsillo por distintas vías. Hay productos de consumo diario y servicios que tendrán nuevos impuestos.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Los productos y servicios que tendrán nuevos impuestos en Colombia a partir de 2027",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Administración nacional revela prueba piloto arrocera en La Mojana y perdón de pasivos",
+        "url": "https://www.valoraanalitik.com/gobierno-anuncia-piloto-para-sembrar-20-000-hectareas-de-arroz-en-la-mojana-y-condonara-deudas/",
+        "resumen": "Tras acuerdo con EE. UU., Gobierno anuncia piloto de 20.000 hectáreas de arroz en La Mojana.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno anuncia piloto para sembrar 20.000 hectáreas de arroz en La Mojana y condonará deudas",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Nación obtiene arancel cero para dieciséis bienes en El Salvador e incrementa su mercado",
+        "url": "https://www.valoraanalitik.com/colombia-logra-arancel-cero-para-16-productos-en-el-salvador-y-amplia-su-acceso-comercial/",
+        "resumen": "Actualmente, los bienes incluidos en la negociación pagan un arancel promedio del 18 %.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Colombia logra arancel cero para 16 productos en El Salvador y amplía su acceso comercial",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Crecimiento de aportes parafiscales empresariales desde 2027 elevará el costo laboral",
+        "url": "https://www.valoraanalitik.com/asi-aumentaran-pagos-de-parafiscales-para-las-empresas-2027/",
+        "resumen": "Los empresarios tendrán que pagar mayores cotizaciones para empleados que tengan ingresos superiores a 3 salarios mínimos.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Así aumentarán los pagos de parafiscales para las empresas desde 2027: costos de contratar subirán con fuerza",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio inicia al alza a la espera de la tributaria y medidas de la banca central",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-a-la-espera-de-efectos-de-la-reforma-tributaria-y-decisiones-de-bancos-centrales/",
+        "resumen": "Esto es lo que mueve al dólar en Colombia al inicio de la jornada de este 22 de diciembre.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia arranca al alza a la espera de efectos de la reforma tributaria y decisiones de bancos centrales",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Premercado | Variación mixta en acciones por veto de EE. UU. a chips y alza del crudo debido a conflicto en Medio Oriente",
+        "url": "https://www.valoraanalitik.com/premercado-bolsas-mixtas-ante-restricciones-de-ee-uu-a-chips-y-repunte-del-petroleo-por-tensiones-en-oriente-medio/",
+        "resumen": "Irán amplió su campaña contra el transporte marítimo comercial, atacando embarcaciones involucradas en transferencias de crudo.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Bolsas mixtas ante restricciones de EE. UU. a chips y repunte del petróleo por tensiones en Oriente Medio",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Aumenta la fricción entre Estados Unidos y Cuba: demócratas señalan a Trump de planear una incursión armada",
+        "url": "https://www.valoraanalitik.com/crece-la-tension-entre-estados-unidos-y-cuba-democratas-acusan-a-trump-de-preparar-una-intervencion-militar/",
+        "resumen": "Reviven las alertas sobre una posible intervención de Estados Unidos en Cuba.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Crece la tensión entre Estados Unidos y Cuba: demócratas acusan a Trump de preparar una intervención militar",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
       {
         "titulo": "El costo del crédito en Colombia debiera elevarse a lo largo del 2027 de materializarse tales amenazas",
         "url": "https://www.valoraanalitik.com/tasas-de-interes-en-colombia-tendrian-que-volver-a-subir-durante-todo-el-2027-si-se-cumplen-estos-riesgos/",
@@ -483,129 +603,109 @@
         "publicacion": "",
         "titulo_fuente": "Iniciaron obras del puente río Fundación, Magadalena: tendrá inversión de $44.564 millones",
         "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Fabricato progresa en su reestructuración y alista la entrega de su pacto a los acreedores",
-        "url": "https://www.valoraanalitik.com/fabricato-reorganizacion-acuerdo-acreedores/",
-        "resumen": "La empresa textil pedirá a sus accionistas aval para suspender temporalmente el proceso en la SuperSociedades, mientras se aprueba el cálculo actuarial.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Fabricato avanza en su reorganización y se prepara para presentar acuerdo ante acreedores",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Canacol firma tratos con nueve empresas y dialoga por el contrato de Cerro Matoso",
-        "url": "https://www.valoraanalitik.com/canacol-logra-acuerdos-sigue-negociando/",
-        "resumen": "La SuperSociedades aplazó la audiencia para reconocer las órdenes canadienses que autorizaron terminar 19 contratos de suministro y transporte de gas.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Canacol logra acuerdos con nueve compañías y sigue negociando contrato para Cerro Matoso: estos son los detalles",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Ministerio de Hacienda de Colombia finaliza la agenda de subastas de TES largos de 2026",
-        "url": "https://www.valoraanalitik.com/minhacienda-de-colombia-culmina-el-programa-de-subastas-de-tes-de-largo-plazo-de-2026/",
-        "resumen": "Durante el transcurso de 2026, las emisiones acumuladas a través de este mecanismo alcanzaron un total de $82,1 billones en TES de largo plazo.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "MinHacienda de Colombia culmina el programa de subastas de TES de largo plazo de 2026",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "MinHacienda concluyó subastas de TES de largo plazo de 2026 por un total de $82,1 billones",
-        "url": "https://www.valoraanalitik.com/minhacienda-termino-subastas-de-tes-de-largo-plazo-2026-emisiones-821-billones/",
-        "resumen": "Las operaciones se reanudarán el próximo 6 de enero de 2027 con una colocación en UVR, según el Gobierno.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Ministerio de Hacienda terminó subastas de TES de largo plazo de 2026 con emisiones por $82,1 billones",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Director del BanRep dice que la tributaria es clave pero el déficit nacional sigue siendo enorme",
-        "url": "https://www.valoraanalitik.com/gerente-banrep-destaca-reforma-tributaria-advierte-desajuste-es-muy-grande/",
-        "resumen": "Leonardo Villar señaló que los recortes al proyecto que fue radicado inicialmente por el Ejecutivo obligarán a evaluar nuevas medidas en el futuro.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Gerente del BanRep: reforma tributaria es un paso clave, pero el desajuste de Colombia sigue siendo “muy grande”",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "El valor invisible del sueldo básico: aportes de las pymes por su personal en el año 2027",
-        "url": "https://www.valoraanalitik.com/el-costo-oculto-del-salario-minimo-lo-que-deberan-pagar-las-pequenas-empresas-por-sus-trabajadores-en-2027/",
-        "resumen": "El salario mínimo de 2027 elevará los costos de las pequeñas empresas. Un análisis advierte que sus utilidades caerían casi a la mitad si no ajustan finanzas.",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "El costo oculto del salario mínimo: lo que deberán pagar las pequeñas empresas por sus trabajadores en 2027",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio termina debajo de $3.450 antes del fallo sobre tipos de interés en Colombia",
-        "url": "https://www.valoraanalitik.com/dolar-cierra-la-semana-por-debajo-de-los-3-450-previo-a-la-decision-de-tasas-de-interes-en-colombia/",
-        "resumen": "La divisa estadounidense cerró el balance semanal con un retroceso acumulado de $60,10 respecto al cierre del pasado viernes ($3.489,10).",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar cierra la semana por debajo de los $3.450 previo a la decisión de tasas de interés en Colombia",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Importante | Jefe del BanRep avisa de más presión inflacionaria y alza de tasas globales",
-        "url": "https://www.valoraanalitik.com/relevante-gerente-banrep-advierte-mayores-presiones-para-la-inflacion-y-expectativa-de-tasas-mas-altas-en-el-mundo/",
-        "resumen": "Villar advierte factores que pueden conducir a mecanismos de indexación, a niveles de inflación más altos de lo que estaba previsto.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Gerente BanRep advierte mayores presiones para la inflación y expectativa de tasas más altas en el mundo",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Alerta | BanRep asombra a inversores al subir los tipos de interés hasta el 12,50 por ciento",
-        "url": "https://www.valoraanalitik.com/banco-de-la-republica-define-tasas-de-interes-ultima-reunion-del-2026/",
-        "resumen": "Más del 60 % de las entidades consultadas por ANIF preveía que los tipos se mantendrían en el nivel actual.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Banco de la República sorprende al mercado con aumento de tasas de interés a 12,50 %",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "En vivo | Cámara de Representantes comienza sesión clave para finalizar el debate de la reforma tributaria",
-        "url": "https://www.valoraanalitik.com/en-vivo-camara-de-representantes-vota-la-reforma-tributaria/",
-        "resumen": "Entre las sesiones del miércoles y el jueves de esta semana la corporación logró evacuar y aprobar el 50 % del articulado.",
-        "autor": "",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "",
-        "titulo_fuente": "En vivo | Cámara de Representantes inicia la jornada decisiva para concluir el trámite de la reforma tributaria",
-        "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella alista nueva norma para definir los beneficiarios de la pensión de invalidez",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-prepara-nueva-regulacion-para-determinar-quien-puede-recibir-una-pension-de-invalidez/",
-        "resumen": "La pensión de invalidez depende de una calificación médica y laboral. El Gobierno De la Espriella prepara cambios que podrían modificar esta evaluación.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella prepara nueva regulación para determinar quién puede recibir una pensión de invalidez",
-        "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Así cambiarían los pagos a salud de independientes según la reforma tributaria: quiénes abonarán más",
-        "url": "https://www.valoraanalitik.com/asi-quedarian-los-aportes-a-salud-de-independientes-con-la-reforma-tributaria-quienes-pagarian-mas/",
-        "resumen": "La reforma tributaria definió los compromisos que tendrán los trabajadores independientes en Colombia.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Así quedarían los aportes a salud de independientes con la reforma tributaria: ¿quiénes pagarían más?",
-        "capturado": "2026-12-18T13:18:21-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "KRINGS intensifica su crecimiento regional y apunta a llegar a Costa Rica y Panamá",
+        "url": "https://www.valoraanalitik.com/krings-acelera-su-expansion-en-latinoamerica-planea-incursionar-en-panama-y-costa-rica/",
+        "resumen": "La firma se especializa en el diseño y provisión de sistemas metálicos de entibación destinados a contener y proteger excavaciones.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "KRINGS acelera su expansión en Latinoamérica; planea incursionar en Panamá y Costa Rica",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Firma del S&P 500 compra por US$525 millones a Lovelytics, de origen colomboargentino",
+        "url": "https://www.valoraanalitik.com/lovelytics-tecnologica-adquirida-sp-500/",
+        "resumen": "Lovelytics venía de surtir un proceso de fusión en enero de 2025. Desde entonces la compañía había crecido en un 118 %.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Tecnológica Lovelytics, con raíces colomboargentinas, es adquirida por empresa del S&P 500 en una transacción por US$525 millones",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella prepara plan piloto para eximir de IVA a sectores vulnerables",
+        "url": "https://www.valoraanalitik.com/poblaciones-vulnerables-no-pagarian-iva-con-nuevo-plan-piloto-que-preparara-el-gobierno-de-la-espriella/",
+        "resumen": "Gobierno reglamentará piloto de IVA Cero para población vulnerable tras aprobación de la Ley de Rescate Económico.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Poblaciones vulnerables no pagarían IVA con nuevo plan piloto que preparará el Gobierno De la Espriella",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Nuevas tarifas para el registro de marcas en Colombia encarecen el trámite en 2027",
+        "url": "https://www.valoraanalitik.com/registrar-una-marca-sera-mas-costoso-en-colombia-estas-son-las-nuevas-tarifas-de-2027/",
+        "resumen": "Registrar una marca exige revisar algo más que el costo inicial: la SIC fijó cobros distintos según el trámite, el número de clases y el canal de solicitud.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Registrar una marca será más costoso en Colombia: estas son las nuevas tarifas de 2027",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "La Financiera de Desarrollo Nacional (FDN) designa a Esteban Botero Álvarez como su presidente",
+        "url": "https://www.valoraanalitik.com/esteban-botero-alvarez-nuevo-presidente-de-la-financiera-de-desarrollo-nacional/",
+        "resumen": "El ejecutivo liderará una de las entidades financieras más importantesen estructuración, asesoría y financiación de megaproyectos.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Esteban Botero Álvarez es el nuevo presidente de la Financiera de Desarrollo Nacional (FDN)",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Cantidad de peajes hacia la Feria de Cali y ahorro de tiempo en ellos usando un dispositivo electrónico",
+        "url": "https://www.valoraanalitik.com/cuantos-peajes-hay-para-llegar-a-la-feria-de-cali-y-como-ahorrar-tiempo-en-ellos-con-un-dispositivo-electronico/",
+        "resumen": "Flypass recuerda a conductores que con su tag pueden pagar peajes y parqueaderos sin detenerse.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "¿Cuántos peajes hay para llegar a la Feria de Cali y cómo ahorrar tiempo en ellos con un dispositivo electrónico?",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Gobierno lanza prueba piloto para cultivar 20.000 hectáreas de arroz en La Mojana y perdonará deudas",
+        "url": "https://www.valoraanalitik.com/gobierno-anuncia-piloto-para-sembrar-20-000-hectareas-de-arroz-en-la-mojana-y-condonara-deudas/",
+        "resumen": "Tras acuerdo con EE. UU., Gobierno anuncia piloto de 20.000 hectáreas de arroz en La Mojana.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno anuncia piloto para sembrar 20.000 hectáreas de arroz en La Mojana y condonará deudas",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Cámara de Comercio de Medellín proyecta que la economía antioqueña crecería cerca de 2,5 % en 2026 y expone perspectivas de 2027",
+        "url": "https://www.valoraanalitik.com/economia-de-antioquia-creceria-cerca-de-25-en-2026-estima-la-camara-de-comercio-de-medellin-revela-perspectivas-2027/",
+        "resumen": "Al cierre del año se identifican señales positivas en algunos indicadores que respaldan las perspectivas de crecimiento del departamento.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Economía de Antioquia crecería cerca de 2,5 % en 2026, estima la Cámara de Comercio de Medellín; revela perspectivas 2027",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "Colombia alcanza arancel cero para 16 bienes en El Salvador y expande su entrada comercial",
+        "url": "https://www.valoraanalitik.com/colombia-logra-arancel-cero-para-16-productos-en-el-salvador-y-amplia-su-acceso-comercial/",
+        "resumen": "Actualmente, los bienes incluidos en la negociación pagan un arancel promedio del 18 %.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Colombia logra arancel cero para 16 productos en El Salvador y amplía su acceso comercial",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
+      {
+        "titulo": "De esta manera subirán los pagos parafiscales empresariales desde 2027 y los costos de contratación se elevarán con fuerza",
+        "url": "https://www.valoraanalitik.com/asi-aumentaran-pagos-de-parafiscales-para-las-empresas-2027/",
+        "resumen": "Los empresarios tendrán que pagar mayores cotizaciones para empleados que tengan ingresos superiores a 3 salarios mínimos.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Así aumentarán los pagos de parafiscales para las empresas desde 2027: costos de contratar subirán con fuerza",
+        "capturado": "2026-12-22T13:09:33-05:00"
+      },
       {
         "titulo": "ProBarranquilla promueve 19 iniciativas de inversión por más de US$605 millones y apoya 48 eventos en 2026",
         "url": "https://www.valoraanalitik.com/probarranquilla-impulsa-19-proyectos-de-inversion-por-mas-de-us605-millones-y-acompana-48-eventos-en-2026/",
@@ -1105,106 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Ahora | Ecopetrol revela plan 2027-2030 con foco en gas, fracking y producción con mayor crecimiento financiero",
         "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Colombia y Estados Unidos pactan tratado comercial para quitar aranceles a bienes esenciales",
-        "url": "https://www.valoraanalitik.com/colombia-ee-uu-logran-acuerdo-comercial-eliminar-aranceles-productos-clave/",
-        "resumen": "Cerca de US$2.100 millones en exportaciones colombianas dejarán de pagar el arancel recíproco del 12,5 %, informó el presidente.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Ahora | Colombia y EE. UU. logran acuerdo comercial para eliminar aranceles a productos clave",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Congreso avala los primeros 14 artículos de la reforma tributaria de De la Espriella: conoce los detalles",
-        "url": "https://www.valoraanalitik.com/arranca-votacion-definitiva-de-la-reforma-tributaria-de-de-la-espriella/",
-        "resumen": "El Congreso tiene hasta el 21 de diciembre para aprobar el proyecto, luego de que se convocara a sesiones extraordinarias.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Congreso aprueba los primeros 14 artículos de la reforma tributaria de De la Espriella: estos son los detalles",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Bia pasa de comercializadora de energía a grupo empresarial del sector eléctrico nacional",
-        "url": "https://www.valoraanalitik.com/bia-holding-sector-electrico-colombiano/",
-        "resumen": "El recién creado conglomerado tendrá tres líneas de negocio y apunta a duplicar su negocio retail, que ya tiene 4.200 usuarios.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Bia evoluciona de comercializadora de energía a holding en el sector eléctrico colombiano",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Aulas dotadas y energía solar: este es el colegio inaugurado por Grupo Argos y aliados en Nueva Colonia",
-        "url": "https://www.valoraanalitik.com/ambientes-especializados-y-tecnologia-solar-asi-es-el-colegio-que-entregaron-grupo-argos-y-aliados-en-nueva-colonia/",
-        "resumen": "La infraestructura entrará en funcionamiento en enero de 2027, beneficiando a 720 niños y jóvenes del territorio.",
-        "autor": "",
-        "subseccion": "Grupo argos",
-        "publicacion": "",
-        "titulo_fuente": "Ambientes especializados y tecnología solar: así es el colegio que entregaron Grupo Argos y aliados en Nueva Colonia",
-        "capturado": "2026-12-16T18:22:59-05:00"
-      },
-      {
-        "titulo": "Firma nacional quintuplicó sus ventas y apunta a la expansión por América Latina",
-        "url": "https://www.valoraanalitik.com/empresa-colombiana-que-multiplico-por-cinco-su-negocio-va-mercado-latinomaericano/",
-        "resumen": "La compañía se llama Reizen Connections y permite alquilar carros y embarcaciones. Ya tienen presencia en varias ciudades de Colombia y alistan su expansión.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "La empresa colombiana que multiplicó por cinco su negocio y ahora va por el mercado latinoamericano",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Toyota confirma desembolso de US$1.300 millones para construir la planta Zárate 2 en Argentina",
-        "url": "https://www.valoraanalitik.com/toyota-anuncia-inversion-de-us1-300-millones-para-su-nueva-planta-zarate-2-en-argentina/",
-        "resumen": "Toyota construirá una nueva fábrica en Argentina, donde producirá la Tacoma híbrida y fortalecerá su operación en América Latina.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Toyota anuncia inversión de US$1.300 millones para su nueva planta Zárate 2 en Argentina",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Grupo Sura expone resultados de 2026: eventos clave en su gestión financiera y comercial",
-        "url": "https://www.valoraanalitik.com/grupo-sura-presenta-balance-de-2026-hitos-que-marcaron-su-desempeno-financiero-y-fortalecieron-su-negocio/",
-        "resumen": "Durante 2026, Grupo Sura avanzó en rentabilidad, generación de valor y gestión disciplinada del capital.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Grupo Sura presenta balance de 2026: hitos que marcaron su desempeño financiero y fortalecieron su negocio",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Vivir rodeado de naturaleza: el proyecto de vivienda de Jaramillo Mora al occidente de Cali",
-        "url": "https://www.valoraanalitik.com/habitar-entre-la-naturaleza-la-nueva-apuesta-residencial-de-jaramillo-mora-al-oeste-de-cali/",
-        "resumen": "Su desarrollo representa la oportunidad de incorporar una nueva pieza arquitectónica que reconozca los valores de arquitectura, topografía y vegetación.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Habitar entre la naturaleza: la nueva apuesta residencial de Jaramillo Mora al Oeste de Cali",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "Ecopetrol percibirá en efectivo $1,56 billones pendientes del Gobierno por subsidios de combustibles",
-        "url": "https://www.valoraanalitik.com/ecopetrol-recibira-en-efectivo-156-billones-que-le-adeuda-el-gobierno-por-subsidios-a-combustibles/",
-        "resumen": "El saldo corresponde a las obligaciones del FEPC con Ecopetrol y Reficar por el primer trimestre de 2025.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Ecopetrol recibirá en efectivo $1,56 billones que le adeuda el Gobierno por subsidios a combustibles",
-        "capturado": "2026-12-16T11:56:12-05:00"
-      },
-      {
-        "titulo": "SIC sanciona a Claro con 2809 millones de pesos por llamar a clientes de la competencia sin permiso",
-        "url": "https://www.valoraanalitik.com/sic-multa-a-claro-con-2-809-millones-por-contactar-a-usuarios-de-otros-operadores-sin-autorizacion/",
-        "resumen": "La Autoridad de Protección de Datos Personales estableció que Claro utilizaba procesos de depuración de la base de datos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "SIC multa a Claro con $2.809 millones por contactar a usuarios de otros operadores sin autorización",
-        "capturado": "2026-12-16T00:46:43-05:00"
       }
     ]
   }
