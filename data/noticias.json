@@ -1,9 +1,89 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-22T13:09:33-05:00",
-  "nuevos_en_esta_corrida": 22,
+  "actualizado": "2026-12-22T18:28:19-05:00",
+  "nuevos_en_esta_corrida": 13,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "The New York Times revela mayor despliegue militar de EE. UU. hacia Cuba con tropas y vuelos de vigilancia",
+        "url": "https://www.valoraanalitik.com/ee-uu-intensifica-planes-militares-contra-cuba-con-mas-vuelos-de-vigilancia-y-traslado-de-tropas-ny-times/",
+        "resumen": "Según un análisis publicado por The New York Times, la estrategia estadounidense busca aumentar la presión psicológica y política sobre Cuba.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "EE. UU. intensifica planes militares contra Cuba con más vuelos de vigilancia y traslado de tropas: NY Times",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Facultades extraordinarias permitirán al Ejecutivo reformar el Estado tras aprobarse la Ley de Rescate",
+        "url": "https://www.valoraanalitik.com/gobierno-avanzara-en-reforma-del-estado-con-facultades-extraordinarias-tras-aprobacion-de-ley-de-rescate/",
+        "resumen": "Gobierno alista recorte de cargos públicos y trámites con facultades extraordinarias.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno avanzará en reforma del Estado con facultades extraordinarias tras aprobación de Ley de Rescate",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Cierre del Ministerio de la Igualdad genera gastos de $3.900 millones y ahorros por casi $700.000 millones",
+        "url": "https://www.valoraanalitik.com/liquidacion-del-ministerio-de-la-igualdad-logra-ahorros-por-casi-700-000-millones-y-costos-de-3-900-millones/",
+        "resumen": "La liquidación del Ministerio de Igualdad avanza con la supresión del 68,95 % de los cargos y 55 denuncias por presuntas irregularidades.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Liquidación del Ministerio de la Igualdad logra ahorros por casi $700.000 millones y costos de $3.900 millones",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Cuentas del salario mínimo para 2027 indican que las compañías pagarán más de $3 millones por empleado",
+        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-empresas-tendran-que-pagar-mas-de-3-millones-por-cada-trabajador-estas-son-las-cuentas/",
+        "resumen": "El salario mínimo de 2027 no será el único gasto de las empresas: aportes, prestaciones y otros costos elevan la cuenta mensual por trabajador.",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo de 2027: empresas tendrán que pagar más de $3 millones por cada trabajador; estas son las cuentas",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Analistas prevén que Colombia requerirá otro ajuste fiscal en 2028 porque la reforma tributaria no alcanzará",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-no-bastara-colombia-necesitara-nuevo-ajuste-fiscal-en-2028-segun-analistas/",
+        "resumen": "La reducción del recaudo esperado frente a la propuesta original obligará al país a tramitar una nueva reforma tributaria o fiscal en 2028.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria no bastará: Colombia necesitará nuevo ajuste fiscal en 2028, según analistas",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Vicepresidente Restrepo acudirá por Colombia a la cumbre del Escudo de las Américas citada por Trump en Mar-a-Lago",
+        "url": "https://www.valoraanalitik.com/vicepresidente-restrepo-representara-colombia-reunion-escudo-de-las-americas/",
+        "resumen": "El encuentro está programado para el próximo 29 de diciembre en la residencia de Mar-a-Lago, en Palm Beach, Florida.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Vicepresidente Restrepo representará a Colombia en reunión del Escudo de las Américas convocada por Trump en Mar-a-Lago",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Administración nacional fija adición presupuestal de regalías 2025-2026 y señala regiones con mayores dineros",
+        "url": "https://www.valoraanalitik.com/gobierno-decreta-adicion-al-presupuesto-de-regalias-de-2025-2026-estos-son-los-departamentos-que-recibiran-mas-recursos/",
+        "resumen": "El Cesar será el departamento que recibirá la mayor cantidad de recursos, con aproximadamente $56.180 millones.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno decreta adición al presupuesto de regalías de 2025-2026: estos son los departamentos que recibirán más recursos",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio en el país aumenta y termina en $3.477 durante la racha alcista del crudo",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-sube-y-cierra-en-3-477-en-medio-del-rally-del-petroleo/",
+        "resumen": "La divisa abrió al alza en $3.450, nivel que funcionó como piso intradiario, y escaló de forma sostenida hasta tocar un techo máximo de $3.497,74.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia sube y cierra en $3.477 en medio del rally del petróleo",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
       {
         "titulo": "Cobro de automotores 2027: conozca las nuevas bases para liquidar el monto a cancelar",
         "url": "https://www.valoraanalitik.com/impuesto-vehicular-2027-estos-son-los-nuevos-valores-para-calcular-cuanto-debe-pagar/",
@@ -523,89 +603,59 @@
         "publicacion": "",
         "titulo_fuente": "DHL apuesta por Colombia: proyecta crecer hasta tres veces más que la economía y revela las nuevas tendencias del comercio exterior",
         "capturado": "2026-12-19T13:14:31-05:00"
-      },
-      {
-        "titulo": "United Airlines expande su presencia en Colombia con Cartagena y expone su estrategia de crecimiento a 2027",
-        "url": "https://www.valoraanalitik.com/united-airlines-amplia-su-operacion-en-colombia-con-cartagena-y-revela-sus-planes-de-expansion-para-2027/",
-        "resumen": "Francisco Trujillo, Colombia country sales manager de United Airlines, explicó las perspectivas de la nueva operación.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "United Airlines amplía su operación en Colombia con Cartagena y revela sus planes de expansión para 2027",
-        "capturado": "2026-12-19T13:14:31-05:00"
-      },
-      {
-        "titulo": "Caminos alternativos por bloqueo total en la Autopista Norte debido a volcamiento de camión con gas",
-        "url": "https://www.valoraanalitik.com/vias-cierre-autopista-norte-camion-gas/",
-        "resumen": "El vehículo movilizaba gas licuado de petróleo (GLP), lo que ha dificultado los trabajos para retirar el combusrtible.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Estas son las vías alternas ante cierre total de la Autopista Norte por volcamiento de camión que transportaba gas",
-        "capturado": "2026-12-19T02:38:53-05:00"
-      },
-      {
-        "titulo": "Manuel Villa, exsecretario privado de Federico Gutiérrez, será el candidato de Creemos a la Alcaldía de Medellín en 2027",
-        "url": "https://www.valoraanalitik.com/manuel-villa-candidato-alcaldia-medellin/",
-        "resumen": "El movimiento tomó la decisión antes de finalizar 2026 para construir una propuesta electoral y buscar acuerdos con otras fuerzas políticas.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Manuel Villa, exsecretario privado de Federico Gutiérrez, será el candidato de Creemos a la Alcaldía de Medellín en 2027",
-        "capturado": "2026-12-18T20:32:24-05:00"
-      },
-      {
-        "titulo": "trii elevará las tarifas por transacciones de títulos valores nacionales desde enero de 2027",
-        "url": "https://www.valoraanalitik.com/trii-aumenta-comisiones-acciones-colombia/",
-        "resumen": "La tarifa fija por compra o venta de títulos de hasta $5,5 millones pasará de $14.875 a $16.500, IVA incluido. La comisión se mantendrá.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "trii aumentará las comisiones por operaciones con acciones colombianas desde enero de 2027",
-        "capturado": "2026-12-18T20:32:24-05:00"
-      },
-      {
-        "titulo": "Cormagdalena entregó el contrato de profundización de la zona portuaria de Barranquilla para 2027, luego de observaciones de entes de control",
-        "url": "https://www.valoraanalitik.com/cormagdalena-dragado-puerto-barranquilla/",
-        "resumen": "Las obras permitirán mantener el canal de acceso durante los primeros siete meses del próximo año.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Cormagdalena adjudicó contrato de dragado del puerto de Barranquilla para 2027, tras reparos de organismos de control",
-        "capturado": "2026-12-18T20:32:24-05:00"
-      },
-      {
-        "titulo": "Colectora, iniciativa energética fundamental para la nación, finalizaría en el primer semestre de 2027",
-        "url": "https://www.valoraanalitik.com/colectora-listo-primer-semestre-2027/",
-        "resumen": "El proyecto permitirá transportar la energía de los parques eólicos y solares que se desarrollen en La Guajira al centro del país.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Colectora, proyecto energético clave para el país, estaría lista en primer semestre de 2027",
-        "capturado": "2026-12-18T20:32:24-05:00"
-      },
-      {
-        "titulo": "Por primera vez, TransMilenio circulará por la Avenida 68: estos son los trayectos nuevos que habilitarán desde el sábado",
-        "url": "https://www.valoraanalitik.com/por-primera-vez-transmilenio-operara-por-la-avenida-68-estos-son-los-nuevos-tramos-que-abriran-desde-el-sabado/",
-        "resumen": "El proyecto contempla 17,07 kilómetros, divididos en nueve grupos de obra, y los demás sectores continuarán en construcción.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Por primera vez, TransMilenio operará por la Avenida 68: estos son los nuevos tramos que abrirán desde el sábado",
-        "capturado": "2026-12-18T20:32:24-05:00"
-      },
-      {
-        "titulo": "Arrancan trabajos del puente río Fundación, Magdalena, con presupuesto de $44.564 millones",
-        "url": "https://www.valoraanalitik.com/iniciaron-obras-del-puente-rio-fundacion-magadalena-tendra-inversion-de-44-564-millones/",
-        "resumen": "Presidente De La Espriella participó en el inicio de las obras del puente que conectará a Fundación y Aracataca.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Iniciaron obras del puente río Fundación, Magadalena: tendrá inversión de $44.564 millones",
-        "capturado": "2026-12-18T17:19:45-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Gobierno usará facultades extraordinarias para reformar el Estado tras aprobarse Ley de Rescate",
+        "url": "https://www.valoraanalitik.com/gobierno-avanzara-en-reforma-del-estado-con-facultades-extraordinarias-tras-aprobacion-de-ley-de-rescate/",
+        "resumen": "Gobierno alista recorte de cargos públicos y trámites con facultades extraordinarias.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno avanzará en reforma del Estado con facultades extraordinarias tras aprobación de Ley de Rescate",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Más de 30 firmas de Brasil irán a Medellín para potenciar negocios en Colombiatex 2027",
+        "url": "https://www.valoraanalitik.com/mas-de-30-empresas-brasilenas-llegaran-a-medellin-para-fortalecer-negocios-en-colombiatex-2027/",
+        "resumen": "Brasil cuenta con una de las cadenas textiles más integradas de Occidente y figura entre los cinco mayores productores del sector en el mundo.",
+        "autor": "",
+        "subseccion": "Conciertos eventos",
+        "publicacion": "",
+        "titulo_fuente": "Más de 30 empresas brasileñas llegarán a Medellín para fortalecer negocios en Colombiatex 2027",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Salario mínimo de 2027: empresas pagarán más de $3 millones por empleado según las cuentas",
+        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-empresas-tendran-que-pagar-mas-de-3-millones-por-cada-trabajador-estas-son-las-cuentas/",
+        "resumen": "El salario mínimo de 2027 no será el único gasto de las empresas: aportes, prestaciones y otros costos elevan la cuenta mensual por trabajador.",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo de 2027: empresas tendrán que pagar más de $3 millones por cada trabajador; estas son las cuentas",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "Declaran estratégico el tungsteno para chips y su hallazgo en Caldas toma relevancia en Colombia",
+        "url": "https://www.valoraanalitik.com/el-tungsteno-clave-en-la-fabricacion-de-chips-colombia-lo-declara-estrategico-y-su-hallazgo-en-caldas-cobra-relevancia/",
+        "resumen": "Cada chip de última generación y cada servidor que sostiene la inteligencia artificial depende del tungsteno para poder fabricarse y operar sin fallas.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "El tungsteno, clave en la fabricación de chips: Colombia lo declara estratégico y su hallazgo en Caldas cobra relevancia",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
+      {
+        "titulo": "FNG supera metas de 2026 con más de $26 billones respaldando créditos para mipymes y emprendedores",
+        "url": "https://www.valoraanalitik.com/fng-supera-metas-2026-millones-de-creditos/",
+        "resumen": "Las microempresas accedieron a créditos por más de $11 billones con el respaldo del FNG.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "FNG supera sus metas de 2026 con más de $26 billones en créditos respaldados para impulsar el crecimiento de los empresarios, emprendedores y MiPymes del país",
+        "capturado": "2026-12-22T18:28:19-05:00"
+      },
       {
         "titulo": "KRINGS intensifica su crecimiento regional y apunta a llegar a Costa Rica y Panamá",
         "url": "https://www.valoraanalitik.com/krings-acelera-su-expansion-en-latinoamerica-planea-incursionar-en-panama-y-costa-rica/",
@@ -1155,56 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Ecopetrol traza su hoja de ruta para 2027: invertirá hasta $25 billones y retomará fuerza en exploración",
         "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Déficit de gas opera a Cerro Matoso al 50%: perjuicios para el país alcanzan los $230.000 millones",
-        "url": "https://www.valoraanalitik.com/falta-de-gas-tiene-a-cerro-matoso-operando-al-50-perdidas-para-colombia-ya-rondan-los-230-000-millones/",
-        "resumen": "La falta de suministro de gas mantiene en riesgo la operación de Cerro Matoso y más de 2.000 empleos.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Falta de gas tiene a Cerro Matoso operando al 50%: pérdidas para Colombia ya rondan los $230.000 millones",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria mantiene subsidio de SOAT a motos y Senado frena alza al diésel y cambios en cajas",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-subsidio-soat-seguira-vigente-senado-tumba-aumentos-diesel-cambios-cajas-compensacion/",
-        "resumen": "Ambas cámaras rechazaron la medida de quitar los subsidios para el seguro obligatorio. Avanza la discusión del articulado.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria: subsidio de SOAT para motos seguirá vigente y Senado tumba aumentos al diésel y cambios en cajas de compensación",
-        "capturado": "2026-12-17T05:26:19-05:00"
-      },
-      {
-        "titulo": "Cervecerías artesanales presentan alternativa frente al nuevo tributo de la reforma fiscal",
-        "url": "https://www.valoraanalitik.com/cervecerias-contrapropuesta-tributaria/",
-        "resumen": "La iniciativa propone tarifas progresivas según el volumen de producción y busca preservar el recaudo sin afectar la competencia en el mercado cervecero.",
-        "autor": "",
-        "subseccion": "Estilo de vida",
-        "publicacion": "",
-        "titulo_fuente": "Cervecerías artesanales lanzan contrapropuesta para nuevo impuesto en reforma tributaria",
-        "capturado": "2026-12-16T22:27:13-05:00"
-      },
-      {
-        "titulo": "Gobierno flexibiliza cargas de renta, salud y parafiscales a naturales en la reforma tributaria",
-        "url": "https://www.valoraanalitik.com/gobierno-cede-reforma-tributaria-alivia-cargas-salud-parafiscales-renta-a-personas-naturales/",
-        "resumen": "El coordinador ponente en Senado reveló que los cambios serán positivos para millones de colombianos y empresas.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Gobierno cede en reforma tributaria: alivia cargas de salud, parafiscales y renta a personas naturales",
-        "capturado": "2026-12-16T22:27:13-05:00"
-      },
-      {
-        "titulo": "Ecopetrol presenta su estrategia 2027-2030 centrada en gas, fracking y alza financiera",
-        "url": "https://www.valoraanalitik.com/ahora-ecopetrol-revela-plan-2027-2030-con-foco-en-gas-fracking-y-produccion-con-mayor-crecimiento-financiero/",
-        "resumen": "La petrolera colombiana prevé llevar la producción como grupo a 1,3 millones de barriles y mejor su margen financiero.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Ahora | Ecopetrol revela plan 2027-2030 con foco en gas, fracking y producción con mayor crecimiento financiero",
-        "capturado": "2026-12-16T18:22:59-05:00"
       }
     ]
   }
