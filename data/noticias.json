@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-21T22:47:42-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-22T06:13:31-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "El costo del crédito en Colombia debiera elevarse a lo largo del 2027 de materializarse tales amenazas",
+        "url": "https://www.valoraanalitik.com/tasas-de-interes-en-colombia-tendrian-que-volver-a-subir-durante-todo-el-2027-si-se-cumplen-estos-riesgos/",
+        "resumen": "De momento, las proyecciones de los analistas señalan que las tasas de interés en Colombia bajarían al 11 % en 2027",
+        "autor": "",
+        "subseccion": "Tasas de interes en colombia",
+        "publicacion": "",
+        "titulo_fuente": "Tasas de interés en Colombia tendrían que volver a subir durante todo el 2027 si se cumplen estos riesgos",
+        "capturado": "2026-12-22T06:13:31-05:00"
+      },
       {
         "titulo": "Visto bueno a reforma tributaria venezolana para reducir tributos, captar capital y traer fondos",
         "url": "https://www.valoraanalitik.com/aprobada-reforma-tributaria-en-venezuela-para-bajar-impuestos-atraer-inversion-y-repatriar-recursos/",
@@ -592,16 +602,6 @@
         "subseccion": "",
         "publicacion": "",
         "titulo_fuente": "Así quedarían los aportes a salud de independientes con la reforma tributaria: ¿quiénes pagarían más?",
-        "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Economía colombiana perdió dinamismo en octubre y registró un crecimiento de solo 0,59 %",
-        "url": "https://www.valoraanalitik.com/actividad-economica-de-colombia-se-desacelero-en-octubre-apenas-crecio-059/",
-        "resumen": "El dato evidencia una desaceleración frente al 1,44 % registrado en septiembre de 2026 y al 3,24 % reportado en octubre de 2025.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Actividad económica de Colombia se desaceleró en octubre: apenas creció 0,59 %",
         "capturado": "2026-12-18T13:18:21-05:00"
       }
     ],
