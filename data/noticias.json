@@ -1,9 +1,99 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-23T13:06:12-05:00",
-  "nuevos_en_esta_corrida": 16,
+  "actualizado": "2026-12-23T18:24:54-05:00",
+  "nuevos_en_esta_corrida": 12,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Efectos de la reforma tributaria gubernamental de De la Espriella sobre la salud",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-del-gobierno-de-la-espriella-asi-impactara-al-sistema-de-salud/",
+        "resumen": "La reforma tributaria del Gobierno De la Espriella busca mover miles de millones hacia la salud. El plan incluye nuevos aportes y cambios en la financiación.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria del Gobierno De la Espriella: así impactará al sistema de salud",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Nutresa planea transformar papeles preferenciales en ordinarios y otra recompra",
+        "url": "https://www.valoraanalitik.com/nutresa-busca-convertir-acciones-preferenciales-en-ordinarias-y-nueva-recompra-de-titulos/",
+        "resumen": "En los primeros días de enero tendrá lugar una Asamblea de Accionistas con el fin de discutir temas clave para los titulares de la compañía.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Nutresa busca convertir acciones preferenciales en ordinarias y nueva recompra de títulos",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella alista modificación para dueños de vivienda en conjuntos",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-prepara-cambio-para-propietarios-de-apartamentos-y-viviendas-en-conjuntos-residenciales/",
+        "resumen": "Propietarios de apartamentos y vivienda en conjuntos tendrían trámites más sencillos. El Gobierno De la Espriella prepara cambios en varios procesos.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella prepara cambio para propietarios de apartamentos y viviendas en conjuntos residenciales",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Altas temperaturas: esto falta para la moderación del calor en territorio colombiano",
+        "url": "https://www.valoraanalitik.com/alta-temperatura-esto-falta-para-que-se-modere-el-calor-en-colombia/",
+        "resumen": "Se prevén menos lluvias en el norte de Suramérica y temperaturas por encima de lo normal en casi todo el planeta.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Alta temperatura: esto falta para que se modere el calor en Colombia",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Fitch señala que la tributaria es un primer paso insuficiente ante la deuda colombiana",
+        "url": "https://www.valoraanalitik.com/exclusivo-fitch-reforma-tributaria-es-un-primer-paso-pero-insuficiente-para-frenar-aumento-de-deuda-en-colombia/",
+        "resumen": "La agencia confirmó la calificación crediticia de Colombia bajo el supuesto de que estas medidas serían aprobadas por el legislativo.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Exclusivo | Fitch: Reforma tributaria es un «primer paso», pero insuficiente para frenar aumento de deuda en Colombia",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio en Colombia cae de tres mil quinientos y finaliza en tres mil cuatrocientos diecinueve",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-aleja-de-los-3-500-y-cierra-en-3-419/",
+        "resumen": "Durante la jornada, la divisa abrió al alza en $3.485 y en las primeras horas tocó un techo máximo de $3.500.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia se aleja de los $3.500 y cierra en $3.419",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Superintendencia indaga contratos del Inder medellinense por doscientos cincuenta y siete mil millones en era Quintero",
+        "url": "https://www.valoraanalitik.com/sic-investiga-contratos-del-inder-de-medellin-por-257-000-millones-durante-alcaldia-de-daniel-quintero/",
+        "resumen": "Seis contratos concentran el 62,2 % del valor revisado, que corresponde a 53 registros suscritos entre 2020 y 2023.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "SIC investiga contratos del INDER de Medellín por $257.000 millones durante alcaldía de Daniel Quintero",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Fondo Monetario avala la Ley de Rescate Económico colombiana para fijar la deuda",
+        "url": "https://www.valoraanalitik.com/fmi-respalda-la-ley-de-rescate-economico-en-colombia-como-un-paso-clave-para-estabilizar-la-deuda/",
+        "resumen": "El pronunciamiento del organismo ratifica el respaldo que la misión técnica de la entidad ya había expresado al término de su visita oficial a Bogotá.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "FMI respalda la Ley de Rescate Económico en Colombia como un paso clave para estabilizar la deuda",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Acerías Paz del Río lanzará acciones por hasta cincuenta mil millones con detalles de valor, plazos y compradores",
+        "url": "https://www.valoraanalitik.com/acerias-paz-del-rio-emitira-acciones-por-hasta-50-000-millones-precio-destinatarios-y-plazos/",
+        "resumen": "La emisión se fijó en $10 porque el Código de Comercio impide colocar acciones por debajo de su valor nominal.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Acerías Paz del Río emitirá acciones por hasta $50.000 millones: precio, destinatarios y plazos",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
       {
         "titulo": "Avenida NQS presentará dos flamantes cierres por trabajos en la primera línea del Metro de Bogotá",
         "url": "https://www.valoraanalitik.com/metro-de-bogota-tendra-dos-nuevos-cierres-en-la-avenida-nqs-por-obras-de-la-linea-1/",
@@ -513,99 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Cayó optimismo sobre desempeño del mercado colombiano, según encuesta de Bank of America; Chile y Perú lideran",
         "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Novedad | Conozca cómo variarán desde 2027 los pagos a salud de independientes y contratistas en la PILA",
-        "url": "https://www.valoraanalitik.com/asi-quedaran-aportes-a-salud-de-independientes-y-contratistas-2027/",
-        "resumen": "Las cotizaciones se harán por rangos de ingresos y también habrá novedades sobre quién debe hacer los pagos.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Así quedarán los aportes a salud de independientes y contratistas desde 2027: ¿qué pasará con la PILA?",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Facultades extraordinarias por seis meses para modificar ministerios y entidades por medio de la tributaria",
-        "url": "https://www.valoraanalitik.com/por-seis-meses-de-la-espriella-podra-eliminar-unir-o-modificar-ministerios-y-entidades-gracias-a-la-tributaria/",
-        "resumen": "La Ley de Rescate contempla seis meses de facultades para que De la Espriella reorganice ministerios, fusionar entidades y modificar plantas de personal.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Por seis meses, De la Espriella podrá eliminar, unir o modificar ministerios y entidades gracias a la tributaria",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "Dólar en Colombia cae fuerte tras luz verde a reforma tributaria y baja 34 pesos al comenzar este lunes",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-desploma-tras-aprobacion-de-reforma-tributaria-ya-ha-perdido-34-al-inicio-de-este-lunes/",
-        "resumen": "El mercado asimila tanto el aval legislativo a la reforma tributaria como el alza de 25 puntos a las tasas de interés.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia se desploma tras aprobación de reforma tributaria: ya ha perdido $34 al inicio de este lunes",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "Nuevas tarifas de aportes en salud para empleados desde 2027 en Colombia aumentarán por reforma tributaria",
-        "url": "https://www.valoraanalitik.com/asi-sera-el-nuevo-descuento-por-salud-a-trabajadores-en-colombia-desde-2027-porcentajes-subiran-por-la-reforma-tributaria/",
-        "resumen": "Los aportes y pagos por salud cambian con la reforma para trabajadores dependientes e independientes; también aumentan para los empleadores",
-        "autor": "",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "",
-        "titulo_fuente": "Así será el nuevo descuento por salud a trabajadores en Colombia desde 2027: Porcentajes subirán por la reforma tributaria",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "ISQ Sabana Holdings adquiere el control accionario de Vanti tras la venta de la participación de Brookfield",
-        "url": "https://www.valoraanalitik.com/brookfield-vende-su-participacion-mayoritaria-en-vanti-isq-sabana-holdings-sera-el-nuevo-inversionista-de-la-empresa-de-gas-en-colombia/",
-        "resumen": "El fondo canadiense acordó la venta de cerca del 75 % de las acciones de Vanti, uno de los principales jugadores del sector de gas en Colombia.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Brookfield vende su participación mayoritaria en Vanti: ISQ Sabana Holdings será el nuevo inversionista de la empresa de gas en Colombia",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "De la Espriella celebró la aprobación de la reforma tributaria y la calificó de iniciativa histórica",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-celebro-aprobacion-de-su-reforma-tributaria-la-califico-como-un-plan-historico/",
-        "resumen": "El presidente sumó otra victoria legislativa con su reforma tributaria que pasará a sanción presidencial.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "De la Espriella celebró aprobación de su reforma tributaria: la calificó como un plan «histórico»",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "Alerta | Este es el contenido íntegro de la reforma tributaria del Gobierno De la Espriella aprobada en el Congreso",
-        "url": "https://www.valoraanalitik.com/atencion-quedo-lista-y-aprobada-la-reforma-tributaria-del-gobierno-de-la-espriella-pasa-a-sancion-presidencial/",
-        "resumen": "La reforma tributaria del gobierno De la Espriella cambia puntos clave sobre la renta a empresas y personas naturales.",
-        "autor": "",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Este es el texto completo de la reforma tributaria del Gobierno De la Espriella que fue aprobada por el Congreso",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "Los dos renglones que impulsarán la economía colombiana en 2027: ¿Producirán puestos de trabajo?",
-        "url": "https://www.valoraanalitik.com/los-dos-sectores-que-van-a-fortalecer-la-economia-de-colombia-en-2027-generaran-empleo/",
-        "resumen": "La economía de Colombia el año entrante va a depender menos del consumo de los hogares y el gasto público",
-        "autor": "",
-        "subseccion": "Pib",
-        "publicacion": "",
-        "titulo_fuente": "Los dos sectores que van a fortalecer la economía de Colombia en 2027: ¿Generarán empleo?",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "Ofertas de trabajo en el Metro de Bogotá con sueldos de hasta 10 millones de pesos",
-        "url": "https://www.valoraanalitik.com/vacantes-de-empleo-para-trabajar-con-el-metro-de-bogota-hay-salarios-de-hasta-10-millones/",
-        "resumen": "Las vacantes de empleo para trabajar con el Metro de Bogotá tienen requisitos específicos y beneficios atractivos.",
-        "autor": "",
-        "subseccion": "Empleos",
-        "publicacion": "",
-        "titulo_fuente": "Vacantes de empleo para trabajar con el Metro de Bogotá: hay salarios de hasta $10 millones",
-        "capturado": "2026-12-20T19:18:05-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Nutresa planea transformar acciones preferenciales a ordinarias y efectuar otra recompra",
+        "url": "https://www.valoraanalitik.com/nutresa-busca-convertir-acciones-preferenciales-en-ordinarias-y-nueva-recompra-de-titulos/",
+        "resumen": "En los primeros días de enero tendrá lugar una Asamblea de Accionistas con el fin de discutir temas clave para los titulares de la compañía.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Nutresa busca convertir acciones preferenciales en ordinarias y nueva recompra de títulos",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Olas de calor: lo que se requiere para que baje la temperatura en el país",
+        "url": "https://www.valoraanalitik.com/alta-temperatura-esto-falta-para-que-se-modere-el-calor-en-colombia/",
+        "resumen": "Se prevén menos lluvias en el norte de Suramérica y temperaturas por encima de lo normal en casi todo el planeta.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Alta temperatura: esto falta para que se modere el calor en Colombia",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
+      {
+        "titulo": "Acerías Paz del Río ofertará acciones hasta por $50.000 millones: valor, plazos y público",
+        "url": "https://www.valoraanalitik.com/acerias-paz-del-rio-emitira-acciones-por-hasta-50-000-millones-precio-destinatarios-y-plazos/",
+        "resumen": "La emisión se fijó en $10 porque el Código de Comercio impide colocar acciones por debajo de su valor nominal.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Acerías Paz del Río emitirá acciones por hasta $50.000 millones: precio, destinatarios y plazos",
+        "capturado": "2026-12-23T18:24:54-05:00"
+      },
       {
         "titulo": "Por esta razón la reforma tributaria amenazaría los empleos de profesionales en Colombia",
         "url": "https://www.valoraanalitik.com/reforma-tributaria-pondria-en-riesgo-nuevos-empleos-para-profesionales-en-colombia-esta-es-la-razon/",
@@ -1175,36 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "En vivo | Congreso retoma debate de reforma tributaria: Senado aprueba votación de casi 50 artículos en bloque y Cámara avanza en discusión",
         "capturado": "2026-12-17T16:00:21-05:00"
-      },
-      {
-        "titulo": "Ingeomega integra drones y tecnología RTK en iniciativa eléctrica antioqueña",
-        "url": "https://www.valoraanalitik.com/ingeomega-incorpora-drones-y-tecnologia-rtk-en-proyecto-electrico-de-antioquia/",
-        "resumen": "El proyecto contempla 72 torres de soporte, tecnología de precisión y la participación de cerca de 180 trabajadores en su ejecución.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Ingeomega incorpora drones y tecnología RTK en proyecto eléctrico de Antioquia",
-        "capturado": "2026-12-17T16:00:21-05:00"
-      },
-      {
-        "titulo": "MinHacienda cree factible aprobar hoy la tributaria y prevé posible ajuste presupuestal en 2027 por bajo recaudo",
-        "url": "https://www.valoraanalitik.com/minhacienda-ve-posible-aprobar-hoy-la-reforma-tributaria-no-descarta-ajuste-presupuestal-en-2027-por-menor-recaudo/",
-        "resumen": "El ministro de Hacienda habló de sus expectativas frente al debate de la reforma tributaria que se reanuda este 17 de diciembre.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "MinHacienda ve posible aprobar hoy la reforma tributaria; no descarta ajuste presupuestal en 2027 por menor recaudo",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Protección destinó recursos a áreas lúdicas y culturales para menores damnificados por el sismo",
-        "url": "https://www.valoraanalitik.com/proteccion-invirtio-en-espacios-recreativos-y-culturales-para-ninos-afectados-por-el-terremoto/",
-        "resumen": "La iniciativa busca ofrecer a los menores afectados por el terremoto espacios para el juego, el arte y la lectura.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Protección invirtió en espacios recreativos y culturales para niños afectados por el terremoto",
-        "capturado": "2026-12-17T11:51:39-05:00"
       }
     ]
   }
