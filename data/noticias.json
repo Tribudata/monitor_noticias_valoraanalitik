@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-23T06:17:46-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-23T13:06:12-05:00",
+  "nuevos_en_esta_corrida": 16,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Avenida NQS presentará dos flamantes cierres por trabajos en la primera línea del Metro de Bogotá",
+        "url": "https://www.valoraanalitik.com/metro-de-bogota-tendra-dos-nuevos-cierres-en-la-avenida-nqs-por-obras-de-la-linea-1/",
+        "resumen": "La entidad recomendó a los usuarios buscar alternativas de desplazamiento y organizar sus viajes antes de salir.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Metro de Bogotá tendrá dos nuevos cierres en la avenida NQS por obras de la línea 1",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Empiezan a funcionar dos grandes proyectos solares en Colombia que abastecerán a 34000 familias",
+        "url": "https://www.valoraanalitik.com/dos-megaproyectos-solares-entran-en-operacion-en-colombia-produciran-energia-para-34-000-hogares/",
+        "resumen": "Dos megaproyectos solares comienzan a aportar energía al sistema eléctrico colombiano y marcan un nuevo avance en la expansión de fuentes renovables.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Dos megaproyectos solares entran en operación en Colombia: producirán energía para 34.000 hogares",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Tributaria amenazaría la creación de puestos de trabajo para profesionales colombianos por este motivo",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-pondria-en-riesgo-nuevos-empleos-para-profesionales-en-colombia-esta-es-la-razon/",
+        "resumen": "La reforma tributaria cambia las cuentas de las empresas al contratar personal calificado. Un nuevo costo laboral podría frenar vacantes y modificar salarios.",
+        "autor": "",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria pondría en riesgo nuevos empleos para profesionales en Colombia: esta es la razón",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Acción de Denarius Metals aconsejan adquirirla y Red Cloud vaticina un incremento de 285 por ciento",
+        "url": "https://www.valoraanalitik.com/denarius-metals-acciones-red-cloud-285/",
+        "resumen": "La firma mantiene un precio objetivo de 1,25 dólares canadienses para la minera de oro, que avanza en Zancudo, Antioquia, y en sus proyectos de España.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Acción de Denarius Metals recibe recomendación de compra: Red Cloud proyecta un salto de 285 %",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Costos de transporte por mar bajarían 25 por ciento en 2027, aunque continúan amenazas al comercio global",
+        "url": "https://www.valoraanalitik.com/tarifas-de-transporte-maritimo-caerian-25-en-2027-pero-persistirian-riesgos-para-el-comercio-mundial/",
+        "resumen": "El informe advierte que los riesgos geopolíticos y comerciales podrían modificar las condiciones de cada ruta.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Tarifas de transporte marítimo caerían 25 % en 2027, pero persistirían riesgos para el comercio mundial",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Modificaciones de la URF para 2027: comisionistas del exterior, nuevos ETF y tasa de usura",
+        "url": "https://www.valoraanalitik.com/tasa-de-usura-nuevos-etf-y-comisionistas-extranjeros-los-cambios-que-prepara-la-urf-en-colombia-para-2027/",
+        "resumen": "La presentación de este proyecto de decreto está prevista para el segundo trimestre de 2027.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Tasa de usura, nuevos ETF y comisionistas extranjeros: los cambios que prepara la URF en Colombia para 2027",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Aviso sobre la modificación del pico y placa en Bogotá para los días 24 y 31 de diciembre",
+        "url": "https://www.valoraanalitik.com/pico-y-placa-en-bogota-para-el-24-y-31-de-diciembre-ojo-con-el-cambio-para-fin-de-ano/",
+        "resumen": "El pico y placa en Bogotá tendrá una excepción en la última semana de diciembre. Revise qué placas pueden circular en Navidad y qué pasará el 31.",
+        "autor": "",
+        "subseccion": "Pico y placa bogota",
+        "publicacion": "",
+        "titulo_fuente": "Pico y placa en Bogotá para el 24 y 31 de diciembre: ojo con el cambio para fin de año",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Medio billón de pesos destinará Barranquilla para la expansión del aeropuerto Ernesto Cortissoz",
+        "url": "https://www.valoraanalitik.com/barranquilla-invertira-casi-medio-billon-de-pesos-para-ampliar-aeropuerto-ernesto-cortissoz/",
+        "resumen": "El Distrito recibió del Gobierno Nacional la gestión y operación de la terminal por un periodo inicial de 18 meses, pero ahora busca extender ese plazo.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Barranquilla invertirá casi medio billón de pesos para ampliar aeropuerto Ernesto Cortissoz",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Inversiones por un billón de pesos prevé Aerocivil para actualizar la navegación aérea de 2027 a 2030",
+        "url": "https://www.valoraanalitik.com/aerocivil-proyecta-inversiones-por-1-billon-para-modernizar-la-navegacion-aerea-entre-2027-y-2030/",
+        "resumen": "Aerocivil proyecta invertir cerca de 1 billón de pesos para modernizar la navegación aérea y reforzar la seguridad de los vuelos en Colombia.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Aerocivil proyecta inversiones por $1 billón para modernizar la navegación aérea entre 2027 y 2030",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Cifra clave de la inflación total de Colombia en 2026 para alzas de pensiones y cánones de arrendamiento",
+        "url": "https://www.valoraanalitik.com/esta-habria-sido-la-inflacion-en-colombia-total-durante-el-2026-dato-es-clave-para-aumento-de-arriendos-y-pensiones/",
+        "resumen": "El dato definitivo de la inflación en Colombia solamente se conocerá en los primeros días de enero del 2027.",
+        "autor": "",
+        "subseccion": "Inflación",
+        "publicacion": "",
+        "titulo_fuente": "Esta habría sido la inflación en Colombia total durante el 2026: Dato es clave para aumento de arriendos y pensiones",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Grupo Argos y el Gobierno habilitaron el primer proyecto habitacional de Reconstrucción por Impuestos",
+        "url": "https://www.valoraanalitik.com/grupo-argos-y-el-gobierno-viabilizaron-el-primer-proyecto-de-vivienda-de-reconstruccion-por-impuestos-en-colombia/",
+        "resumen": "Se prevé que las obras de construcción comiencen en el segundo semestre del año y tengan un plazo de ejecución de 12 meses.",
+        "autor": "",
+        "subseccion": "Grupo argos",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción por Impuestos en Colombia",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Premercado | Crudo cae más del 3 % luego de que Trump dijera que no prevé retomar pronto ataques a Irán",
+        "url": "https://www.valoraanalitik.com/premercado-petroleo-se-desploma-mas-del-3-tras-afirmar-trump-que-no-planea-retomar-pronto-los-ataques-contra-iran/",
+        "resumen": "Adicionalmente, la publicación del índice de precios del gasto en consumo personal (PCE) de EE. UU. será probablemente el evento principal del día.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Petróleo se desploma más del 3 % tras afirmar Trump que no planea retomar pronto los ataques contra Irán",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
       {
         "titulo": "El Gobierno De la Espriella prepara profunda reforma a las fotomultas sobre sanciones, señales y SOAT",
         "url": "https://www.valoraanalitik.com/mega-reforma-a-las-fotomultas-del-gobierno-de-la-espriella-cambios-multas-avisos-vias-control-soat/",
@@ -483,129 +603,49 @@
         "publicacion": "",
         "titulo_fuente": "Vacantes de empleo para trabajar con el Metro de Bogotá: hay salarios de hasta $10 millones",
         "capturado": "2026-12-20T19:18:05-05:00"
-      },
-      {
-        "titulo": "Medellín levanta transitoriamente la restricción vehicular por fin de año: conozca fechas, horas y datos",
-        "url": "https://www.valoraanalitik.com/medellin-suspende-temporalmente-el-pico-y-placa-por-festividades-de-fin-de-ano-conozca-fechas-horarios-y-detalles-de-la-medida/",
-        "resumen": "Un análisis técnico de la Secretaría de Movilidad evidenció una reducción del 21 % en el tránsito vehicular de los principales corredores.",
-        "autor": "",
-        "subseccion": "Alcaldia de medellin",
-        "publicacion": "",
-        "titulo_fuente": "Medellín suspende temporalmente el pico y placa por festividades de fin de año: conozca fechas, horarios y detalles de la medida",
-        "capturado": "2026-12-20T15:38:47-05:00"
-      },
-      {
-        "titulo": "Aprobada en la Cámara la reforma tributaria; 36 puntos pendientes de conciliación con el Senado",
-        "url": "https://www.valoraanalitik.com/esta-es-la-reforma-tributaria-que-aprobo-la-camara-de-representantes-36-articulos-deberan-ser-conciliados-con-senado/",
-        "resumen": "Al comparar el documento con el texto final de Senado es posible concluir que se aprobaron 101 artículos exactamente como venían en la ponencia.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Esta es la reforma tributaria que aprobó la Cámara de Representantes; 36 artículos deberán ser conciliados con Senado",
-        "capturado": "2026-12-20T15:38:47-05:00"
-      },
-      {
-        "titulo": "Conectividad, eventos y nuevos clientes: el plan de Hilton Bogotá para su expansión",
-        "url": "https://www.valoraanalitik.com/la-estrategia-de-hilton-bogota-para-crecer/",
-        "resumen": "Tras la pandemia, el hotel fortaleció su oferta para grupos y eventos, un segmento que hoy alcanza cifras históricas en su operación.",
-        "autor": "",
-        "subseccion": "Turismo",
-        "publicacion": "",
-        "titulo_fuente": "Eventos, conectividad y nuevos clientes: la estrategia de Hilton Bogotá para crecer",
-        "capturado": "2026-12-20T15:38:47-05:00"
-      },
-      {
-        "titulo": "Assist Card planea llegar a Asia y busca un crecimiento de dos dígitos en 2027",
-        "url": "https://www.valoraanalitik.com/entrevista-assist-card-apuesta-asia-planes-2026/",
-        "resumen": "Assist Card cerró 2026 con un crecimiento de 10 % en ventas en Colombia, uno de sus cinco mercados más relevantes en Latinoamérica.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Entrevista | Assist Card alista su salto a Asia y apunta a crecer a doble dígito en 2027",
-        "capturado": "2026-12-20T12:11:09-05:00"
-      },
-      {
-        "titulo": "La curiosa historia que conecta al papa León XIV con la nueva Toyota Hilux",
-        "url": "https://www.valoraanalitik.com/la-curiosa-historia-que-conecta-al-papa-leon-xiv-con-la-nueva-toyota-hilux/",
-        "resumen": "La novena generación de la Toyota Hilux tuvo una aparición especial antes de su presentación oficial para América Latina y el Caribe.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "La curiosa historia que conecta al papa León XIV con la nueva Toyota Hilux",
-        "capturado": "2026-12-20T12:11:09-05:00"
-      },
-      {
-        "titulo": "Senado de EE. UU. niega la designación de Nathaniel Morris como embajador en Colombia",
-        "url": "https://www.valoraanalitik.com/senado-de-ee-uu-rechaza-la-nominacion-de-nathaniel-morris-como-embajador-en-colombia/",
-        "resumen": "Corresponderá al presidente Donald Trump decidir si vuelve a nominar a Morris o si selecciona a un candidato distinto.",
-        "autor": "",
-        "subseccion": "Noticia de estados unidos",
-        "publicacion": "",
-        "titulo_fuente": "Senado de EE. UU. rechaza la nominación de Nathaniel Morris como embajador en Colombia",
-        "capturado": "2026-12-20T12:11:09-05:00"
-      },
-      {
-        "titulo": "De qué manera China forjó su poder industrial con subsidios y retó a la región",
-        "url": "https://www.valoraanalitik.com/asi-construyo-china-su-poder-industrial-con-subsidios-estatales-y-puso-en-jaque-la-competitividad-de-america-latina/",
-        "resumen": "Lo que comenzó como una intervención estatal en sectores específicos evolucionó hasta convertirse en una política que involucra diferentes niveles del Gobierno.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Así construyó China su poder industrial con subsidios estatales y puso en jaque la competitividad de América Latina",
-        "capturado": "2026-12-20T12:11:09-05:00"
-      },
-      {
-        "titulo": "Impuestos tras la reforma tributaria encarecerían turismo, licores, cigarrillos y sueros",
-        "url": "https://www.valoraanalitik.com/asi-quedan-los-impuestos-a-las-compras-tras-la-aprobacion-de-la-reforma-tributaria/",
-        "resumen": "Cambios en el IVA a licores y vehículos híbridos, un nuevo impuesto al hospedaje y cobros a las bebidas azucaradas son algunas de las medidas.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Así quedan los impuestos a las compras tras la aprobación de la reforma tributaria; turismo, licores, cigarrillos y sueros orales serían más caros",
-        "capturado": "2026-12-20T12:11:09-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria incrementó exigencias a la regla fiscal y metas financieras de administraciones futuras",
-        "url": "https://www.valoraanalitik.com/tributaria-elevo-exigencias-a-regla-fiscal-y-metas-fiscales-de-proximos-gobiernos/",
-        "resumen": "El proyecto está a una sesión de alcanzar su versión final, cuando se logre la conciliación de los textos construidos en Cámara y Senado el próximo lunes.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Tributaria elevó exigencias a Regla Fiscal y metas fiscales de próximos gobiernos",
-        "capturado": "2026-12-19T19:37:06-05:00"
-      },
-      {
-        "titulo": "Asi quedaria el tributo a la renta corporativa y de personas naturales tras aprobarse la reforma fiscal",
-        "url": "https://www.valoraanalitik.com/asi-quedaria-el-impuesto-de-renta-para-personas-y-empresas-tras-la-aprobacion-de-la-reforma-tributaria/",
-        "resumen": "Las plenarias del Congreso avalaron ajustes que calculan nuevas escalas tarifarias, modifican algunas reglas y establecen sobretasas.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Así quedaría el impuesto de renta para personas y empresas tras la aprobación de la reforma tributaria",
-        "capturado": "2026-12-19T16:36:31-05:00"
-      },
-      {
-        "titulo": "Seis alternativas en Florida que van mas alla de sus famosos parques de diversiones",
-        "url": "https://www.valoraanalitik.com/planes-florida-mas-alla-parques-tematicos/",
-        "resumen": "Caimanes, cohetes, cabalgatas y una subasta con 4.500 autos: ideas para los colombianos que viajan a Florida en diciembre y enero.",
-        "autor": "",
-        "subseccion": "Turismo",
-        "publicacion": "",
-        "titulo_fuente": "Seis planes en la Florida más allá de los parques temáticos",
-        "capturado": "2026-12-19T16:36:31-05:00"
-      },
-      {
-        "titulo": "Migracion, tasa de cambio baja, orden publico y gravámenes: factores de menor ocupacion hotelera",
-        "url": "https://www.valoraanalitik.com/diaspora-dolar-barato-seguridad-e-impuestos-razones-de-caida-de-ingresos-de-hoteleria-en-colombia/",
-        "resumen": "Los ingresos reales de los hoteles caerían 8,5 % en 2026 y el empleo 5,7 %, según Cotelco.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Diáspora, dólar barato, seguridad e impuestos: razones de caída de ingresos de hotelería en Colombia",
-        "capturado": "2026-12-19T16:36:31-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Por esta razón la reforma tributaria amenazaría los empleos de profesionales en Colombia",
+        "url": "https://www.valoraanalitik.com/reforma-tributaria-pondria-en-riesgo-nuevos-empleos-para-profesionales-en-colombia-esta-es-la-razon/",
+        "resumen": "La reforma tributaria cambia las cuentas de las empresas al contratar personal calificado. Un nuevo costo laboral podría frenar vacantes y modificar salarios.",
+        "autor": "",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "",
+        "titulo_fuente": "Reforma tributaria pondría en riesgo nuevos empleos para profesionales en Colombia: esta es la razón",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Red Cloud aconseja comprar acciones de Denarius Metals y prevé un incremento del 285 por ciento",
+        "url": "https://www.valoraanalitik.com/denarius-metals-acciones-red-cloud-285/",
+        "resumen": "La firma mantiene un precio objetivo de 1,25 dólares canadienses para la minera de oro, que avanza en Zancudo, Antioquia, y en sus proyectos de España.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Acción de Denarius Metals recibe recomendación de compra: Red Cloud proyecta un salto de 285 %",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "Éxito YA ofrece envíos sin costo, rebajas desde la aplicacion y entregas menores a 60 minutos",
+        "url": "https://www.valoraanalitik.com/exito-ya-la-alternativa-del-almacen-que-incluye-entregas-en-menos-de-60-minutos-envios-gratis-y-descuentos-desde-la-app/",
+        "resumen": "Facilita las compras de última hora, optimiza el tiempo y contribuye al ahorro de los hogares.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Éxito YA, la alternativa del almacén que incluye entregas en menos de 60 minutos, envíos gratis y descuentos desde la app",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
+      {
+        "titulo": "El primer plan de vivienda por Obras por Impuestos en Colombia fue viabilizado por Grupo Argos y el Gobierno",
+        "url": "https://www.valoraanalitik.com/grupo-argos-y-el-gobierno-viabilizaron-el-primer-proyecto-de-vivienda-de-reconstruccion-por-impuestos-en-colombia/",
+        "resumen": "Se prevé que las obras de construcción comiencen en el segundo semestre del año y tengan un plazo de ejecución de 12 meses.",
+        "autor": "",
+        "subseccion": "Grupo argos",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción por Impuestos en Colombia",
+        "capturado": "2026-12-23T13:06:12-05:00"
+      },
       {
         "titulo": "El Gobierno De la Espriella prepara profunda reforma a las fotomultas sobre sanciones, señales y SOAT",
         "url": "https://www.valoraanalitik.com/mega-reforma-a-las-fotomultas-del-gobierno-de-la-espriella-cambios-multas-avisos-vias-control-soat/",
@@ -1164,46 +1204,6 @@
         "subseccion": "",
         "publicacion": "",
         "titulo_fuente": "Protección invirtió en espacios recreativos y culturales para niños afectados por el terremoto",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Entidades financieras en Colombia despliegan plan para erradicar el gota a gota a cinco millones de personas en 4 años",
-        "url": "https://www.valoraanalitik.com/bancos-en-colombia-lanzan-estrategia-para-sacar-del-gota-a-gota-a-cinco-millones-de-colombianos-en-4-anos/",
-        "resumen": "Según datos de Asobancaria, más de 8,5 millones de personas llegaron a un reporte en centrales de riesgo.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Bancos en Colombia lanzan estrategia para sacar del gota a gota a cinco millones de colombianos en 4 años",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Estado actual de la votación de artículos de la reforma tributaria en Senado y Cámara: qué falta y qué se aprobó",
-        "url": "https://www.valoraanalitik.com/asi-va-aprobacion-articulos-reforma-tributaria-senado-camara-que-esta-listo-y-que-falta/",
-        "resumen": "Los congresistas retomarán este jueves la discusión del proyecto a partir de las 10 a.m.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Así va la aprobación de artículos de la reforma tributaria en Senado y Cámara: ¿qué está ya listo y qué falta?",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "La Cámara de Comercio de Medellín robusteció el aparato productivo regional brindando más de 98000 servicios en 2026",
-        "url": "https://www.valoraanalitik.com/camara-de-comercio-de-medellin-fortalecio-a-las-empresas-con-mas-de-98-000-servicios/",
-        "resumen": "En este periodo, la entidad atendió a 41.000 empresas y entidades sin ánimo de lucro, registradas y no formalizadas.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "La Cámara de Comercio de Medellín fortaleció el tejido empresarial de la región con más de 98.000 servicios en 2026",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Estas son las obligaciones adquiridas por Colombia con Estados Unidos para bajar aranceles a sus ventas",
-        "url": "https://www.valoraanalitik.com/estos-son-los-compromisos-que-asumio-colombia-con-estados-unidos-para-reducir-aranceles-a-sus-exportaciones/",
-        "resumen": "Colombia cederá en barreras agrícolas, comercio digital y normas laborales para lograr acuerdo con EE. UU.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Estos son los compromisos que asumió Colombia con Estados Unidos para reducir aranceles a sus exportaciones",
         "capturado": "2026-12-17T11:51:39-05:00"
       }
     ]
