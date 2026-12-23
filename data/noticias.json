@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-22T22:35:27-05:00",
+  "actualizado": "2026-12-23T06:17:46-05:00",
   "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "El Gobierno De la Espriella prepara profunda reforma a las fotomultas sobre sanciones, señales y SOAT",
+        "url": "https://www.valoraanalitik.com/mega-reforma-a-las-fotomultas-del-gobierno-de-la-espriella-cambios-multas-avisos-vias-control-soat/",
+        "resumen": "El Gobierno priorizaría el control del SOAT y la revisión tecnomecánica, al tiempo que ajustaría la señalización de las cámaras en las vías.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "La mega reforma a las fotomultas que alista el Gobierno De la Espriella: cambios en multas permitidas, avisos en vías y control del SOAT",
+        "capturado": "2026-12-23T06:17:46-05:00"
+      },
       {
         "titulo": "CREG plantea regulación de urgencia para permitir compra externa de gas ante escasez",
         "url": "https://www.valoraanalitik.com/creg-propone-norma-de-emergencia-para-habilitar-la-importacion-directa-de-gas-frente-al-deficit/",
@@ -593,19 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Diáspora, dólar barato, seguridad e impuestos: razones de caída de ingresos de hotelería en Colombia",
         "capturado": "2026-12-19T16:36:31-05:00"
-      },
-      {
-        "titulo": "Auditoría forense examina supuestas fallas en la costosa adquisición de Brava Energy por parte de Ecopetrol",
-        "url": "https://www.valoraanalitik.com/auditoria-forense-investiga-presuntas-inconsistencias-en-la-millonaria-compra-de-brava-energy-por-ecopetrol/",
-        "resumen": "La investigación interna lleva al menos dos meses en desarrollo y se enfoca en verificar la precisión de los datos técnicos y financieros entregados.",
-        "autor": "",
-        "subseccion": "Acciones ecopetrol",
-        "publicacion": "",
-        "titulo_fuente": "Auditoría forense investiga presuntas inconsistencias en la millonaria compra de Brava Energy por Ecopetrol",
-        "capturado": "2026-12-19T13:14:31-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "El Gobierno De la Espriella prepara profunda reforma a las fotomultas sobre sanciones, señales y SOAT",
+        "url": "https://www.valoraanalitik.com/mega-reforma-a-las-fotomultas-del-gobierno-de-la-espriella-cambios-multas-avisos-vias-control-soat/",
+        "resumen": "El Gobierno priorizaría el control del SOAT y la revisión tecnomecánica, al tiempo que ajustaría la señalización de las cámaras en las vías.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "La mega reforma a las fotomultas que alista el Gobierno De la Espriella: cambios en multas permitidas, avisos en vías y control del SOAT",
+        "capturado": "2026-12-23T06:17:46-05:00"
+      },
       {
         "titulo": "Gobierno usará facultades extraordinarias para reformar el Estado tras aprobarse Ley de Rescate",
         "url": "https://www.valoraanalitik.com/gobierno-avanzara-en-reforma-del-estado-con-facultades-extraordinarias-tras-aprobacion-de-ley-de-rescate/",
@@ -1194,16 +1204,6 @@
         "subseccion": "Internacional",
         "publicacion": "",
         "titulo_fuente": "Estos son los compromisos que asumió Colombia con Estados Unidos para reducir aranceles a sus exportaciones",
-        "capturado": "2026-12-17T11:51:39-05:00"
-      },
-      {
-        "titulo": "Ecopetrol define su plan para 2027: destinará hasta $25 billones y reactivará labores de exploración",
-        "url": "https://www.valoraanalitik.com/ecopetrol-traza-su-hoja-de-ruta-para-2027-invertira-hasta-25-billones-y-retomara-fuerza-en-exploracion/",
-        "resumen": "Al negocio de exploración y producción, Ecopetrol destinará cerca de US$4.000 millones.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Ecopetrol traza su hoja de ruta para 2027: invertirá hasta $25 billones y retomará fuerza en exploración",
         "capturado": "2026-12-17T11:51:39-05:00"
       }
     ]
