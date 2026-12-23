@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-22T18:28:19-05:00",
-  "nuevos_en_esta_corrida": 13,
+  "actualizado": "2026-12-22T22:35:27-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "CREG plantea regulación de urgencia para permitir compra externa de gas ante escasez",
+        "url": "https://www.valoraanalitik.com/creg-propone-norma-de-emergencia-para-habilitar-la-importacion-directa-de-gas-frente-al-deficit/",
+        "resumen": "El régimen planteado en el proyecto normativo es de acogimiento voluntario para los comercializadores interesados.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "CREG propone norma de emergencia para habilitar la importación directa de gas frente al déficit",
+        "capturado": "2026-12-22T22:35:27-05:00"
+      },
+      {
+        "titulo": "Codirector Villamizar: Me preocupa que nos acostumbremos a incumplir la meta de inflación",
+        "url": "https://www.valoraanalitik.com/codirector-villamizar-me-preocupa-que-nos-acostumbremos-a-incumplir-la-meta-de-inflacion/",
+        "resumen": "El codirector del Banco de la República alerta que las expectativas inflacionarias se están fijando lejos de la meta del 3 %.",
+        "autor": "",
+        "subseccion": "Inflación",
+        "publicacion": "",
+        "titulo_fuente": "Codirector Villamizar: “Me preocupa que nos acostumbremos a incumplir la meta de inflación»",
+        "capturado": "2026-12-22T22:35:27-05:00"
+      },
       {
         "titulo": "The New York Times revela mayor despliegue militar de EE. UU. hacia Cuba con tropas y vuelos de vigilancia",
         "url": "https://www.valoraanalitik.com/ee-uu-intensifica-planes-militares-contra-cuba-con-mas-vuelos-de-vigilancia-y-traslado-de-tropas-ny-times/",
@@ -582,26 +602,6 @@
         "subseccion": "Acciones ecopetrol",
         "publicacion": "",
         "titulo_fuente": "Auditoría forense investiga presuntas inconsistencias en la millonaria compra de Brava Energy por Ecopetrol",
-        "capturado": "2026-12-19T13:14:31-05:00"
-      },
-      {
-        "titulo": "El tiempo que toma a una fintech alcanzar US$100 millones en ingresos: el caso de Nubank, Revolut y Pomelo",
-        "url": "https://www.valoraanalitik.com/fintech-us100-millones-nubank-revout-pomelo/",
-        "resumen": "Estas fintech, con presencia relevante en Colombia, tomaron menos de cinco años en lograr una base de ingresos anual recurrente.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "¿Cuánto tiempo tarda una fintech en lograr US$100 millones en ingresos? Así le fue a Nubank, Revout y Pomelo",
-        "capturado": "2026-12-19T13:14:31-05:00"
-      },
-      {
-        "titulo": "DHL apunta a Colombia: prevé triplicar el ritmo de la economía y expone tendencias de comercio exterior",
-        "url": "https://www.valoraanalitik.com/dhl-apuesta-por-colombia-proyecta-crecer-hasta-tres-veces-mas-que-la-economia-y-revela-las-nuevas-tendencias-del-comercio-exterior/",
-        "resumen": "Erik Meade, CEO de DHL Global Forwarding para Latinoamérica, y Alejandro Bachs, Country Manager para Colombia, explicaron las apuestas para 2027.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "DHL apuesta por Colombia: proyecta crecer hasta tres veces más que la economía y revela las nuevas tendencias del comercio exterior",
         "capturado": "2026-12-19T13:14:31-05:00"
       }
     ],
