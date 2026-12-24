@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-24T12:53:18-05:00",
-  "nuevos_en_esta_corrida": 10,
+  "actualizado": "2026-12-24T17:38:23-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Destacadas": [
       {
@@ -607,6 +607,36 @@
     ],
     "Empresariales": [
       {
+        "titulo": "Cerveza Sol y Tajín lanzan kit en Colombia para subir ventas decembrinas",
+        "url": "https://www.valoraanalitik.com/cerveza-sol-y-tajin-se-unen-en-colombia-con-nuevo-kit-para-impulsar-ventas-durante-la-temporada-de-fin-de-ano/",
+        "resumen": "La compañía busca impulsar nuevas ocasiones de consumo y agregar valor a sus marcas mediante productos complementarios.",
+        "autor": "",
+        "subseccion": "Importantes fin de semana",
+        "publicacion": "",
+        "titulo_fuente": "Cerveza Sol y Tajín se unen en Colombia con nuevo kit para impulsar ventas durante la temporada de fin de año",
+        "capturado": "2026-12-24T17:38:23-05:00"
+      },
+      {
+        "titulo": "Vuelos de Alegría 2026 entregó obsequios y oportunidades a 2.300 niños en Mitú",
+        "url": "https://www.valoraanalitik.com/vuelos-de-alegria-2026-llevo-regalos-y-oportunidades-a-mas-de-2-300-ninos-de-mitu/",
+        "resumen": "La nueva edición de Vuelos de Alegría, organizada por la Fundación AerCaribe, entregó 2.500 regalos a niños y niñas entre los 0 y 12 años.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Vuelos de Alegría 2026 llevó regalos y oportunidades a más de 2.300 niños de Mitú",
+        "capturado": "2026-12-24T17:38:23-05:00"
+      },
+      {
+        "titulo": "Subsidios en dinero y educación para trabajadores afiliados a las cajas",
+        "url": "https://www.valoraanalitik.com/lo-que-deben-saber-los-trabajadores-afiliados-a-las-cajas-sobre-los-subsidios-que-ofrecen/",
+        "resumen": "Estos beneficios tienen requisitos específicos de acceso y plazos de utilización que conviene conocer para no perder los recursos reconocidos.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Subsidios monetarios y educativos: lo que deben saber los trabajadores afiliados a las cajas",
+        "capturado": "2026-12-24T17:38:23-05:00"
+      },
+      {
         "titulo": "Grupo Energía Bogotá cae en litigio guatemalteco: pedía compensación de US$422 millones",
         "url": "https://www.valoraanalitik.com/grupo-energia-bogota-pierde-millonaria-disputa-en-guatemala-reclamaba-indemnizacion-por-us422-millones/",
         "resumen": "Grupo Energía Bogotá y su filial TRECSA recibieron un fallo adverso en un litigio por inversiones eléctricas. El tribunal rechazó la millonaria reclamación.",
@@ -1175,36 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Puntos Colombia convierte los datos de consumo en oportunidades de crecimiento para las marcas",
         "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Senado avala modificaciones fiscales corporativas: sobretasa de renta estará sujeta al incremento del PIB",
-        "url": "https://www.valoraanalitik.com/senado-aprueba-cambios-tributarios-para-empresas-sobretasa-de-renta-dependera-del-crecimiento-del-pib/",
-        "resumen": "Uno de los cambios más relevantes para las empresas quedó incluido en el artículo 79, que modifica la aplicación de la sobretasa de renta.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Senado aprueba cambios tributarios para empresas: sobretasa de renta dependerá del crecimiento del PIB",
-        "capturado": "2026-12-18T08:13:23-05:00"
-      },
-      {
-        "titulo": "Estas son las opciones que brindan mayor percepción de tranquilidad a los pasajeros para viajar en diciembre, de acuerdo con Uber",
-        "url": "https://www.valoraanalitik.com/estas-son-las-herramientas-que-dan-mas-sensacion-de-seguridad-a-los-usuarios-para-moverse-en-diciembre-segun-uber/",
-        "resumen": "Opciones como Uber para adolescentes y Uber para adultos mayores brindan a las familias alternativas de movilidad con mayor respaldo.",
-        "autor": "",
-        "subseccion": "Vehiculos motores",
-        "publicacion": "",
-        "titulo_fuente": "Estas son las herramientas que dan más sensación de seguridad a los usuarios para moverse en diciembre, según Uber",
-        "capturado": "2026-12-18T08:13:23-05:00"
-      },
-      {
-        "titulo": "Gremios dudan del tratado comercial con Estados Unidos y alertan peligros para leche, pollo y arroz",
-        "url": "https://www.valoraanalitik.com/gremios-cuestionan-acuerdo-comercial-con-estados-unidos-y-advierten-riesgos-para-arroz-pollo-y-lacteos/",
-        "resumen": "El ART coexistirá con el Tratado de Libre Comercio (TLC) entre Colombia y Estados Unidos, vigente desde el 15 de mayo de 2012.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Gremios cuestionan acuerdo comercial con Estados Unidos y advierten riesgos para arroz, pollo y lácteos",
-        "capturado": "2026-12-17T19:55:38-05:00"
       }
     ]
   }
