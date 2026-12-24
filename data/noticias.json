@@ -1,9 +1,59 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-23T18:24:54-05:00",
-  "nuevos_en_esta_corrida": 12,
+  "actualizado": "2026-12-23T22:37:16-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Según minutas, directiva del Emisor analizó subir tipo de interés al 12,75 por ciento",
+        "url": "https://www.valoraanalitik.com/junta-del-banrep-considero-elevar-la-tasa-de-interes-hasta-el-1275-segun-las-minutas/",
+        "resumen": "El debate reflejó una profunda división frente a los retos económicos del país: inflación persistente, choques de oferta y crecimiento desacelerado.",
+        "autor": "",
+        "subseccion": "Banco de la republica",
+        "publicacion": "",
+        "titulo_fuente": "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
+        "capturado": "2026-12-23T22:37:16-05:00"
+      },
+      {
+        "titulo": "Ruta Bogotá–Villavicencio tendrá tránsito reversible, parachoques de obras y tope a carga esta semana",
+        "url": "https://www.valoraanalitik.com/via-bogota-villavicencio-habilitara-reversible-suspendera-obras-y-restringira-transporte-de-carga-esta-semana/",
+        "resumen": "Las autoridades de tránsito y la concesionaria Coviandina implementan medidas especiales para garantizar la movilidad en Navidad.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Vía Bogotá–Villavicencio habilitará reversible, suspenderá obras y restringirá transporte de carga esta semana",
+        "capturado": "2026-12-23T22:37:16-05:00"
+      },
+      {
+        "titulo": "Administración nacional lanza estrategia preventiva por amenaza de quema de bosques debido a El Niño en 2027",
+        "url": "https://www.valoraanalitik.com/gobierno-activa-plan-de-prevencion-ante-riesgo-de-incendios-forestales-por-fenomeno-de-el-nino-en-2027/",
+        "resumen": "El plan contempla el fortalecimiento del monitoreo satelital de puntos de calor para detectar oportunamente posibles focos de incendios forestales.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno activa plan de prevención ante riesgo de incendios forestales por fenómeno de El Niño en 2027",
+        "capturado": "2026-12-23T22:37:16-05:00"
+      },
+      {
+        "titulo": "Administración central firmó la norma sobre la remuneración básica y la ayuda para movilización",
+        "url": "https://www.valoraanalitik.com/gobierno-expidio-decreto-del-salario-minimo-y-del-subsidio-de-transporte/",
+        "resumen": "Los trabajadores que devengan un salario mínimo con auxilio de transporte recibirán $2.222.000.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno expidió decreto del salario mínimo y del subsidio de transporte",
+        "capturado": "2026-12-23T22:37:16-05:00"
+      },
+      {
+        "titulo": "J.P. Morgan: Modificación fiscal impulsaría ciclo favorable en títulos y faltante fiscal del país",
+        "url": "https://www.valoraanalitik.com/j-p-morgan-reforma-tributaria-activaria-un-circulo-virtuoso-en-bonos-y-deficit-de-colombia/",
+        "resumen": "La elevación de los costos globales de financiamiento obliga a todos los gobiernos de la región a competir por los mismos recursos de ahorro.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "J.P. Morgan: Reforma tributaria activaría un círculo virtuoso en bonos y déficit de Colombia",
+        "capturado": "2026-12-23T22:37:16-05:00"
+      },
       {
         "titulo": "Efectos de la reforma tributaria gubernamental de De la Espriella sobre la salud",
         "url": "https://www.valoraanalitik.com/reforma-tributaria-del-gobierno-de-la-espriella-asi-impactara-al-sistema-de-salud/",
@@ -553,59 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Precio de licores, vinos y aperitivos subirá con fuerza en 2027: así quedarán nuevas tarifas de IVA",
         "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Impuesto de renta aplicará a quienes ganen cinco millones de pesos o más, con menos beneficios",
-        "url": "https://www.valoraanalitik.com/colombianos-que-ganen-5-millones-o-mas-pagaran-impuesto-renta/",
-        "resumen": "La reforma tributaria incluye una base gravable más amplia de ciudadanos que deberán ser responsables de este impuesto.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Colombianos que ganen $5 millones o más al mes pagarán impuesto de renta; beneficios se reducirán y habrá cambios en Retefuente",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Dólar repunta en Colombia a 3.443 pesos por efecto de tasas del BanRep y la tributaria",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-rebota-y-sube-a-3-443-alza-de-tasas-del-banrep-y-aprobacion-de-la-tributaria-impactan-el-mercado/",
-        "resumen": "La divisa abrió a la baja en $3.410 y profundizó su corrección en la primera parte de la jornada hasta marcar un piso de $3.385.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia rebota y sube a $3.443; alza de tasas del BanRep y aprobación de la tributaria impactan el mercado",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Acuerdo de financiación entre AIP Capital y JetSmart busca respaldar el crecimiento de flota",
-        "url": "https://www.valoraanalitik.com/aip-capital-jetsmart-acuerdo-financiamiento/",
-        "resumen": "JetSmart espera cerrar 2026 con una flota de 62 aviones Airbus y tiene como objetivo superar las 100 aeronaves para 2030.",
-        "autor": "",
-        "subseccion": "Estilo de vida",
-        "publicacion": "",
-        "titulo_fuente": "AIP Capital y JetSmart concretan un acuerdo de financiamiento para respaldar la expansión de flota",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate Económico introduce una modificación en el subsidio al desempleo colombiano",
-        "url": "https://www.valoraanalitik.com/subsidio-al-desempleo-en-colombia-el-cambio-que-trae-la-ley-de-rescate-economico/",
-        "resumen": "El subsidio al desempleo en Colombia tendrá un cambio clave en la administración de sus recursos. Esto es lo que deben saber los trabajadores.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Subsidio al desempleo en Colombia: el cambio que trae la Ley de Rescate Económico",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Sondeo de Bank of America muestra menor confianza en la bolsa colombiana; Chile y Perú van al frente",
-        "url": "https://www.valoraanalitik.com/cayo-optimismo-colombia-bank-of-america/",
-        "resumen": "La proporción de gestores que espera un mejor desempeño del mercado colombiano para los próximos seis meses se redujo.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Cayó optimismo sobre desempeño del mercado colombiano, según encuesta de Bank of America; Chile y Perú lideran",
-        "capturado": "2026-12-21T17:56:55-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "LinkU Capital Summit y Conexión Summit se fusionan para afianzar la cumbre de negocios y capital de Medellín en 2027",
+        "url": "https://www.valoraanalitik.com/linku-capital-summit-y-conexion-summit-se-unen-para-consolidar-la-gran-cumbre-de-capital-y-negocios-de-medellin-en-2027/",
+        "resumen": "Esta alianza estratégica busca reunir a inversionistas, grandes empresas corporativas y startups el próximo año.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "LinkU Capital Summit y Conexión Summit se unen para consolidar la gran cumbre de capital y negocios de Medellín en 2027",
+        "capturado": "2026-12-23T22:37:16-05:00"
+      },
       {
         "titulo": "Nutresa planea transformar acciones preferenciales a ordinarias y efectuar otra recompra",
         "url": "https://www.valoraanalitik.com/nutresa-busca-convertir-acciones-preferenciales-en-ordinarias-y-nueva-recompra-de-titulos/",
@@ -1195,16 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Instituto oncológico amplía su operación en Colombia con nueva sede y tratamientos especializados",
         "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "En directo | Congreso retoma discusión de reforma tributaria: Senado avala votación de cerca de 50 artículos juntos y Cámara avanza en debate",
-        "url": "https://www.valoraanalitik.com/congreso-retoma-debate-reforma-tributaria-senado-alista-votacion-camara-arranca-discusion/",
-        "resumen": "La ley de rescate deberá ser aprobada como máximo el próximo 21 de diciembre. Se prevén cambios en el articulado del Gobierno.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "En vivo | Congreso retoma debate de reforma tributaria: Senado aprueba votación de casi 50 artículos en bloque y Cámara avanza en discusión",
-        "capturado": "2026-12-17T16:00:21-05:00"
       }
     ]
   }
