@@ -1,9 +1,99 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-24T06:16:47-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-24T12:53:18-05:00",
+  "nuevos_en_esta_corrida": 10,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Hacia el término de 2026 se venderían casi 18.500 casas nuevas en Antioquia y 194 proyectos empezarían en dos años",
+        "url": "https://www.valoraanalitik.com/antioquia-cerraria-2026-con-cerca-de-18-500-viviendas-nuevas-vendidas-en-dos-anos-iniciarian-194-proyectos/",
+        "resumen": "Se plantea una agenda de trabajo orientada a fortalecer la inversión, facilitar el acceso a vivienda y mejorar la competitividad del sector de cara a 2027.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Antioquia cerraría 2026 con cerca de 18.500 viviendas nuevas vendidas; en dos años iniciarían 194 proyectos",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
+      {
+        "titulo": "Nuevas normas del Gobierno De la Espriella para obras urbanas: más pisos y casas prefabricadas sin licencia",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-cambia-reglas-para-reconstruir-edificios-y-viviendas/",
+        "resumen": "El decreto del Gobierno De la Espriella da pautas reconstruir edificios y facilitar instalación de viviendas en zonas afectadas por el terremoto.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella cambia reglas para reconstruir edificios y viviendas: permitirá más pisos y casas prefabricadas sin licencia de construcción",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
+      {
+        "titulo": "El dólar en el país busca repuntar tras días a la baja: así cotiza este 24 de diciembre",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-intenta-recuperarse-tras-varias-jornadas-de-caidas-asi-se-mueve-este-24-de-diciembre/",
+        "resumen": "El dólar en Colombia abrió por debajo de $3.400 y luego mostró un repunte. Decisiones fiscales y monetarias marcaron su comportamiento reciente.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia intenta recuperarse tras varias jornadas de caídas: así se mueve este 24 de diciembre",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
+      {
+        "titulo": "Navidad con vuelos alterados en el país: terminal aérea de Medellín informa cancelaciones y desvíos",
+        "url": "https://www.valoraanalitik.com/vuelos-en-colombia-afectados-en-navidad-aeropuerto-de-medellin-reporta-cancelaciones-y-desvios/",
+        "resumen": "La niebla en el aeropuerto José María Córdova obligó a restringir aterrizajes este 24 de diciembre. Hay vuelos cancelados, demorados y desviados.",
+        "autor": "",
+        "subseccion": "Aerolineas colombia",
+        "publicacion": "",
+        "titulo_fuente": "Vuelos en Colombia afectados en Navidad: aeropuerto de Medellín reporta cancelaciones y desvíos",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
+      {
+        "titulo": "Tesla modificará sus políticas en territorio colombiano: derechos y garantías exigibles por sus compradores",
+        "url": "https://www.valoraanalitik.com/tesla-tendra-que-cambiar-sus-politicas-en-colombia-estos-son-los-derechos-y-garantias-que-podran-exigir-sus-clientes/",
+        "resumen": "La SIC ordenó a Tesla ajustar sus garantías y corregir información sobre entregas, seguridad y puntos de carga. Estas son las medidas que deberá cumplir.",
+        "autor": "",
+        "subseccion": "Vehiculos motores",
+        "publicacion": "",
+        "titulo_fuente": "Tesla tendrá que cambiar sus políticas en Colombia: estos son los derechos y garantías que podrán exigir sus clientes",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
+      {
+        "titulo": "Posee Colombia el costo mayor para la contratación formal de un empleado",
+        "url": "https://www.valoraanalitik.com/colombia-tiene-el-costo-mas-alto-para-contratar-de-manera-formal-a-un-trabajador/",
+        "resumen": "Las empresas deben asumir costos extra por contratar a un trabajador de manera formal en Colombia",
+        "autor": "",
+        "subseccion": "Salario minimo",
+        "publicacion": "",
+        "titulo_fuente": "¿Colombia tiene el costo más alto para contratar de manera formal a un trabajador?",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
+      {
+        "titulo": "GEB pierde millonario pleito guatemalteco al pedir pago de US$422 millones",
+        "url": "https://www.valoraanalitik.com/grupo-energia-bogota-pierde-millonaria-disputa-en-guatemala-reclamaba-indemnizacion-por-us422-millones/",
+        "resumen": "Grupo Energía Bogotá y su filial TRECSA recibieron un fallo adverso en un litigio por inversiones eléctricas. El tribunal rechazó la millonaria reclamación.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Energía Bogotá pierde millonaria disputa en Guatemala: reclamaba indemnización por US$422 millones",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
+      {
+        "titulo": "Bolsas internacionales al alza en premercado por prórroga en tregua comercial entre EEUU y China",
+        "url": "https://www.valoraanalitik.com/premercado-las-bolsas-internacionales-suben-tras-la-extension-de-la-tregua-comercial-entre-estados-unidos-y-china/",
+        "resumen": "Los inversionistas reaccionan a la extensión de la tregua comercial entre Estados Unidos y China, mientras los precios del petróleo mantienen tendencia bajista.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Las bolsas internacionales suben tras la extensión de la tregua comercial entre Estados Unidos y China",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
+      {
+        "titulo": "Alertan posible desabastecimiento hídrico en Colombia para 2027 por clima caluroso",
+        "url": "https://www.valoraanalitik.com/altas-temperaturas-en-colombia-advierten-riesgo-de-racionamiento-de-agua-en-2027/",
+        "resumen": "Las altas temperaturas y la persistencia de El Niño ponen en alerta a las ciudades colombianas. Un informe advierte sobre posibles racionamientos.",
+        "autor": "",
+        "subseccion": "Medio ambiente",
+        "publicacion": "",
+        "titulo_fuente": "Altas temperaturas en Colombia: advierten riesgo de racionamiento de agua en 2027",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
       {
         "titulo": "Según minutas, directiva del Emisor analizó subir tipo de interés al 12,75 por ciento",
         "url": "https://www.valoraanalitik.com/junta-del-banrep-considero-elevar-la-tasa-de-interes-hasta-el-1275-segun-las-minutas/",
@@ -513,99 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Aprobada reforma tributaria en Venezuela para bajar impuestos, atraer inversión y repatriar recursos",
         "capturado": "2026-12-21T22:47:42-05:00"
-      },
-      {
-        "titulo": "De esta forma se fijarían las tarifas del SOAT en 2027; SuperFinanciera divulga proyecto para debates",
-        "url": "https://www.valoraanalitik.com/asi-quedarian-las-nuevas-tarifas-del-soat-para-2027-superfinanciera-publica-propuesta-para-comentarios/",
-        "resumen": "La entidad recibirá comentarios desde el lunes 21 de diciembre de 2026 hasta las 5:00 p. m. del lunes 28 de diciembre de 2026.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Así quedarían las nuevas tarifas del SOAT para 2027; SuperFinanciera publica propuesta para comentarios",
-        "capturado": "2026-12-21T22:47:42-05:00"
-      },
-      {
-        "titulo": "Termina el 4×1.000 en transferencias entre cuentas propias; estas son las novedades de la reforma",
-        "url": "https://www.valoraanalitik.com/se-acaba-el-4x1-000-para-movimientos-entre-cuentas-del-mismo-titular-estos-son-los-cambios-que-trae-la-tributaria/",
-        "resumen": "Colombia Fintech calificó la medida como un avance decisivo para la inclusión financiera y la digitalización del dinero.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Se acaba el 4×1.000 para movimientos entre cuentas del mismo titular; estos son los cambios que trae la tributaria",
-        "capturado": "2026-12-21T22:47:42-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria es un pago inicial; MinHacienda anuncia ajuste fiscal con recortes y Plan",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-es-una-cuota-inicial-minhacienda-anticipa-ajuste-fiscal-con-recortes-de-gasto-y-plan-de-desarrollo/",
-        "resumen": "La estrategia del Ejecutivo se enfocará ahora en la reducción del tamaño del Estado y en nuevas medidas presupuestales.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria es una «cuota inicial»; MinHacienda anticipa ajuste fiscal con recortes de gasto y Plan de Desarrollo",
-        "capturado": "2026-12-21T22:47:42-05:00"
-      },
-      {
-        "titulo": "Credicorp Capital prevé menor crecimiento del PIB nacional para 2027 por ajuste fiscal y clima",
-        "url": "https://www.valoraanalitik.com/credicorp-capital-proyecta-desaceleracion-del-pib-colombiano-en-2027-en-medio-del-ajuste-fiscal-y-choques-climaticos/",
-        "resumen": "La firma anticipa un escenario de menor dinamismo para los próximos dos años, con un crecimiento económico moderado y el reto inflacionario.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Credicorp Capital proyecta desaceleración del PIB colombiano en 2027 en medio del ajuste fiscal y choques climáticos",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Administración De la Espriella enajenará bienes estatales para captar fondos: este es el esquema",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-podra-vender-activos-del-estado-para-conseguir-recursos-asi-sera-el-plan/",
-        "resumen": "El Gobierno De la Espriella tendrá nuevas reglas para convertir bienes públicos en dinero. La ley fija controles y una destinación clave para esos recursos.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella podrá vender activos del Estado para conseguir recursos: así será el plan",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Este monto lograrán ahorrar los nacionales al cancelar abroad sin recargos bancarios",
-        "url": "https://www.valoraanalitik.com/ahorro-colombianos-pagos-exterior-comisiones/",
-        "resumen": "La fintech supera los 500.000 usuarios y sus compras internacionales crecieron 72 % entre enero y noviembre de 2026.",
-        "autor": "",
-        "subseccion": "Bancarias",
-        "publicacion": "",
-        "titulo_fuente": "Este dinero se pueden ahorran los colombianos al pagar en el exterior sin comisiones bancarias",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Obligaciones con la DIAN: conozca cómo usar el beneficio de la Ley de Rescate Económico",
-        "url": "https://www.valoraanalitik.com/deudas-con-la-dian-asi-puede-aprovechar-el-alivio-que-trae-la-ley-de-rescate-economico/",
-        "resumen": "Las deudas con la DIAN tendrán alivios en sanciones e intereses con la Ley de Rescate Económico. Hay una plazo específico y condiciones para acceder.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Deudas con la DIAN: así puede aprovechar el alivio que trae la Ley de Rescate Económico",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Administración oficializa estrategia de 5,3 billones para intervenir La Mojana y sellar Caregato",
-        "url": "https://www.valoraanalitik.com/gobierno-anuncia-plan-de-53-billones-para-transformar-la-mojana-y-cerrar-caregato/",
-        "resumen": "La propuesta busca mejorar la coordinación entre las entidades que tienen responsabilidades en la región.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno anuncia plan de $5,3 billones para transformar La Mojana y cerrar Caregato",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Tarifas de IVA para licores, vinos y aperitivos registrarán fuerte aumento en el año 2027",
-        "url": "https://www.valoraanalitik.com/precio-de-licores-vinos-y-aperitivos-subira-con-fuerza-en-2027-asi-quedaran-nuevas-tarifas-de-iva/",
-        "resumen": "La reforma tributaria también explica cómo se distribuirán el dinero recaudado.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Precio de licores, vinos y aperitivos subirá con fuerza en 2027: así quedarán nuevas tarifas de IVA",
-        "capturado": "2026-12-21T17:56:55-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Grupo Energía Bogotá cae en litigio guatemalteco: pedía compensación de US$422 millones",
+        "url": "https://www.valoraanalitik.com/grupo-energia-bogota-pierde-millonaria-disputa-en-guatemala-reclamaba-indemnizacion-por-us422-millones/",
+        "resumen": "Grupo Energía Bogotá y su filial TRECSA recibieron un fallo adverso en un litigio por inversiones eléctricas. El tribunal rechazó la millonaria reclamación.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Energía Bogotá pierde millonaria disputa en Guatemala: reclamaba indemnización por US$422 millones",
+        "capturado": "2026-12-24T12:53:18-05:00"
+      },
       {
         "titulo": "LinkU Capital Summit y Conexión Summit se fusionan para afianzar la cumbre de negocios y capital de Medellín en 2027",
         "url": "https://www.valoraanalitik.com/linku-capital-summit-y-conexion-summit-se-unen-para-consolidar-la-gran-cumbre-de-capital-y-negocios-de-medellin-en-2027/",
@@ -1194,16 +1204,6 @@
         "subseccion": "Internacional",
         "publicacion": "",
         "titulo_fuente": "Gremios cuestionan acuerdo comercial con Estados Unidos y advierten riesgos para arroz, pollo y lácteos",
-        "capturado": "2026-12-17T19:55:38-05:00"
-      },
-      {
-        "titulo": "Centro oncológico expande su presencia en Colombia mediante una nueva sede y atención especializada",
-        "url": "https://www.valoraanalitik.com/instituto-oncologico-amplia-su-operacion-en-colombia-con-nueva-sede-y-tratamientos-especializados/",
-        "resumen": "La nueva sede ofrecerá 12 servicios especializados y tratamientos contra el cáncer. Conozca qué atención estará disponible y cómo funcionará.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Instituto oncológico amplía su operación en Colombia con nueva sede y tratamientos especializados",
         "capturado": "2026-12-17T19:55:38-05:00"
       }
     ]
