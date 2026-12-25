@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-25T05:11:11-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-25T12:19:45-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "El costo de vida en Colombia terminaría 2026 en 6,86 %, superior al cálculo previo de noviembre",
+        "url": "https://www.valoraanalitik.com/inflacion-en-colombia-cerraria-2026-en-686-por-encima-de-lo-proyectado-en-noviembre/",
+        "resumen": "Luego del repunte de la inflación de noviembre, los analistas ajustaron de nuevo sus proyecciones de fin de año al alza.",
+        "autor": "",
+        "subseccion": "Inflación",
+        "publicacion": "",
+        "titulo_fuente": "Inflación en Colombia cerraría 2026 en 6,86 %, por encima de lo proyectado en noviembre",
+        "capturado": "2026-12-25T12:19:45-05:00"
+      },
+      {
+        "titulo": "Entrevista | Bata relanzará la marca North Star en 2027 y prevé un incremento de dos dígitos en el país",
+        "url": "https://www.valoraanalitik.com/entrevista-bata-colombia-crecimiento-2027/",
+        "resumen": "Bata cumplió las aperturas previstas para 2026 y ve un gran potencial en las ciudades intermedias, dijo su gerente general, Gustavo Orozco.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Bata relanzará su marca North Star en 2027 y espera un crecimiento de doble dígito en Colombia",
+        "capturado": "2026-12-25T12:19:45-05:00"
+      },
+      {
+        "titulo": "A partir de este momento el costo de vida en el país descendería con fuerza, excepto si sube un riesgo fuerte",
+        "url": "https://www.valoraanalitik.com/desde-esta-fecha-la-inflacion-en-colombia-empezaria-a-ceder-con-fuerza-salvo-que-aumente-importante-riesgo/",
+        "resumen": "Que la inflación en Colombia baje dependerá de que no se materialicen importantes escenarios de riesgo",
+        "autor": "",
+        "subseccion": "Inflación",
+        "publicacion": "",
+        "titulo_fuente": "Desde esta fecha la inflación en Colombia empezaría a ceder con fuerza, salvo que aumente importante riesgo",
+        "capturado": "2026-12-25T12:19:45-05:00"
+      },
       {
         "titulo": "Especialistas prevén tipos de interés estables o crecientes durante los primeros seis meses de 2027",
         "url": "https://www.valoraanalitik.com/analistas-anticipan-tasas-de-interes-congeladas-o-al-alza-en-la-primera-mitad-de-2027/",
@@ -573,39 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Dólar en Colombia arranca al alza a la espera de efectos de la reforma tributaria y decisiones de bancos centrales",
         "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Premercado | Variación mixta en acciones por veto de EE. UU. a chips y alza del crudo debido a conflicto en Medio Oriente",
-        "url": "https://www.valoraanalitik.com/premercado-bolsas-mixtas-ante-restricciones-de-ee-uu-a-chips-y-repunte-del-petroleo-por-tensiones-en-oriente-medio/",
-        "resumen": "Irán amplió su campaña contra el transporte marítimo comercial, atacando embarcaciones involucradas en transferencias de crudo.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Bolsas mixtas ante restricciones de EE. UU. a chips y repunte del petróleo por tensiones en Oriente Medio",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Aumenta la fricción entre Estados Unidos y Cuba: demócratas señalan a Trump de planear una incursión armada",
-        "url": "https://www.valoraanalitik.com/crece-la-tension-entre-estados-unidos-y-cuba-democratas-acusan-a-trump-de-preparar-una-intervencion-militar/",
-        "resumen": "Reviven las alertas sobre una posible intervención de Estados Unidos en Cuba.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Crece la tensión entre Estados Unidos y Cuba: demócratas acusan a Trump de preparar una intervención militar",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "El costo del crédito en Colombia debiera elevarse a lo largo del 2027 de materializarse tales amenazas",
-        "url": "https://www.valoraanalitik.com/tasas-de-interes-en-colombia-tendrian-que-volver-a-subir-durante-todo-el-2027-si-se-cumplen-estos-riesgos/",
-        "resumen": "De momento, las proyecciones de los analistas señalan que las tasas de interés en Colombia bajarían al 11 % en 2027",
-        "autor": "",
-        "subseccion": "Tasas de interes en colombia",
-        "publicacion": "",
-        "titulo_fuente": "Tasas de interés en Colombia tendrían que volver a subir durante todo el 2027 si se cumplen estos riesgos",
-        "capturado": "2026-12-22T06:13:31-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Cacharrería Mundial apunta a alcanzar 12.000 ferreterías nacionales hacia el año 2028",
+        "url": "https://www.valoraanalitik.com/el-plan-de-expansion-de-cacharreria-mundial-para-2028/",
+        "resumen": "La compañía proyecta ampliar su presencia con un modelo de atención que integra la gestión comercial con herramientas de IA.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Cacharrería Mundial busca llegar a 12.000 ferreterías en Colombia para 2028",
+        "capturado": "2026-12-25T12:19:45-05:00"
+      },
+      {
+        "titulo": "Cuatro impactos principales del incremento del salario mínimo de 2027 en la economía según especialista",
+        "url": "https://www.valoraanalitik.com/salario-minimo-2027-cuatro-efectos-clave-que-tendria-el-aumento-sobre-la-economia-segun-experto/",
+        "resumen": "El principal reto hacia 2027 será impulsar la productividad empresarial para absorber el aumento de los costos laborales sin trasladarlos a los precios finales.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Salario mínimo 2027: cuatro efectos clave que tendría el aumento sobre la economía, según experto",
+        "capturado": "2026-12-25T12:19:45-05:00"
+      },
+      {
+        "titulo": "Bata relanzará la marca North Star en 2027 proyectando expansión de dos dígitos en el país",
+        "url": "https://www.valoraanalitik.com/entrevista-bata-colombia-crecimiento-2027/",
+        "resumen": "Bata cumplió las aperturas previstas para 2026 y ve un gran potencial en las ciudades intermedias, dijo su gerente general, Gustavo Orozco.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Bata relanzará su marca North Star en 2027 y espera un crecimiento de doble dígito en Colombia",
+        "capturado": "2026-12-25T12:19:45-05:00"
+      },
       {
         "titulo": "Cerveza Sol y Tajín lanzan kit en Colombia para subir ventas decembrinas",
         "url": "https://www.valoraanalitik.com/cerveza-sol-y-tajin-se-unen-en-colombia-con-nuevo-kit-para-impulsar-ventas-durante-la-temporada-de-fin-de-ano/",
@@ -1174,36 +1204,6 @@
         "subseccion": "Estilo de vida",
         "publicacion": "",
         "titulo_fuente": "Más rutas desde las regiones y menos escalas: así creció Wingo en 2026",
-        "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Culmina la excavación del túnel Seminario 2 en el megaproyecto vial de doble calzada Medellín-Rionegro",
-        "url": "https://www.valoraanalitik.com/lista-excavacion-tunel-seminario-2-megaproyecto-de-doble-calzada-entre-medellin-y-rionegro/",
-        "resumen": "Este viernes, la concesionaria concretará el ‘cale’ de esta infraestructura, es decir, la unión de los dos frentes de obra.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Lista excavación del túnel Seminario 2: así va el megaproyecto de doble calzada entre Medellín y Rionegro",
-        "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Estrategia de Toyota en su planta argentina al integrar inteligencia artificial con capital humano",
-        "url": "https://www.valoraanalitik.com/asi-combina-toyota-la-inteligencia-artificial-y-el-talento-humano-en-su-planta-de-argentina/",
-        "resumen": "Toyota apuesta por la automatización, la inteligencia artificial y una inversión de US$1.300 millones para ampliar su capacidad de producción en Argentina.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Así combina Toyota la inteligencia artificial y el talento humano en su planta de Argentina",
-        "capturado": "2026-12-18T13:18:21-05:00"
-      },
-      {
-        "titulo": "Puntos Colombia transforma información de compras en opciones de expansión empresarial",
-        "url": "https://www.valoraanalitik.com/puntos-colombia-convierte-los-datos-de-consumo-en-oportunidades-de-crecimiento-para-las-marcas/",
-        "resumen": "El desafío no consiste únicamente en alcanzar a más personas, sino en comprender sus intereses.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Puntos Colombia convierte los datos de consumo en oportunidades de crecimiento para las marcas",
         "capturado": "2026-12-18T13:18:21-05:00"
       }
     ]
