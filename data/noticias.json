@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-24T17:38:23-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-24T21:56:34-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Especialistas prevén tipos de interés estables o crecientes durante los primeros seis meses de 2027",
+        "url": "https://www.valoraanalitik.com/analistas-anticipan-tasas-de-interes-congeladas-o-al-alza-en-la-primera-mitad-de-2027/",
+        "resumen": "Los expertos proyectan un periodo prolongado de tasas altas por más tiempo, en el que no se descartan incrementos adicionales a corto plazo.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Analistas anticipan tasas de interés congeladas o al alza en la primera mitad de 2027",
+        "capturado": "2026-12-24T21:56:34-05:00"
+      },
       {
         "titulo": "Hacia el término de 2026 se venderían casi 18.500 casas nuevas en Antioquia y 194 proyectos empezarían en dos años",
         "url": "https://www.valoraanalitik.com/antioquia-cerraria-2026-con-cerca-de-18-500-viviendas-nuevas-vendidas-en-dos-anos-iniciarian-194-proyectos/",
@@ -593,16 +603,6 @@
         "publicacion": "",
         "titulo_fuente": "Tasas de interés en Colombia tendrían que volver a subir durante todo el 2027 si se cumplen estos riesgos",
         "capturado": "2026-12-22T06:13:31-05:00"
-      },
-      {
-        "titulo": "Visto bueno a reforma tributaria venezolana para reducir tributos, captar capital y traer fondos",
-        "url": "https://www.valoraanalitik.com/aprobada-reforma-tributaria-en-venezuela-para-bajar-impuestos-atraer-inversion-y-repatriar-recursos/",
-        "resumen": "La reforma tributaria tiene fijada su fecha de entrada en vigor para el próximo 31 de diciembre.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Aprobada reforma tributaria en Venezuela para bajar impuestos, atraer inversión y repatriar recursos",
-        "capturado": "2026-12-21T22:47:42-05:00"
       }
     ],
     "Empresariales": [
