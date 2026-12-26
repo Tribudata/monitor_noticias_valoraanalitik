@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-26T11:07:59-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-26T15:17:14-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "De la Espriella planea reforma estatal: unirá ministerios y suprimirá entidades",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-reforma-estado-fusionara-ministerios-eliminara-entidades/",
+        "resumen": "El plan busca reducir hasta 70 % el gasto en contratos de prestación de servicios y evalúa suprimir las CAR. Los decretos deben salir antes de junio de 2027.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella anuncia reforma del Estado: fusionará ministerios y eliminará entidades",
+        "capturado": "2026-12-26T15:17:14-05:00"
+      },
+      {
+        "titulo": "De la Espriella dialogó con Trump ante la tensión EE. UU.-Cuba: trataron seguridad y comercio",
+        "url": "https://www.valoraanalitik.com/llamada-de-la-espriella-trump-cuba-eeuu/",
+        "resumen": "Seguridad, comercio y lucha contra el narcoterrorismo fueron los temas de la conversación telefónica.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella habló con Trump en medio de la tensión entre Estados Unidos y Cuba: seguridad y comercio en la agenda",
+        "capturado": "2026-12-26T15:17:14-05:00"
+      },
+      {
+        "titulo": "Efecto de la Ley de Rescate en la inflación de 2027 según las estimaciones",
+        "url": "https://www.valoraanalitik.com/ley-rescate-reforma-inflacion-efectos/",
+        "resumen": "Combustibles y electricidad explicarían cerca del 60 % del efecto, que se concentraría en enero, mayo y julio.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Ley de Rescate tendría efecto en la inflación de 2027: estos son los cálculos",
+        "capturado": "2026-12-26T15:17:14-05:00"
+      },
       {
         "titulo": "Entrevista: Avon detalla su plan en Colombia para 2027 enfocado en belleza, cosméticos y comercio digital",
         "url": "https://www.valoraanalitik.com/perfumes-maquillaje-entrevista-avon-2027/",
@@ -573,39 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Gobierno decreta adición al presupuesto de regalías de 2025-2026: estos son los departamentos que recibirán más recursos",
         "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio en el país aumenta y termina en $3.477 durante la racha alcista del crudo",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-sube-y-cierra-en-3-477-en-medio-del-rally-del-petroleo/",
-        "resumen": "La divisa abrió al alza en $3.450, nivel que funcionó como piso intradiario, y escaló de forma sostenida hasta tocar un techo máximo de $3.497,74.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia sube y cierra en $3.477 en medio del rally del petróleo",
-        "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Cobro de automotores 2027: conozca las nuevas bases para liquidar el monto a cancelar",
-        "url": "https://www.valoraanalitik.com/impuesto-vehicular-2027-estos-son-los-nuevos-valores-para-calcular-cuanto-debe-pagar/",
-        "resumen": "El impuesto vehicular tendrá nuevos rangos de valor en 2027. La cifra que determina cuánto debe pagar cada propietario ya quedó definida.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Impuesto vehicular 2027: estos son los nuevos valores para calcular cuánto debe pagar",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Firma Lovelytics, de origen colomboargentino, comprada por compañía del S&P 500 por US$525 millones",
-        "url": "https://www.valoraanalitik.com/lovelytics-tecnologica-adquirida-sp-500/",
-        "resumen": "Lovelytics venía de surtir un proceso de fusión en enero de 2025. Desde entonces la compañía había crecido en un 118 %.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Tecnológica Lovelytics, con raíces colomboargentinas, es adquirida por empresa del S&P 500 en una transacción por US$525 millones",
-        "capturado": "2026-12-22T13:09:33-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Inteligencia artificial y robótica: las nuevas inversiones del sector del bienestar",
+        "url": "https://www.valoraanalitik.com/las-nuevas-apuestas-de-la-industria-del-bienestar/",
+        "resumen": "El sector explora solucions que integran ergonomía, automatización y personalización en espacios cotidianos como el dormitorio.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Robotica e inteligencia artificial: las nuevas apuestas de la industria del bienestar",
+        "capturado": "2026-12-26T15:17:14-05:00"
+      },
       {
         "titulo": "Entrevista | El plan de Avon para expandirse en Colombia hacia 2027 abarca cosméticos, aromas y comercio en red",
         "url": "https://www.valoraanalitik.com/perfumes-maquillaje-entrevista-avon-2027/",
@@ -1194,16 +1204,6 @@
         "subseccion": "Salario minimo",
         "publicacion": "",
         "titulo_fuente": "El costo oculto del salario mínimo: lo que deberán pagar las pequeñas empresas por sus trabajadores en 2027",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Relevante | Líder del BanRep alerta mayor presión inflacionaria y previsión de tasas globales al alza",
-        "url": "https://www.valoraanalitik.com/relevante-gerente-banrep-advierte-mayores-presiones-para-la-inflacion-y-expectativa-de-tasas-mas-altas-en-el-mundo/",
-        "resumen": "Villar advierte factores que pueden conducir a mecanismos de indexación, a niveles de inflación más altos de lo que estaba previsto.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Gerente BanRep advierte mayores presiones para la inflación y expectativa de tasas más altas en el mundo",
         "capturado": "2026-12-18T17:19:45-05:00"
       }
     ]
