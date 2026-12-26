@@ -1,9 +1,49 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-26T04:37:14-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-26T11:07:59-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Entrevista: Avon detalla su plan en Colombia para 2027 enfocado en belleza, cosméticos y comercio digital",
+        "url": "https://www.valoraanalitik.com/perfumes-maquillaje-entrevista-avon-2027/",
+        "resumen": "Más de la mitad de los pedidos de Natura y Avon en el país ya es impulsada por contenido digital y la red conjunta supera las 190.000 consultoras.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Perfumes, maquillaje y venta digital: la estrategia de Avon para crecer en Colombia en 2027",
+        "capturado": "2026-12-26T11:07:59-05:00"
+      },
+      {
+        "titulo": "Reforma tributaria en Colombia gravará con IVA las apuestas deportivas: detalles clave de la medida",
+        "url": "https://www.valoraanalitik.com/apuestas-deportivas-en-colombia-tendran-iva-por-cuenta-de-la-reforma-tributaria-esto-es-lo-que-debe-saber/",
+        "resumen": "Las apuestas deportivas en Colombia vienen creciendo con fuerza. Los principales equipos de fútbol del país tienen su patrocinio",
+        "autor": "",
+        "subseccion": "Valorasports",
+        "publicacion": "",
+        "titulo_fuente": "Apuestas deportivas en Colombia tendrán IVA por cuenta de la reforma tributaria: Esto es lo que debe saber",
+        "capturado": "2026-12-26T11:07:59-05:00"
+      },
+      {
+        "titulo": "Gobierno de Estados Unidos limita vuelos hacia Miami ante la creciente tensión diplomática con Cuba",
+        "url": "https://www.valoraanalitik.com/estados-unidos-trafico-aereo-miami-cuba/",
+        "resumen": "La orden coincide con la evaluación de Trump sobre una acción militar en Cuba y con ejercicios del Comando Sur cerca de Guantánamo.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Estados Unidos restringe el tráfico aéreo hacia Miami en medio de tensión con Cuba",
+        "capturado": "2026-12-26T11:07:59-05:00"
+      },
+      {
+        "titulo": "Tributaria en Colombia reduciría cerca de un 1 por ciento el ingreso disponible de los hogares",
+        "url": "https://www.valoraanalitik.com/con-reforma-tributaria-en-colombia-hogares-podrian-perder-un-1-de-su-ingreso-disponible/",
+        "resumen": "El Observatorio Fiscal de la Javeriana reveló que el impuesto al consumo y las contribuciones a la seguridad social golpean diferentes sectores.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Con reforma tributaria en Colombia, hogares podrían perder un 1 % de su ingreso disponible",
+        "capturado": "2026-12-26T11:07:59-05:00"
+      },
       {
         "titulo": "Coomotor recibe 12 buses de dos pisos tras aporte superior a $20.000 millones de Scania en Colombia",
         "url": "https://www.valoraanalitik.com/scania-invierte-mas-de-20-000-millones-en-colombia-con-entrega-de-12-buses-doble-piso-a-coomotor/",
@@ -563,49 +603,19 @@
         "publicacion": "",
         "titulo_fuente": "Tecnológica Lovelytics, con raíces colomboargentinas, es adquirida por empresa del S&P 500 en una transacción por US$525 millones",
         "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Sectores vulnerables quedarían exentos de IVA según nuevo plan piloto del Gobierno De la Espriella",
-        "url": "https://www.valoraanalitik.com/poblaciones-vulnerables-no-pagarian-iva-con-nuevo-plan-piloto-que-preparara-el-gobierno-de-la-espriella/",
-        "resumen": "Gobierno reglamentará piloto de IVA Cero para población vulnerable tras aprobación de la Ley de Rescate Económico.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Poblaciones vulnerables no pagarían IVA con nuevo plan piloto que preparará el Gobierno De la Espriella",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Inscribir un signo distintivo subirá de precio en Colombia: estas son las tarifas para 2027",
-        "url": "https://www.valoraanalitik.com/registrar-una-marca-sera-mas-costoso-en-colombia-estas-son-las-nuevas-tarifas-de-2027/",
-        "resumen": "Registrar una marca exige revisar algo más que el costo inicial: la SIC fijó cobros distintos según el trámite, el número de clases y el canal de solicitud.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Registrar una marca será más costoso en Colombia: estas son las nuevas tarifas de 2027",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Esteban Botero Álvarez asume como nuevo presidente de la Financiera de Desarrollo Nacional FDN",
-        "url": "https://www.valoraanalitik.com/esteban-botero-alvarez-nuevo-presidente-de-la-financiera-de-desarrollo-nacional/",
-        "resumen": "El ejecutivo liderará una de las entidades financieras más importantesen estructuración, asesoría y financiación de megaproyectos.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Esteban Botero Álvarez es el nuevo presidente de la Financiera de Desarrollo Nacional (FDN)",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Bienes y servicios sujetos a gravámenes desde 2027 en el país",
-        "url": "https://www.valoraanalitik.com/los-productos-y-servicios-que-tendran-nuevos-impuestos-en-colombia-a-partir-de-2027/",
-        "resumen": "La Ley de Rescate prepara cambios que llegarán al bolsillo por distintas vías. Hay productos de consumo diario y servicios que tendrán nuevos impuestos.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Los productos y servicios que tendrán nuevos impuestos en Colombia a partir de 2027",
-        "capturado": "2026-12-22T13:09:33-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Entrevista | El plan de Avon para expandirse en Colombia hacia 2027 abarca cosméticos, aromas y comercio en red",
+        "url": "https://www.valoraanalitik.com/perfumes-maquillaje-entrevista-avon-2027/",
+        "resumen": "Más de la mitad de los pedidos de Natura y Avon en el país ya es impulsada por contenido digital y la red conjunta supera las 190.000 consultoras.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Perfumes, maquillaje y venta digital: la estrategia de Avon para crecer en Colombia en 2027",
+        "capturado": "2026-12-26T11:07:59-05:00"
+      },
       {
         "titulo": "Scania destina más de $20.000 millones en el país al entregar 12 buses de dos pisos a Coomotor",
         "url": "https://www.valoraanalitik.com/scania-invierte-mas-de-20-000-millones-en-colombia-con-entrega-de-12-buses-doble-piso-a-coomotor/",
@@ -1194,16 +1204,6 @@
         "subseccion": "Finanzaspersonales",
         "publicacion": "",
         "titulo_fuente": "Relevante | Gerente BanRep advierte mayores presiones para la inflación y expectativa de tasas más altas en el mundo",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Alerta: Banco de la República sorprende al mercado con subida de tasas de interés a 12,50 %",
-        "url": "https://www.valoraanalitik.com/banco-de-la-republica-define-tasas-de-interes-ultima-reunion-del-2026/",
-        "resumen": "Más del 60 % de las entidades consultadas por ANIF preveía que los tipos se mantendrían en el nivel actual.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Banco de la República sorprende al mercado con aumento de tasas de interés a 12,50 %",
         "capturado": "2026-12-18T17:19:45-05:00"
       }
     ]
