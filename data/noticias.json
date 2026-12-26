@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-26T15:17:14-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-26T18:55:07-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Compañía paisa proyecta millonaria inversión al 2027 y busca elevar sus ventas un 17 %",
+        "url": "https://www.valoraanalitik.com/empresa-antioquena-anuncia-inversion-millonaria-para-2027-apunta-a-crecer-17-en-ventas/",
+        "resumen": "La empresa antioqueña busca ganar terreno en mercados internacionales y acelerar su transformación tecnológica.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Empresa antioqueña anuncia inversión millonaria para 2027: apunta a crecer 17 % en ventas",
+        "capturado": "2026-12-26T18:55:07-05:00"
+      },
       {
         "titulo": "De la Espriella planea reforma estatal: unirá ministerios y suprimirá entidades",
         "url": "https://www.valoraanalitik.com/de-la-espriella-reforma-estado-fusionara-ministerios-eliminara-entidades/",
@@ -593,19 +603,29 @@
         "publicacion": "",
         "titulo_fuente": "Vicepresidente Restrepo representará a Colombia en reunión del Escudo de las Américas convocada por Trump en Mar-a-Lago",
         "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Administración nacional fija adición presupuestal de regalías 2025-2026 y señala regiones con mayores dineros",
-        "url": "https://www.valoraanalitik.com/gobierno-decreta-adicion-al-presupuesto-de-regalias-de-2025-2026-estos-son-los-departamentos-que-recibiran-mas-recursos/",
-        "resumen": "El Cesar será el departamento que recibirá la mayor cantidad de recursos, con aproximadamente $56.180 millones.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno decreta adición al presupuesto de regalías de 2025-2026: estos son los departamentos que recibirán más recursos",
-        "capturado": "2026-12-22T18:28:19-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Compañía paisa programa desembolso gigante al 2027 y busca elevar facturación un 17 por ciento",
+        "url": "https://www.valoraanalitik.com/empresa-antioquena-anuncia-inversion-millonaria-para-2027-apunta-a-crecer-17-en-ventas/",
+        "resumen": "La empresa antioqueña busca ganar terreno en mercados internacionales y acelerar su transformación tecnológica.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Empresa antioqueña anuncia inversión millonaria para 2027: apunta a crecer 17 % en ventas",
+        "capturado": "2026-12-26T18:55:07-05:00"
+      },
+      {
+        "titulo": "Productividad corporativa subiría hasta un 25 por ciento rediseñando procesos con IA, dice Bain",
+        "url": "https://www.valoraanalitik.com/empresas-podrian-aumentar-hasta-25-su-productividad-con-rediseno-de-procesos-mediante-ia-segun-bain/",
+        "resumen": "Para convertir los proyectos piloto en resultados sostenibles, Bain propone un modelo de nueve elementos agrupados en tres frentes.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Empresas podrían aumentar hasta 25 % su productividad con rediseño de procesos mediante IA, según Bain",
+        "capturado": "2026-12-26T18:55:07-05:00"
+      },
       {
         "titulo": "Inteligencia artificial y robótica: las nuevas inversiones del sector del bienestar",
         "url": "https://www.valoraanalitik.com/las-nuevas-apuestas-de-la-industria-del-bienestar/",
@@ -1184,26 +1204,6 @@
         "subseccion": "Mercados",
         "publicacion": "",
         "titulo_fuente": "Canacol logra acuerdos con nueve compañías y sigue negociando contrato para Cerro Matoso: estos son los detalles",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Copiloto mejora gastos y logística vial empresarial mediante pago electrónico con estas ventajas",
-        "url": "https://www.valoraanalitik.com/con-copiloto-empresas-optimizan-costos-y-operacion-en-carretera-estos-son-los-beneficios-del-pago-electronico/",
-        "resumen": "Copiloto ofrece soluciones que buscan atender las necesidades de las empresas y centralizar diferentes transacciones relacionadas con la movilidad.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Con Copiloto, empresas optimizan costos y operación en carretera: estos son los beneficios del pago electrónico",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "El valor implícito del salario mínimo: pagos exigidos a pymes por sus empleados para 2027",
-        "url": "https://www.valoraanalitik.com/el-costo-oculto-del-salario-minimo-lo-que-deberan-pagar-las-pequenas-empresas-por-sus-trabajadores-en-2027/",
-        "resumen": "El salario mínimo de 2027 elevará los costos de las pequeñas empresas. Un análisis advierte que sus utilidades caerían casi a la mitad si no ajustan finanzas.",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "El costo oculto del salario mínimo: lo que deberán pagar las pequeñas empresas por sus trabajadores en 2027",
         "capturado": "2026-12-18T17:19:45-05:00"
       }
     ]
