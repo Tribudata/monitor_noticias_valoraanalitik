@@ -1,9 +1,59 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-27T06:58:55-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-27T12:58:24-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Primicia | Carolina Escobar regresa a Fiducentral luego de su paso por Hidroituango",
+        "url": "https://www.valoraanalitik.com/primicia-carolina-escobar-fiducentral-tras-hidroituango/",
+        "resumen": "Escobar deja la gerencia de Hidroituango, cargo que asumirá el exministro de Agricultura Rodolfo Zea.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Primicia | Carolina Escobar vuelve a Fiducentral tras su paso por Hidroituango",
+        "capturado": "2026-12-27T12:58:24-05:00"
+      },
+      {
+        "titulo": "Tributo de renta corporativo: los recortes alivian liquidez mas no detienen la sobretasa",
+        "url": "https://www.valoraanalitik.com/impuesto-de-renta-empresarial-los-descuentos-alivian-la-caja-pero-no-frenan-el-impacto-de-la-sobretasa/",
+        "resumen": "Los nuevos descuentos tributarios reducen la carga fiscal de algunas empresas, pero resultan insuficientes para compensar la tarifa del 40 %.",
+        "autor": "",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "",
+        "titulo_fuente": "Impuesto de renta empresarial: los descuentos alivian la caja, pero no frenan el impacto de la sobretasa",
+        "capturado": "2026-12-27T12:58:24-05:00"
+      },
+      {
+        "titulo": "Contratación estatal en Colombia: 45 % de los procesos registró un único proponente en 2026",
+        "url": "https://www.valoraanalitik.com/contratacion-publica-en-colombia-45-de-las-licitaciones-tuvo-un-solo-oferente-en-2026/",
+        "resumen": "Estas son tres medidas para ampliar la participación empresarial y fortalecer la transparencia en el uso de los recursos públicos.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Contratación pública en Colombia: 45 % de las licitaciones tuvo un solo oferente en 2026",
+        "capturado": "2026-12-27T12:58:24-05:00"
+      },
+      {
+        "titulo": "Exministro de Agricultura Rodolfo Zea Navarro, flamante gerente general de la Sociedad Hidroituango",
+        "url": "https://www.valoraanalitik.com/exministro-agricultura-rodolfo-zea-nuevo-gerente-general-hidroituango/",
+        "resumen": "Zea cuenta con más de 30 años de experiencia en dirección pública y financiera, estructuración de proyectos de infraestructura y gestión de recursos.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Exministro de Agricultura Rodolfo Zea Navarro, nuevo gerente general de la Sociedad Hidroituango",
+        "capturado": "2026-12-27T12:58:24-05:00"
+      },
+      {
+        "titulo": "Compras externas de acero del sudeste asiático crecieron 20 veces en Colombia: ANDI advierte al sector",
+        "url": "https://www.valoraanalitik.com/importaciones-acero-sudeste-asiatico-andi/",
+        "resumen": "El precio del gas para las siderúrgicas subió 121 % en promedio entre 2024 y 2026. El sector genera cerca de 50.000 empleos directos e indirectos.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Importaciones de acero del sudeste asiático se multiplicaron por 20 en Colombia: ANDI alerta por la industria",
+        "capturado": "2026-12-27T12:58:24-05:00"
+      },
       {
         "titulo": "Estos son los comestibles en Colombia que más encarecerían su valor el próximo año",
         "url": "https://www.valoraanalitik.com/estos-son-los-alimentos-en-colombia-que-mas-subirian-de-precio-el-ano-entrante/",
@@ -553,59 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Codirector Villamizar: “Me preocupa que nos acostumbremos a incumplir la meta de inflación»",
         "capturado": "2026-12-22T22:35:27-05:00"
-      },
-      {
-        "titulo": "The New York Times revela mayor despliegue militar de EE. UU. hacia Cuba con tropas y vuelos de vigilancia",
-        "url": "https://www.valoraanalitik.com/ee-uu-intensifica-planes-militares-contra-cuba-con-mas-vuelos-de-vigilancia-y-traslado-de-tropas-ny-times/",
-        "resumen": "Según un análisis publicado por The New York Times, la estrategia estadounidense busca aumentar la presión psicológica y política sobre Cuba.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "EE. UU. intensifica planes militares contra Cuba con más vuelos de vigilancia y traslado de tropas: NY Times",
-        "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Facultades extraordinarias permitirán al Ejecutivo reformar el Estado tras aprobarse la Ley de Rescate",
-        "url": "https://www.valoraanalitik.com/gobierno-avanzara-en-reforma-del-estado-con-facultades-extraordinarias-tras-aprobacion-de-ley-de-rescate/",
-        "resumen": "Gobierno alista recorte de cargos públicos y trámites con facultades extraordinarias.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno avanzará en reforma del Estado con facultades extraordinarias tras aprobación de Ley de Rescate",
-        "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Cierre del Ministerio de la Igualdad genera gastos de $3.900 millones y ahorros por casi $700.000 millones",
-        "url": "https://www.valoraanalitik.com/liquidacion-del-ministerio-de-la-igualdad-logra-ahorros-por-casi-700-000-millones-y-costos-de-3-900-millones/",
-        "resumen": "La liquidación del Ministerio de Igualdad avanza con la supresión del 68,95 % de los cargos y 55 denuncias por presuntas irregularidades.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Liquidación del Ministerio de la Igualdad logra ahorros por casi $700.000 millones y costos de $3.900 millones",
-        "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Cuentas del salario mínimo para 2027 indican que las compañías pagarán más de $3 millones por empleado",
-        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-empresas-tendran-que-pagar-mas-de-3-millones-por-cada-trabajador-estas-son-las-cuentas/",
-        "resumen": "El salario mínimo de 2027 no será el único gasto de las empresas: aportes, prestaciones y otros costos elevan la cuenta mensual por trabajador.",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo de 2027: empresas tendrán que pagar más de $3 millones por cada trabajador; estas son las cuentas",
-        "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Analistas prevén que Colombia requerirá otro ajuste fiscal en 2028 porque la reforma tributaria no alcanzará",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-no-bastara-colombia-necesitara-nuevo-ajuste-fiscal-en-2028-segun-analistas/",
-        "resumen": "La reducción del recaudo esperado frente a la propuesta original obligará al país a tramitar una nueva reforma tributaria o fiscal en 2028.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria no bastará: Colombia necesitará nuevo ajuste fiscal en 2028, según analistas",
-        "capturado": "2026-12-22T18:28:19-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Primicia | Carolina Escobar regresa a Fiducentral tras laborar en Hidroituango",
+        "url": "https://www.valoraanalitik.com/primicia-carolina-escobar-fiducentral-tras-hidroituango/",
+        "resumen": "Escobar deja la gerencia de Hidroituango, cargo que asumirá el exministro de Agricultura Rodolfo Zea.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Primicia | Carolina Escobar vuelve a Fiducentral tras su paso por Hidroituango",
+        "capturado": "2026-12-27T12:58:24-05:00"
+      },
+      {
+        "titulo": "Contratación pública en Colombia: el 45 % de las licitaciones tuvo un solo oferente en 2026",
+        "url": "https://www.valoraanalitik.com/contratacion-publica-en-colombia-45-de-las-licitaciones-tuvo-un-solo-oferente-en-2026/",
+        "resumen": "Estas son tres medidas para ampliar la participación empresarial y fortalecer la transparencia en el uso de los recursos públicos.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Contratación pública en Colombia: 45 % de las licitaciones tuvo un solo oferente en 2026",
+        "capturado": "2026-12-27T12:58:24-05:00"
+      },
+      {
+        "titulo": "Rodolfo Zea Navarro, exministro de Agricultura, asume como gerente general de la Sociedad Hidroituango",
+        "url": "https://www.valoraanalitik.com/exministro-agricultura-rodolfo-zea-nuevo-gerente-general-hidroituango/",
+        "resumen": "Zea cuenta con más de 30 años de experiencia en dirección pública y financiera, estructuración de proyectos de infraestructura y gestión de recursos.",
+        "autor": "",
+        "subseccion": "Nombramientos",
+        "publicacion": "",
+        "titulo_fuente": "Exministro de Agricultura Rodolfo Zea Navarro, nuevo gerente general de la Sociedad Hidroituango",
+        "capturado": "2026-12-27T12:58:24-05:00"
+      },
       {
         "titulo": "Compañía paisa programa desembolso gigante al 2027 y busca elevar facturación un 17 por ciento",
         "url": "https://www.valoraanalitik.com/empresa-antioquena-anuncia-inversion-millonaria-para-2027-apunta-a-crecer-17-en-ventas/",
@@ -1175,36 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Impulsan en Colombia iniciativas para hacer más sostenibles a los emprendedores y limpiar de plásticos ríos y mares",
         "capturado": "2026-12-19T13:14:31-05:00"
-      },
-      {
-        "titulo": "United Airlines incrementa sus vuelos en Colombia hacia Cartagena y anuncia su expansión al 2027",
-        "url": "https://www.valoraanalitik.com/united-airlines-amplia-su-operacion-en-colombia-con-cartagena-y-revela-sus-planes-de-expansion-para-2027/",
-        "resumen": "Francisco Trujillo, Colombia country sales manager de United Airlines, explicó las perspectivas de la nueva operación.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "United Airlines amplía su operación en Colombia con Cartagena y revela sus planes de expansión para 2027",
-        "capturado": "2026-12-19T13:14:31-05:00"
-      },
-      {
-        "titulo": "Fabricato progresa en su proceso de reestructuración y alista la presentación de su pacto a acreedores",
-        "url": "https://www.valoraanalitik.com/fabricato-reorganizacion-acuerdo-acreedores/",
-        "resumen": "La empresa textil pedirá a sus accionistas aval para suspender temporalmente el proceso en la SuperSociedades, mientras se aprueba el cálculo actuarial.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Fabricato avanza en su reorganización y se prepara para presentar acuerdo ante acreedores",
-        "capturado": "2026-12-18T17:19:45-05:00"
-      },
-      {
-        "titulo": "Canacol pacta con nueve firmas y prosigue charlas para contrato de Cerro Matoso con estos detalles",
-        "url": "https://www.valoraanalitik.com/canacol-logra-acuerdos-sigue-negociando/",
-        "resumen": "La SuperSociedades aplazó la audiencia para reconocer las órdenes canadienses que autorizaron terminar 19 contratos de suministro y transporte de gas.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Canacol logra acuerdos con nueve compañías y sigue negociando contrato para Cerro Matoso: estos son los detalles",
-        "capturado": "2026-12-18T17:19:45-05:00"
       }
     ]
   }
