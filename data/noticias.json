@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-27T00:10:21-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-27T06:58:55-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Estos son los comestibles en Colombia que más encarecerían su valor el próximo año",
+        "url": "https://www.valoraanalitik.com/estos-son-los-alimentos-en-colombia-que-mas-subirian-de-precio-el-ano-entrante/",
+        "resumen": "El precio de los alimentos en Colombia para el 2027 estará condicionado por la fuerte ola de calor",
+        "autor": "",
+        "subseccion": "Inflación",
+        "publicacion": "",
+        "titulo_fuente": "Estos son los alimentos en Colombia que más subirían de precio el año entrante",
+        "capturado": "2026-12-27T06:58:55-05:00"
+      },
       {
         "titulo": "Compañía paisa proyecta millonaria inversión al 2027 y busca elevar sus ventas un 17 %",
         "url": "https://www.valoraanalitik.com/empresa-antioquena-anuncia-inversion-millonaria-para-2027-apunta-a-crecer-17-en-ventas/",
@@ -592,16 +602,6 @@
         "subseccion": "Mercados",
         "publicacion": "",
         "titulo_fuente": "Reforma tributaria no bastará: Colombia necesitará nuevo ajuste fiscal en 2028, según analistas",
-        "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Vicepresidente Restrepo acudirá por Colombia a la cumbre del Escudo de las Américas citada por Trump en Mar-a-Lago",
-        "url": "https://www.valoraanalitik.com/vicepresidente-restrepo-representara-colombia-reunion-escudo-de-las-americas/",
-        "resumen": "El encuentro está programado para el próximo 29 de diciembre en la residencia de Mar-a-Lago, en Palm Beach, Florida.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Vicepresidente Restrepo representará a Colombia en reunión del Escudo de las Américas convocada por Trump en Mar-a-Lago",
         "capturado": "2026-12-22T18:28:19-05:00"
       }
     ],
