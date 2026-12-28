@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-27T21:18:16-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-28T05:12:57-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Última hora | Trump da detalles de la agresión a Cuba del 28 de diciembre y el régimen reacciona",
+        "url": "https://www.valoraanalitik.com/trump-entrega-detalles-ataque-a-cuba-28-diciembre-reacciones-desde-el-regimen/",
+        "resumen": "El mandatario reconoció que será necesario dialogar y afirmó que su equipo ya identifica personas que podrían asumir la conducción de Cuba.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Ahora | Trump entrega detalles del ataque a Cuba de este 28 de diciembre; hay reacciones desde el régimen",
+        "capturado": "2026-12-28T05:12:57-05:00"
+      },
+      {
+        "titulo": "Alerta | Trump ratifica embestida a Cuba: inicia acción bélica contra instalación militar habanera",
+        "url": "https://www.valoraanalitik.com/atencion-trump-confirma-ataque-a-cuba-lanza-operacion-base-militar-la-habana/",
+        "resumen": "El presidente advirtió que cualquier respuesta o acción ofensiva contra intereses de EE. UU. derivará en un ataque mucho más severo.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Trump confirma ataque a Cuba: lanza operación contra base militar en La Habana",
+        "capturado": "2026-12-28T05:12:57-05:00"
+      },
       {
         "titulo": "De la Espriella llama a empresarios y gremios para dar empleo a estatales despedidos por recortes",
         "url": "https://www.valoraanalitik.com/de-la-espriella-convoca-gremios-empresarios-emplear-funcionarios-reforma-estado/",
@@ -583,26 +603,6 @@
         "publicacion": "",
         "titulo_fuente": "Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción por Impuestos en Colombia",
         "capturado": "2026-12-23T13:06:12-05:00"
-      },
-      {
-        "titulo": "Premercado | Crudo cae más del 3 % luego de que Trump dijera que no prevé retomar pronto ataques a Irán",
-        "url": "https://www.valoraanalitik.com/premercado-petroleo-se-desploma-mas-del-3-tras-afirmar-trump-que-no-planea-retomar-pronto-los-ataques-contra-iran/",
-        "resumen": "Adicionalmente, la publicación del índice de precios del gasto en consumo personal (PCE) de EE. UU. será probablemente el evento principal del día.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Petróleo se desploma más del 3 % tras afirmar Trump que no planea retomar pronto los ataques contra Irán",
-        "capturado": "2026-12-23T13:06:12-05:00"
-      },
-      {
-        "titulo": "El Gobierno De la Espriella prepara profunda reforma a las fotomultas sobre sanciones, señales y SOAT",
-        "url": "https://www.valoraanalitik.com/mega-reforma-a-las-fotomultas-del-gobierno-de-la-espriella-cambios-multas-avisos-vias-control-soat/",
-        "resumen": "El Gobierno priorizaría el control del SOAT y la revisión tecnomecánica, al tiempo que ajustaría la señalización de las cámaras en las vías.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "La mega reforma a las fotomultas que alista el Gobierno De la Espriella: cambios en multas permitidas, avisos en vías y control del SOAT",
-        "capturado": "2026-12-23T06:17:46-05:00"
       }
     ],
     "Empresariales": [
