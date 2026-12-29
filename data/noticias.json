@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-29T07:12:27-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-29T15:19:49-05:00",
+  "nuevos_en_esta_corrida": 18,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Corte Constitucional bloqueó al Gobierno: no quitará fondos de salud ya asignados",
+        "url": "https://www.valoraanalitik.com/corte-constitucional-freno-al-gobierno-de-la-espriella-no-podra-quitar-recursos-de-salud-que-ya-estaban-asignados/",
+        "resumen": "La Corte protegió recursos de salud asignados que aún no se habían girado y puso límites al uso de fondos de la ADRES durante la emergencia.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Corte Constitucional frenó al Gobierno De la Espriella: no podrá quitar recursos de salud que ya estaban asignados",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Construcciones El Cóndor pagará deuda con cerca de $15.000 millones de la venta de Pacífico 3",
+        "url": "https://www.valoraanalitik.com/construcciones-el-condor-prepagara-deuda-tras-liberar-recursos-venta-pacifico-3/",
+        "resumen": "Los recursos provendrán del patrimonio autónomo administrado por Fiduciaria Bancolombia.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Construcciones El Cóndor destinará casi $15.000 millones a pago de deuda tras liberar recursos por venta de Pacífico 3",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Dólar en Colombia termina sin cambios en $3.418,15 durante sesión con baja liquidez navideña",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-estable-en-3-41815-en-una-jornada-de-baja-liquidez-de-fin-de-ano/",
+        "resumen": "La divisa abrió en $3.400, nivel que coincidió con el piso intradiario de la sesión, y posteriormente escaló hasta tocar un techo máximo de $3.431.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia cierra estable en $3.418,15 en una jornada de baja liquidez de fin de año",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Energía nuclear en Colombia: autorizan millonarios fondos para viabilidad de reactores en el Eje",
+        "url": "https://www.valoraanalitik.com/energia-nuclear-en-colombia-aprueban-millonarios-recursos-para-viabilidad-de-pequenos-reactores-en-el-eje-cafetero/",
+        "resumen": "La investigación durará 36 meses y no implica construir una central; el país estrenó este año su primera ley nuclear.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Energía nuclear en Colombia: aprueban millonarios recursos para viabilidad de pequeños reactores en el Eje Cafetero",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Entrevista | Schrader Camargo busca nuevos negocios tras lograr meta clave en Hidroituango",
+        "url": "https://www.valoraanalitik.com/schrader-camargo-apunta-a-nuevos-negocios-e-inversiones-tras-alcanzar-hito-clave-en-hidroituango/",
+        "resumen": "Andrés Canela, gerente de Schrader Camargo, destaca el papel del consorcio CYS en la recuperación y terminación de obras civiles de Hidroituango.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Schrader Camargo apunta a nuevos negocios e inversiones tras alcanzar hito clave en Hidroituango",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella interviene clave caja de compensación por crisis y remueve a cúpula directiva",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-interviene-importante-caja-de-compensacion-por-problemas-financieros-salen-su-director-y-miembros-del-consejo-directivo/",
+        "resumen": "El Gobierno De la Espriella detectó irregularidades en movimientos de recursos y fallas de control durante varios años en esta caja de compensación",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella interviene importante caja de compensación por problemas financieros: salen su director y miembros del Consejo Directivo",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Vicepresidente Restrepo viaja a Estados Unidos con agenda de energía, tecnología, minerales e inversión",
+        "url": "https://www.valoraanalitik.com/vicepresidente-restrepo-lleva-ee-uu-agenda-energia-tecnologia-minerales-criticos-inversion/",
+        "resumen": "La participación de Colombia en el Escudo de las Américas responde a un compromiso en materia de seguridad y lucha contra la criminalidad y el narcotráfico.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Vicepresidente Restrepo lleva a EE. UU. agenda de energía, tecnología, minerales críticos e inversión",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Deuda pública colombiana aumentó en noviembre y llegó al 63,6 por ciento del PIB",
+        "url": "https://www.valoraanalitik.com/deuda-publica-de-colombia-volvio-a-subir-a-noviembre-se-ubico-en-el-636-del-pib/",
+        "resumen": "La participación de la deuda interna dentro del total pasó del 69,75 % en enero de 2026 al 76,8 % en noviembre de 2026.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Deuda pública de Colombia volvió a subir a noviembre: se ubicó en el 63,6 % del PIB",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "De la Espriella dispone recortar trámites para abaratar y facilitar la importación de paneles solares",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-importar-paneles-solares-sea-mas-barato-facil/",
+        "resumen": "La orden apunta a eliminar barreras que dificultan y encarecen la importación de paneles solares, inversores, baterías.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella ordena simplificar trámites para que importar paneles solares sea más barato y fácil",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "San Cristóbal inaugura TransMiCable y surgen dudas sobre los planes en Soacha y La Calera",
+        "url": "https://www.valoraanalitik.com/bogota-estrena-transmicable-en-san-cristobal-y-estos-son-los-otros-proyectos-de-la-region/",
+        "resumen": "La nueva línea 2,87 kilómetros de recorrido, tres estaciones y proyecta movilizar a cerca de 35.000 pasajeros diarios.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "San Cristóbal estrena TransMiCable: ¿qué sigue para los proyectos de Soacha y La Calera?",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Colpensiones frena servicio físico y digital y clientes reportan trabas en gestiones prioritarias",
+        "url": "https://www.valoraanalitik.com/colpensiones-suspende-atencion-presencial-y-virtual-usuarios-denuncian-problemas-con-tramites-urgentes/",
+        "resumen": "Colpensiones cerró sus canales en plena temporada de fin de año y hay usuarios que no han podido avanzar con documentos clave para sus trámites.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Colpensiones suspende atención presencial y virtual: usuarios denuncian problemas con trámites urgentes",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Industria siderúrgica nacional solicita acciones prontas ante fuerte alza en tarifa del gas",
+        "url": "https://www.valoraanalitik.com/sector-del-acero-en-colombia-pide-medidas-urgentes-por-fuerte-aumento-del-precio-del-gas/",
+        "resumen": "El sector del acero en Colombia pide tener en cuenta el golpe al sector por cuenta de los nuevos acuerdos comerciales",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Sector del acero en Colombia pide medidas urgentes por fuerte aumento del precio del gas",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
       {
         "titulo": "Metro de Bogotá multa por $2.626 millones al concesionario de la Línea 1 por fallas en datos técnicos",
         "url": "https://www.valoraanalitik.com/metro-de-bogota-sanciona-con-2-626-millones-al-concesionario-de-la-linea-1-por-incumplimiento-en-informacion-tecnica/",
@@ -483,129 +603,69 @@
         "publicacion": "",
         "titulo_fuente": "Entrevista | Bata relanzará su marca North Star en 2027 y espera un crecimiento de doble dígito en Colombia",
         "capturado": "2026-12-25T12:19:45-05:00"
-      },
-      {
-        "titulo": "A partir de este momento el costo de vida en el país descendería con fuerza, excepto si sube un riesgo fuerte",
-        "url": "https://www.valoraanalitik.com/desde-esta-fecha-la-inflacion-en-colombia-empezaria-a-ceder-con-fuerza-salvo-que-aumente-importante-riesgo/",
-        "resumen": "Que la inflación en Colombia baje dependerá de que no se materialicen importantes escenarios de riesgo",
-        "autor": "",
-        "subseccion": "Inflación",
-        "publicacion": "",
-        "titulo_fuente": "Desde esta fecha la inflación en Colombia empezaría a ceder con fuerza, salvo que aumente importante riesgo",
-        "capturado": "2026-12-25T12:19:45-05:00"
-      },
-      {
-        "titulo": "Especialistas prevén tipos de interés estables o crecientes durante los primeros seis meses de 2027",
-        "url": "https://www.valoraanalitik.com/analistas-anticipan-tasas-de-interes-congeladas-o-al-alza-en-la-primera-mitad-de-2027/",
-        "resumen": "Los expertos proyectan un periodo prolongado de tasas altas por más tiempo, en el que no se descartan incrementos adicionales a corto plazo.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Analistas anticipan tasas de interés congeladas o al alza en la primera mitad de 2027",
-        "capturado": "2026-12-24T21:56:34-05:00"
-      },
-      {
-        "titulo": "Hacia el término de 2026 se venderían casi 18.500 casas nuevas en Antioquia y 194 proyectos empezarían en dos años",
-        "url": "https://www.valoraanalitik.com/antioquia-cerraria-2026-con-cerca-de-18-500-viviendas-nuevas-vendidas-en-dos-anos-iniciarian-194-proyectos/",
-        "resumen": "Se plantea una agenda de trabajo orientada a fortalecer la inversión, facilitar el acceso a vivienda y mejorar la competitividad del sector de cara a 2027.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Antioquia cerraría 2026 con cerca de 18.500 viviendas nuevas vendidas; en dos años iniciarían 194 proyectos",
-        "capturado": "2026-12-24T12:53:18-05:00"
-      },
-      {
-        "titulo": "Nuevas normas del Gobierno De la Espriella para obras urbanas: más pisos y casas prefabricadas sin licencia",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-cambia-reglas-para-reconstruir-edificios-y-viviendas/",
-        "resumen": "El decreto del Gobierno De la Espriella da pautas reconstruir edificios y facilitar instalación de viviendas en zonas afectadas por el terremoto.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella cambia reglas para reconstruir edificios y viviendas: permitirá más pisos y casas prefabricadas sin licencia de construcción",
-        "capturado": "2026-12-24T12:53:18-05:00"
-      },
-      {
-        "titulo": "El dólar en el país busca repuntar tras días a la baja: así cotiza este 24 de diciembre",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-intenta-recuperarse-tras-varias-jornadas-de-caidas-asi-se-mueve-este-24-de-diciembre/",
-        "resumen": "El dólar en Colombia abrió por debajo de $3.400 y luego mostró un repunte. Decisiones fiscales y monetarias marcaron su comportamiento reciente.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia intenta recuperarse tras varias jornadas de caídas: así se mueve este 24 de diciembre",
-        "capturado": "2026-12-24T12:53:18-05:00"
-      },
-      {
-        "titulo": "Navidad con vuelos alterados en el país: terminal aérea de Medellín informa cancelaciones y desvíos",
-        "url": "https://www.valoraanalitik.com/vuelos-en-colombia-afectados-en-navidad-aeropuerto-de-medellin-reporta-cancelaciones-y-desvios/",
-        "resumen": "La niebla en el aeropuerto José María Córdova obligó a restringir aterrizajes este 24 de diciembre. Hay vuelos cancelados, demorados y desviados.",
-        "autor": "",
-        "subseccion": "Aerolineas colombia",
-        "publicacion": "",
-        "titulo_fuente": "Vuelos en Colombia afectados en Navidad: aeropuerto de Medellín reporta cancelaciones y desvíos",
-        "capturado": "2026-12-24T12:53:18-05:00"
-      },
-      {
-        "titulo": "Tesla modificará sus políticas en territorio colombiano: derechos y garantías exigibles por sus compradores",
-        "url": "https://www.valoraanalitik.com/tesla-tendra-que-cambiar-sus-politicas-en-colombia-estos-son-los-derechos-y-garantias-que-podran-exigir-sus-clientes/",
-        "resumen": "La SIC ordenó a Tesla ajustar sus garantías y corregir información sobre entregas, seguridad y puntos de carga. Estas son las medidas que deberá cumplir.",
-        "autor": "",
-        "subseccion": "Vehiculos motores",
-        "publicacion": "",
-        "titulo_fuente": "Tesla tendrá que cambiar sus políticas en Colombia: estos son los derechos y garantías que podrán exigir sus clientes",
-        "capturado": "2026-12-24T12:53:18-05:00"
-      },
-      {
-        "titulo": "Posee Colombia el costo mayor para la contratación formal de un empleado",
-        "url": "https://www.valoraanalitik.com/colombia-tiene-el-costo-mas-alto-para-contratar-de-manera-formal-a-un-trabajador/",
-        "resumen": "Las empresas deben asumir costos extra por contratar a un trabajador de manera formal en Colombia",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "¿Colombia tiene el costo más alto para contratar de manera formal a un trabajador?",
-        "capturado": "2026-12-24T12:53:18-05:00"
-      },
-      {
-        "titulo": "GEB pierde millonario pleito guatemalteco al pedir pago de US$422 millones",
-        "url": "https://www.valoraanalitik.com/grupo-energia-bogota-pierde-millonaria-disputa-en-guatemala-reclamaba-indemnizacion-por-us422-millones/",
-        "resumen": "Grupo Energía Bogotá y su filial TRECSA recibieron un fallo adverso en un litigio por inversiones eléctricas. El tribunal rechazó la millonaria reclamación.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Grupo Energía Bogotá pierde millonaria disputa en Guatemala: reclamaba indemnización por US$422 millones",
-        "capturado": "2026-12-24T12:53:18-05:00"
-      },
-      {
-        "titulo": "Bolsas internacionales al alza en premercado por prórroga en tregua comercial entre EEUU y China",
-        "url": "https://www.valoraanalitik.com/premercado-las-bolsas-internacionales-suben-tras-la-extension-de-la-tregua-comercial-entre-estados-unidos-y-china/",
-        "resumen": "Los inversionistas reaccionan a la extensión de la tregua comercial entre Estados Unidos y China, mientras los precios del petróleo mantienen tendencia bajista.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Las bolsas internacionales suben tras la extensión de la tregua comercial entre Estados Unidos y China",
-        "capturado": "2026-12-24T12:53:18-05:00"
-      },
-      {
-        "titulo": "Alertan posible desabastecimiento hídrico en Colombia para 2027 por clima caluroso",
-        "url": "https://www.valoraanalitik.com/altas-temperaturas-en-colombia-advierten-riesgo-de-racionamiento-de-agua-en-2027/",
-        "resumen": "Las altas temperaturas y la persistencia de El Niño ponen en alerta a las ciudades colombianas. Un informe advierte sobre posibles racionamientos.",
-        "autor": "",
-        "subseccion": "Medio ambiente",
-        "publicacion": "",
-        "titulo_fuente": "Altas temperaturas en Colombia: advierten riesgo de racionamiento de agua en 2027",
-        "capturado": "2026-12-24T12:53:18-05:00"
-      },
-      {
-        "titulo": "Según minutas, directiva del Emisor analizó subir tipo de interés al 12,75 por ciento",
-        "url": "https://www.valoraanalitik.com/junta-del-banrep-considero-elevar-la-tasa-de-interes-hasta-el-1275-segun-las-minutas/",
-        "resumen": "El debate reflejó una profunda división frente a los retos económicos del país: inflación persistente, choques de oferta y crecimiento desacelerado.",
-        "autor": "",
-        "subseccion": "Banco de la republica",
-        "publicacion": "",
-        "titulo_fuente": "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
-        "capturado": "2026-12-23T22:37:16-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Construcciones El Cóndor pagará pasivos por cerca de $15.000 millones tras liberar fondos por venta de Pacífico 3",
+        "url": "https://www.valoraanalitik.com/construcciones-el-condor-prepagara-deuda-tras-liberar-recursos-venta-pacifico-3/",
+        "resumen": "Los recursos provendrán del patrimonio autónomo administrado por Fiduciaria Bancolombia.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Construcciones El Cóndor destinará casi $15.000 millones a pago de deuda tras liberar recursos por venta de Pacífico 3",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Energía nuclear en Colombia: avalan millonarios fondos para factibilidad de pequeños reactores en el Eje Cafetero",
+        "url": "https://www.valoraanalitik.com/energia-nuclear-en-colombia-aprueban-millonarios-recursos-para-viabilidad-de-pequenos-reactores-en-el-eje-cafetero/",
+        "resumen": "La investigación durará 36 meses y no implica construir una central; el país estrenó este año su primera ley nuclear.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Energía nuclear en Colombia: aprueban millonarios recursos para viabilidad de pequeños reactores en el Eje Cafetero",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Entrevista | Schrader Camargo busca nuevos negocios e inversiones tras lograr meta clave en Hidroituango",
+        "url": "https://www.valoraanalitik.com/schrader-camargo-apunta-a-nuevos-negocios-e-inversiones-tras-alcanzar-hito-clave-en-hidroituango/",
+        "resumen": "Andrés Canela, gerente de Schrader Camargo, destaca el papel del consorcio CYS en la recuperación y terminación de obras civiles de Hidroituango.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Schrader Camargo apunta a nuevos negocios e inversiones tras alcanzar hito clave en Hidroituango",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "De la Espriella ordena agilizar trámites para abaratar y facilitar la importación de paneles solares",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-importar-paneles-solares-sea-mas-barato-facil/",
+        "resumen": "La orden apunta a eliminar barreras que dificultan y encarecen la importación de paneles solares, inversores, baterías.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella ordena simplificar trámites para que importar paneles solares sea más barato y fácil",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Páramo Presenta finalizó 2026 con 1,6 millones de tiquetes vendidos y 151 eventos",
+        "url": "https://www.valoraanalitik.com/paramo-presenta-cerro-2026-con-16-millones-de-boletas-vendidas-y-151-espectaculos/",
+        "resumen": "La promotora registró compras desde más de 40 países y consolidó su presencia en cinco estadios y cuatro festivales.",
+        "autor": "",
+        "subseccion": "Conciertos eventos",
+        "publicacion": "",
+        "titulo_fuente": "Páramo Presenta cerró 2026 con 1,6 millones de boletas vendidas y 151 espectáculos",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
+      {
+        "titulo": "Starlink, propiedad de Elon Musk, ensayaría en Colombia nuevos dispositivos para incrementar cobertura y caudal",
+        "url": "https://www.valoraanalitik.com/starlink-de-elon-musk-podria-realizar-pruebas-colombia-nuevas-antenas/",
+        "resumen": "La iniciativa busca mejorar el servicio de conectividad, especialmente en zonas rurales, apartadas o de difícil acceso.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Starlink de Elon Musk podría realizar pruebas en Colombia con nuevas antenas para ampliar cobertura y capacidad",
+        "capturado": "2026-12-29T15:19:49-05:00"
+      },
       {
         "titulo": "Ventas de Madecentro superan el billón de pesos y prepara expansión al 2027 con planta en Cartagena",
         "url": "https://www.valoraanalitik.com/madecentro-supera-1-billon-en-ventas-y-alista-su-expansion-para-2027-con-una-nueva-planta-en-cartagena/",
@@ -1145,66 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Economía de Antioquia crecería cerca de 2,5 % en 2026, estima la Cámara de Comercio de Medellín; revela perspectivas 2027",
         "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Colombia alcanza arancel cero para 16 bienes en El Salvador y expande su entrada comercial",
-        "url": "https://www.valoraanalitik.com/colombia-logra-arancel-cero-para-16-productos-en-el-salvador-y-amplia-su-acceso-comercial/",
-        "resumen": "Actualmente, los bienes incluidos en la negociación pagan un arancel promedio del 18 %.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Colombia logra arancel cero para 16 productos en El Salvador y amplía su acceso comercial",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "De esta manera subirán los pagos parafiscales empresariales desde 2027 y los costos de contratación se elevarán con fuerza",
-        "url": "https://www.valoraanalitik.com/asi-aumentaran-pagos-de-parafiscales-para-las-empresas-2027/",
-        "resumen": "Los empresarios tendrán que pagar mayores cotizaciones para empleados que tengan ingresos superiores a 3 salarios mínimos.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Así aumentarán los pagos de parafiscales para las empresas desde 2027: costos de contratar subirán con fuerza",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "ProBarranquilla promueve 19 iniciativas de inversión por más de US$605 millones y apoya 48 eventos en 2026",
-        "url": "https://www.valoraanalitik.com/probarranquilla-impulsa-19-proyectos-de-inversion-por-mas-de-us605-millones-y-acompana-48-eventos-en-2026/",
-        "resumen": "Esta cifra acompañada por ProBarranquilla representa un crecimiento del 34 % frente a 2025 y la generación de más de 3.200 empleos.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "ProBarranquilla impulsa 19 proyectos de inversión por más de US$605 millones y acompaña 48 eventos en 2026",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "María Clara Múnera se apartará de la gerencia ejecutiva de AmCham Antioquia y Caldas",
-        "url": "https://www.valoraanalitik.com/cambio-direccion-amcham-antioquia-caldas/",
-        "resumen": "La Cámara informó que la salida de la ejecutiva se produjo el 18 de diciembre. La Junta Directiva anunciará en los próximos días quién asumirá el cargo.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "María Clara Múnera dejará la dirección ejecutiva de AmCham Antioquia y Caldas",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Valor de licores, vinos y aperitivos aumentará fuerte en 2027: así quedarán nuevas tasas de IVA",
-        "url": "https://www.valoraanalitik.com/precio-de-licores-vinos-y-aperitivos-subira-con-fuerza-en-2027-asi-quedaran-nuevas-tarifas-de-iva/",
-        "resumen": "La reforma tributaria también explica cómo se distribuirán el dinero recaudado.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Precio de licores, vinos y aperitivos subirá con fuerza en 2027: así quedarán nuevas tarifas de IVA",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "AIP Capital y JetSmart cierran un pacto de financiación para apoyar el crecimiento de flota",
-        "url": "https://www.valoraanalitik.com/aip-capital-jetsmart-acuerdo-financiamiento/",
-        "resumen": "JetSmart espera cerrar 2026 con una flota de 62 aviones Airbus y tiene como objetivo superar las 100 aeronaves para 2030.",
-        "autor": "",
-        "subseccion": "Estilo de vida",
-        "publicacion": "",
-        "titulo_fuente": "AIP Capital y JetSmart concretan un acuerdo de financiamiento para respaldar la expansión de flota",
-        "capturado": "2026-12-21T17:56:55-05:00"
       }
     ]
   }
