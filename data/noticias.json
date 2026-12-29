@@ -1,9 +1,89 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-28T16:01:20-05:00",
-  "nuevos_en_esta_corrida": 19,
+  "actualizado": "2026-12-28T22:55:29-05:00",
+  "nuevos_en_esta_corrida": 14,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Madecentro supera un billón en ventas y planea expansión a 2027 con nueva planta cartagenera",
+        "url": "https://www.valoraanalitik.com/madecentro-supera-1-billon-en-ventas-y-alista-su-expansion-para-2027-con-una-nueva-planta-en-cartagena/",
+        "resumen": "Madecentro alcanzó las 250 tiendas en Colombia, amplió su presencia internacional con su llegada a Miami y prepara nuevos proyectos de expansión para 2027.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Madecentro supera $1 billón en ventas y alista su expansión para 2027 con una nueva planta en Cartagena",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Aeropuerto de Miami reporta mínimo 150 vuelos anulados por tensión entre Estados Unidos y Cuba",
+        "url": "https://www.valoraanalitik.com/aeropuerto-de-miami-registra-al-menos-150-vuelos-cancelados-en-medio-de-la-crisis-entre-estados-unidos-y-cuba/",
+        "resumen": "El Aeropuerto de Miami también registró más de 300 vuelos retrasados en medio de las restricciones aéreas en el Caribe.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Aeropuerto de Miami registra al menos 150 vuelos cancelados en medio de la crisis entre Estados Unidos y Cuba",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Cámara de Comercio de Buga conmemora su centenario con actos en 2027 y mayor impulso mercantil",
+        "url": "https://www.valoraanalitik.com/camara-de-comercio-de-buga-celebra-100-anos-tendra-eventos-en-2027-y-mas-promocion-de-negocios/",
+        "resumen": "La entidad reúne más de 10.000 registros empresariales en ocho municipios del Valle del Cauca y prepara servicios de consultoría e inteligencia artificial.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Cámara de Comercio de Buga celebra 100 años: tendrá eventos en 2027 y más promoción de negocios",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Gobierno modificará cálculo de la UPC para 2027 y procurará desatar 9,6 billones retenidos en salud",
+        "url": "https://www.valoraanalitik.com/gobierno-cambiara-calculo-de-la-upc-para-2027-y-buscara-liberar-96-billones-embargados-en-salud/",
+        "resumen": "Uno de los cuestionamientos a la metodología anterior era que agrupaba en una misma categoría a todas las personas entre los 19 y los 44 años.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno cambiará cálculo de la UPC para 2027 y buscará liberar $9,6 billones embargados en salud",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Compras externas de gas en Colombia aumentaron 80,6 por ciento a noviembre de 2026",
+        "url": "https://www.valoraanalitik.com/importaciones-de-gas-en-colombia-se-dispararon-806-a-noviembre-de-2026/",
+        "resumen": "Ante el aumento de las importaciones de gas en Colombia, Acipet considera que 2027 será clave para recuperar la autosuficiencia y garantizar las reservas.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Importaciones de gas en Colombia se dispararon 80,6 % a noviembre de 2026",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Canacol solicita anular decisión de SuperSociedades por peligro a reestructuración y 15 pactos de gas",
+        "url": "https://www.valoraanalitik.com/canacol-pide-revocar-fallo-de-supersociedades/",
+        "resumen": "La compañía argumenta que la decisión desconoce los alcances del proceso de insolvencia transfronteriza que adelanta en Canadá.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Canacol pide revocar fallo de SuperSociedades: dice que pone en riesgo reestructuración y 15 acuerdos de gas",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella daría fondos a transporte masivo para buses eléctricos y halló primera urbe",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-financiaria-a-sistemas-de-transporte-masivo-para-comprar-buses-electricos-ya-se-definio-cual-seria-la-primera-ciudad-beneficiada/",
+        "resumen": "El Gobierno De la Espriella explora una estrategia para renovar flotas de transporte público. Una ciudad ya comenzó las conversaciones y podría abrir el camino.",
+        "autor": "",
+        "subseccion": "Política",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella financiaría a sistemas de transporte masivo para comprar buses eléctricos: ya se definió cuál sería la primera ciudad beneficiada",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Alerta | Canacol impedida para acabar dos contratos cruciales de gas en Colombia y recibe visto bueno",
+        "url": "https://www.valoraanalitik.com/juez-define-futuro-de-los-contratos-de-gas-de-canacol-en-colombia/",
+        "resumen": "La SuperSociedades negó la posibilidad de que la compañía liquide los contratos que tiene vigentes con Corex (Cerro Matoso) y Petromil Gas.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Canacol no podrá terminar dos contratos de gas clave en Colombia; recibe aval para acuerdos ya renegociados",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
       {
         "titulo": "Fallo define la responsabilidad de copropiedades y vigilancia en hurtos dentro de conjuntos y apartamentos",
         "url": "https://www.valoraanalitik.com/robos-en-conjuntos-residenciales-y-apartamentos-fallo-clave-aclara-cuando-deben-responder-la-copropiedad-y-la-empresa-de-vigilancia/",
@@ -523,89 +603,69 @@
         "publicacion": "",
         "titulo_fuente": "J.P. Morgan: Reforma tributaria activaría un círculo virtuoso en bonos y déficit de Colombia",
         "capturado": "2026-12-23T22:37:16-05:00"
-      },
-      {
-        "titulo": "Efectos de la reforma tributaria gubernamental de De la Espriella sobre la salud",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-del-gobierno-de-la-espriella-asi-impactara-al-sistema-de-salud/",
-        "resumen": "La reforma tributaria del Gobierno De la Espriella busca mover miles de millones hacia la salud. El plan incluye nuevos aportes y cambios en la financiación.",
-        "autor": "",
-        "subseccion": "Impuestos",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria del Gobierno De la Espriella: así impactará al sistema de salud",
-        "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Nutresa planea transformar papeles preferenciales en ordinarios y otra recompra",
-        "url": "https://www.valoraanalitik.com/nutresa-busca-convertir-acciones-preferenciales-en-ordinarias-y-nueva-recompra-de-titulos/",
-        "resumen": "En los primeros días de enero tendrá lugar una Asamblea de Accionistas con el fin de discutir temas clave para los titulares de la compañía.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Nutresa busca convertir acciones preferenciales en ordinarias y nueva recompra de títulos",
-        "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella alista modificación para dueños de vivienda en conjuntos",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-prepara-cambio-para-propietarios-de-apartamentos-y-viviendas-en-conjuntos-residenciales/",
-        "resumen": "Propietarios de apartamentos y vivienda en conjuntos tendrían trámites más sencillos. El Gobierno De la Espriella prepara cambios en varios procesos.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella prepara cambio para propietarios de apartamentos y viviendas en conjuntos residenciales",
-        "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Altas temperaturas: esto falta para la moderación del calor en territorio colombiano",
-        "url": "https://www.valoraanalitik.com/alta-temperatura-esto-falta-para-que-se-modere-el-calor-en-colombia/",
-        "resumen": "Se prevén menos lluvias en el norte de Suramérica y temperaturas por encima de lo normal en casi todo el planeta.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Alta temperatura: esto falta para que se modere el calor en Colombia",
-        "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Fitch señala que la tributaria es un primer paso insuficiente ante la deuda colombiana",
-        "url": "https://www.valoraanalitik.com/exclusivo-fitch-reforma-tributaria-es-un-primer-paso-pero-insuficiente-para-frenar-aumento-de-deuda-en-colombia/",
-        "resumen": "La agencia confirmó la calificación crediticia de Colombia bajo el supuesto de que estas medidas serían aprobadas por el legislativo.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Exclusivo | Fitch: Reforma tributaria es un «primer paso», pero insuficiente para frenar aumento de deuda en Colombia",
-        "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio en Colombia cae de tres mil quinientos y finaliza en tres mil cuatrocientos diecinueve",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-aleja-de-los-3-500-y-cierra-en-3-419/",
-        "resumen": "Durante la jornada, la divisa abrió al alza en $3.485 y en las primeras horas tocó un techo máximo de $3.500.",
-        "autor": "",
-        "subseccion": "Dólar",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia se aleja de los $3.500 y cierra en $3.419",
-        "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Superintendencia indaga contratos del Inder medellinense por doscientos cincuenta y siete mil millones en era Quintero",
-        "url": "https://www.valoraanalitik.com/sic-investiga-contratos-del-inder-de-medellin-por-257-000-millones-durante-alcaldia-de-daniel-quintero/",
-        "resumen": "Seis contratos concentran el 62,2 % del valor revisado, que corresponde a 53 registros suscritos entre 2020 y 2023.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "SIC investiga contratos del INDER de Medellín por $257.000 millones durante alcaldía de Daniel Quintero",
-        "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Fondo Monetario avala la Ley de Rescate Económico colombiana para fijar la deuda",
-        "url": "https://www.valoraanalitik.com/fmi-respalda-la-ley-de-rescate-economico-en-colombia-como-un-paso-clave-para-estabilizar-la-deuda/",
-        "resumen": "El pronunciamiento del organismo ratifica el respaldo que la misión técnica de la entidad ya había expresado al término de su visita oficial a Bogotá.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "FMI respalda la Ley de Rescate Económico en Colombia como un paso clave para estabilizar la deuda",
-        "capturado": "2026-12-23T18:24:54-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "McCain invertirá y lanzará líneas para su expansión en Colombia hacia 2027",
+        "url": "https://www.valoraanalitik.com/mccain-apuesta-por-nuevas-categorias-e-inversiones-para-crecer-en-2027/",
+        "resumen": "La compañía prepara el lanzamiento de yucas congeladas y avanza en proyectos para fortalecer su operación y relación con el campo.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "McCain apuesta por nuevas categorías e inversiones para crecer en Colombia en 2027",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Centenario de la Cámara de Comercio de Buga incluirá actos en 2027 y mayor impulso mercantil",
+        "url": "https://www.valoraanalitik.com/camara-de-comercio-de-buga-celebra-100-anos-tendra-eventos-en-2027-y-mas-promocion-de-negocios/",
+        "resumen": "La entidad reúne más de 10.000 registros empresariales en ocho municipios del Valle del Cauca y prepara servicios de consultoría e inteligencia artificial.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Cámara de Comercio de Buga celebra 100 años: tendrá eventos en 2027 y más promoción de negocios",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Canacol apela decisión de Supersociedades por riesgo a su acuerdo y quince pactos de gas",
+        "url": "https://www.valoraanalitik.com/canacol-pide-revocar-fallo-de-supersociedades/",
+        "resumen": "La compañía argumenta que la decisión desconoce los alcances del proceso de insolvencia transfronteriza que adelanta en Canadá.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Canacol pide revocar fallo de SuperSociedades: dice que pone en riesgo reestructuración y 15 acuerdos de gas",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Dinastía Inc firma colombiana que busca expandirse en el mercado musical mundial",
+        "url": "https://www.valoraanalitik.com/dinastia-inc-la-empresa-colombiana-que-busca-ganar-terreno-en-la-industria-musical-global/",
+        "resumen": "Fundada en Medellín en 2017, la compañía ha ampliado su negocio con adquisiciones, inversiones tecnológicas y acuerdos con plataformas internacionales.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Dinastía Inc., la empresa colombiana que busca ganar terreno en la industria musical global",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Grupo Argos cumple el veinte por ciento de su objetivo de reedificación habitacional en Antioquia",
+        "url": "https://www.valoraanalitik.com/grupo-argos-alcanza-20-de-su-meta-de-reconstruccion-de-viviendas-en-antioquia/",
+        "resumen": "La iniciativa Adopta un Hogar ha entregado cinco casas en Ciudad Bolívar a familias afectadas por el terremoto de agosto.",
+        "autor": "",
+        "subseccion": "Adopta un hogar",
+        "publicacion": "",
+        "titulo_fuente": "Grupo Argos alcanza 20 % de su meta de reconstrucción de viviendas en Antioquia",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
+      {
+        "titulo": "Alerta: Canacol no logrará finalizar dos contratos cruciales de gas en el país; obtiene visto bueno para pactos pactados de nuevo",
+        "url": "https://www.valoraanalitik.com/juez-define-futuro-de-los-contratos-de-gas-de-canacol-en-colombia/",
+        "resumen": "La SuperSociedades negó la posibilidad de que la compañía liquide los contratos que tiene vigentes con Corex (Cerro Matoso) y Petromil Gas.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Canacol no podrá terminar dos contratos de gas clave en Colombia; recibe aval para acuerdos ya renegociados",
+        "capturado": "2026-12-28T22:55:29-05:00"
+      },
       {
         "titulo": "Ejecutivo presenta estrategia para hacer de Colombia una potencia agroindustrial con varios proyectos",
         "url": "https://www.valoraanalitik.com/gobierno-revela-plan-para-convertir-a-colombia-en-potencia-agroindustrial-estos-son-los-proyectos/",
@@ -1145,66 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Éxito y Carulla fortalecen su oferta en Navidad para ser aliados en las tradiciones que reúnen a las familias",
         "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Cómo cambiarán los aportes a salud de independientes y contratistas en 2027 y el futuro de la PILA",
-        "url": "https://www.valoraanalitik.com/asi-quedaran-aportes-a-salud-de-independientes-y-contratistas-2027/",
-        "resumen": "Las cotizaciones se harán por rangos de ingresos y también habrá novedades sobre quién debe hacer los pagos.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Relevante | Así quedarán los aportes a salud de independientes y contratistas desde 2027: ¿qué pasará con la PILA?",
-        "capturado": "2026-12-21T17:56:55-05:00"
-      },
-      {
-        "titulo": "Denarius Metals hara perforaciones de 12.000 metros en Espana para impulsar su iniciativa aurifera",
-        "url": "https://www.valoraanalitik.com/denarius-metals-espana-proyecto-oro-2027/",
-        "resumen": "Denarius vendió US$16,5 millones con Zancudo hasta septiembre y espera tener lista su nueva planta a comienzos de 2027.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Denarius Metals perforará 12.000 metros en España para avanzar en su proyecto de oro",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "Dolar en Colombia se desploma tras aprobacion de reforma tributaria: ya ha perdido $34 al inicio de este lunes",
-        "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-desploma-tras-aprobacion-de-reforma-tributaria-ya-ha-perdido-34-al-inicio-de-este-lunes/",
-        "resumen": "El mercado asimila tanto el aval legislativo a la reforma tributaria como el alza de 25 puntos a las tasas de interés.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Dólar en Colombia se desploma tras aprobación de reforma tributaria: ya ha perdido $34 al inicio de este lunes",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "Kapital consigue recursos por US$80 millones para incrementar prestamos a pymes en Colombia",
-        "url": "https://www.valoraanalitik.com/kapital-us80-millones-credito-colombia/",
-        "resumen": "La fintech, que se encuentra en proceso para ser compañía de financiamiento, ha financiado a más de 1.800 empresas en el país desde 2022.",
-        "autor": "",
-        "subseccion": "Bancarias",
-        "publicacion": "",
-        "titulo_fuente": "Kapital obtiene financiación por US$80 millones para ampliar crédito a pymes en Colombia",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "Brookfield cede su control mayoritario en Vanti: ISQ Sabana Holdings sera el nuevo socio de la gasifera en Colombia",
-        "url": "https://www.valoraanalitik.com/brookfield-vende-su-participacion-mayoritaria-en-vanti-isq-sabana-holdings-sera-el-nuevo-inversionista-de-la-empresa-de-gas-en-colombia/",
-        "resumen": "El fondo canadiense acordó la venta de cerca del 75 % de las acciones de Vanti, uno de los principales jugadores del sector de gas en Colombia.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Brookfield vende su participación mayoritaria en Vanti: ISQ Sabana Holdings será el nuevo inversionista de la empresa de gas en Colombia",
-        "capturado": "2026-12-21T10:59:24-05:00"
-      },
-      {
-        "titulo": "Visa patrocinará el retorno de Rawayana al territorio venezolano previsto para 2027",
-        "url": "https://www.valoraanalitik.com/visa-sera-nuevo-patrocinador-de-rawayana-para-su-regreso-a-venezuela-en-2027/",
-        "resumen": "La alianza hace parte de la estrategia de Visa para fortalecer su presencia en Venezuela y vincularse con experiencias culturales y de entretenimiento.",
-        "autor": "",
-        "subseccion": "Conciertos eventos",
-        "publicacion": "",
-        "titulo_fuente": "Visa será nuevo patrocinador de Rawayana para su regreso a Venezuela en 2027",
-        "capturado": "2026-12-20T19:18:05-05:00"
       }
     ]
   }
