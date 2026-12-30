@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-30T03:30:26-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-30T11:53:50-05:00",
+  "nuevos_en_esta_corrida": 15,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Ministerio de Hacienda emite decreto para TES por cifra récord de 150 billones de pesos para déficit fiscal",
+        "url": "https://www.valoraanalitik.com/minhacienda-expide-decreto-de-emision-de-tes-por-monto-record-de-150-billones-para-tapar-hueco-fiscal-heredado-de-petro/",
+        "resumen": "La cartera económica definió las condiciones de colocación, cupos y finalidades de la deuda pública interna del país para el próximo periodo fiscal.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "MinHacienda expide decreto de emisión de TES por monto récord de $150 billones para tapar hueco fiscal heredado de Petro",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "ANLA aprueba la expansión de la terminal aérea Rafael Núñez en Cartagena",
+        "url": "https://www.valoraanalitik.com/anla-da-luz-verde-a-la-ampliacion-del-aeropuerto-rafael-nunez-de-cartagenaanla-da-luz-verde-a-la-ampliacion-del-aeropuerto-de-cartagena/",
+        "resumen": "El proyecto contempla nuevas instalaciones internacionales, muelles de embarque y obras de modernización, además de medidas de compensación ambiental.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "ANLA da luz verde a la ampliación del aeropuerto Rafael Núñez de Cartagena",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Modificaciones al 4x1000 en 2027: nuevos límites en cuentas de ahorro y billeteras digitales",
+        "url": "https://www.valoraanalitik.com/4x1000-cambia-en-2027-nuevos-topes-para-cuentas-de-ahorro-nequi-daviplata-y-otras-billeteras/",
+        "resumen": "El aumento de la UVT modificará los límites del 4×1000 en 2027. Estos son los cambios que deberán tener en cuenta los ciudadanos.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "4×1000 cambia en 2027: nuevos topes para cuentas de ahorro, Nequi, Daviplata y otras billeteras",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Nuevas normas del gobierno De la Espriella llevarían ciertos CDT nacionales a un fondo estatal",
+        "url": "https://www.valoraanalitik.com/por-nueva-ley-del-gobierno-de-la-espriella-estos-cdt-en-colombia-podrian-pasar-a-un-fondo-publico/",
+        "resumen": "La reforma tributaria del gobierno De la Espriella impone importantes modificaciones sobre algunos CDT en Colombia",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Por nueva ley del gobierno De la Espriella, estos CDT en Colombia podrían pasar a un fondo público",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Informan sobre el avance en los trabajos de expansión del túnel de Oriente entre Medellín y Rionegro",
+        "url": "https://www.valoraanalitik.com/asi-van-obras-del-megaproyecto-de-ampliacion-del-tunel-de-oriente-entre-medellin-y-rionegro/",
+        "resumen": "La conexión en doble calzada, a cargo de Odinsa Vías, ya supera el 30 % de avance, según datos de la Gobernación de Antioquia.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Revelan cómo van las obras del megaproyecto de ampliación del túnel de Oriente entre Medellín y Rionegro",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "DIAN expone alcance de ciberataque reciente y alista una nueva plataforma de seguridad informática para 2027",
+        "url": "https://www.valoraanalitik.com/dian-revela-gravedad-del-hackeo-que-sufrio-esta-semana-y-anuncia-nuevo-sistema-de-ciberseguridad-para-2027/",
+        "resumen": "Uno de los anuncios de la entidad es la intención de contratar un nuevo Centro de Operación de Seguridad (SOC).",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "DIAN revela gravedad del ‘hackeo’ que sufrió esta semana y anuncia nuevo sistema de ciberseguridad para 2027",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Dólar inicia jornada en Colombia al alza en $3.435 por fortaleza internacional del indicador DXY",
+        "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-435-ante-firmeza-global-del-indice-dxy/",
+        "resumen": "El dólar avanza un 0,13 % con el índice global (DXY) ubicándose en 106,91 unidades, manteniéndose cerca de máximos de 22 meses.",
+        "autor": "",
+        "subseccion": "Dólar",
+        "publicacion": "",
+        "titulo_fuente": "Dólar en Colombia abre al alza en $3.435 ante firmeza global del índice DXY",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella decreta drástica modificación en Plan Nacional de Desarrollo para abaratar comida",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-ordena-radical-cambio-en-plan-nacional-de-desarrollo-para-bajar-precio-de-los-alimentos/",
+        "resumen": "Una de las prioridades del gobierno De la Espriella es implementar mecanismos para bajar la inflación de los alimentos.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno De la Espriella ordena radical cambio en Plan Nacional de Desarrollo para bajar precio de los alimentos",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Nuevo déficit fiscal surge para la administración Deil en 2026 y faltarán cerca de $5 billones",
+        "url": "https://www.valoraanalitik.com/el-otro-hueco-fiscal-que-se-le-abrio-al-gobierno-de-la-espriella-seran-unos-5-billones-menos-en-2026/",
+        "resumen": "La contracción en los excedentes de las entidades públicas como el BanRep limita aún más la flexibilidad presupuestal del Gobierno.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "El otro hueco fiscal que se le abrió al Gobierno De la Espriella; serán unos $5 billones menos en 2026",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Ecopetrol obtendrá $9,9 billones del FEPC por los tres primeros trimestres de 2026 y cobros irán a 2027",
+        "url": "https://www.valoraanalitik.com/ecopetrol-recibira-99-billones-del-fepc-por-los-tres-primeros-trimestres-de-2026-pagos-se-haran-en-2027/",
+        "resumen": "La compañía precisó que los desembolsos estarán sujetos a la disponibilidad de recursos del FEPC.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Ecopetrol recibirá $9,9 billones del FEPC por los tres primeros trimestres de 2026: pagos se harán en 2027",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Colombia apoyó a Trump en la ofensiva contra Cuba y se unió al pacto del Escudo de las Américas",
+        "url": "https://www.valoraanalitik.com/colombia-respaldo-ante-trump-el-ataque-a-cuba-y-se-sumo-a-declaracion-del-escudo-de-las-americas/",
+        "resumen": "La reunión se centró en la intervención de Estados Unidos a Cuba. Estas fueron las palabras del vicepresidente de Colombia.",
+        "autor": "",
+        "subseccion": "Internacional",
+        "publicacion": "",
+        "titulo_fuente": "Colombia respaldó ante Trump el ataque a Cuba y se sumó a declaración del Escudo de las Américas",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Premercado | Mercados mixtos en el cierre bursátil de 2026: baja el crudo y prevén minutas de la Fed",
+        "url": "https://www.valoraanalitik.com/premercado-bolsas-mixtas-en-ultima-jornada-bursatil-de-2026-petroleo-cae-se-esperan-minutas-de-la-fed/",
+        "resumen": "Las acciones tecnológicas continúan bajo presión: Nvidia perdió 1,2 %, Microsoft retrocedió 0,4 % y Micron Technology cayó 4,5 %.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Premercado | Bolsas mixtas en última jornada bursátil de 2026: petróleo cae; se esperan minutas de la Fed",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
       {
         "titulo": "El Ejecutivo elevará la proporción de etanol en el combustible para apoyar al gremio cañero del país",
         "url": "https://www.valoraanalitik.com/gobierno-aumentara-la-mezcla-de-etanol-en-la-gasolina-para-impulsar-al-sector-de-la-cana-en-colombia/",
@@ -483,129 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Primicia | Carolina Escobar vuelve a Fiducentral tras su paso por Hidroituango",
         "capturado": "2026-12-27T12:58:24-05:00"
-      },
-      {
-        "titulo": "Tributo de renta corporativo: los recortes alivian liquidez mas no detienen la sobretasa",
-        "url": "https://www.valoraanalitik.com/impuesto-de-renta-empresarial-los-descuentos-alivian-la-caja-pero-no-frenan-el-impacto-de-la-sobretasa/",
-        "resumen": "Los nuevos descuentos tributarios reducen la carga fiscal de algunas empresas, pero resultan insuficientes para compensar la tarifa del 40 %.",
-        "autor": "",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "",
-        "titulo_fuente": "Impuesto de renta empresarial: los descuentos alivian la caja, pero no frenan el impacto de la sobretasa",
-        "capturado": "2026-12-27T12:58:24-05:00"
-      },
-      {
-        "titulo": "Contratación estatal en Colombia: 45 % de los procesos registró un único proponente en 2026",
-        "url": "https://www.valoraanalitik.com/contratacion-publica-en-colombia-45-de-las-licitaciones-tuvo-un-solo-oferente-en-2026/",
-        "resumen": "Estas son tres medidas para ampliar la participación empresarial y fortalecer la transparencia en el uso de los recursos públicos.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Contratación pública en Colombia: 45 % de las licitaciones tuvo un solo oferente en 2026",
-        "capturado": "2026-12-27T12:58:24-05:00"
-      },
-      {
-        "titulo": "Exministro de Agricultura Rodolfo Zea Navarro, flamante gerente general de la Sociedad Hidroituango",
-        "url": "https://www.valoraanalitik.com/exministro-agricultura-rodolfo-zea-nuevo-gerente-general-hidroituango/",
-        "resumen": "Zea cuenta con más de 30 años de experiencia en dirección pública y financiera, estructuración de proyectos de infraestructura y gestión de recursos.",
-        "autor": "",
-        "subseccion": "Nombramientos",
-        "publicacion": "",
-        "titulo_fuente": "Exministro de Agricultura Rodolfo Zea Navarro, nuevo gerente general de la Sociedad Hidroituango",
-        "capturado": "2026-12-27T12:58:24-05:00"
-      },
-      {
-        "titulo": "Compras externas de acero del sudeste asiático crecieron 20 veces en Colombia: ANDI advierte al sector",
-        "url": "https://www.valoraanalitik.com/importaciones-acero-sudeste-asiatico-andi/",
-        "resumen": "El precio del gas para las siderúrgicas subió 121 % en promedio entre 2024 y 2026. El sector genera cerca de 50.000 empleos directos e indirectos.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Importaciones de acero del sudeste asiático se multiplicaron por 20 en Colombia: ANDI alerta por la industria",
-        "capturado": "2026-12-27T12:58:24-05:00"
-      },
-      {
-        "titulo": "Estos son los comestibles en Colombia que más encarecerían su valor el próximo año",
-        "url": "https://www.valoraanalitik.com/estos-son-los-alimentos-en-colombia-que-mas-subirian-de-precio-el-ano-entrante/",
-        "resumen": "El precio de los alimentos en Colombia para el 2027 estará condicionado por la fuerte ola de calor",
-        "autor": "",
-        "subseccion": "Inflación",
-        "publicacion": "",
-        "titulo_fuente": "Estos son los alimentos en Colombia que más subirían de precio el año entrante",
-        "capturado": "2026-12-27T06:58:55-05:00"
-      },
-      {
-        "titulo": "Compañía paisa proyecta millonaria inversión al 2027 y busca elevar sus ventas un 17 %",
-        "url": "https://www.valoraanalitik.com/empresa-antioquena-anuncia-inversion-millonaria-para-2027-apunta-a-crecer-17-en-ventas/",
-        "resumen": "La empresa antioqueña busca ganar terreno en mercados internacionales y acelerar su transformación tecnológica.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Empresa antioqueña anuncia inversión millonaria para 2027: apunta a crecer 17 % en ventas",
-        "capturado": "2026-12-26T18:55:07-05:00"
-      },
-      {
-        "titulo": "De la Espriella planea reforma estatal: unirá ministerios y suprimirá entidades",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-reforma-estado-fusionara-ministerios-eliminara-entidades/",
-        "resumen": "El plan busca reducir hasta 70 % el gasto en contratos de prestación de servicios y evalúa suprimir las CAR. Los decretos deben salir antes de junio de 2027.",
-        "autor": "",
-        "subseccion": "Gobierno de la espriella",
-        "publicacion": "",
-        "titulo_fuente": "De la Espriella anuncia reforma del Estado: fusionará ministerios y eliminará entidades",
-        "capturado": "2026-12-26T15:17:14-05:00"
-      },
-      {
-        "titulo": "De la Espriella dialogó con Trump ante la tensión EE. UU.-Cuba: trataron seguridad y comercio",
-        "url": "https://www.valoraanalitik.com/llamada-de-la-espriella-trump-cuba-eeuu/",
-        "resumen": "Seguridad, comercio y lucha contra el narcoterrorismo fueron los temas de la conversación telefónica.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "De la Espriella habló con Trump en medio de la tensión entre Estados Unidos y Cuba: seguridad y comercio en la agenda",
-        "capturado": "2026-12-26T15:17:14-05:00"
-      },
-      {
-        "titulo": "Efecto de la Ley de Rescate en la inflación de 2027 según las estimaciones",
-        "url": "https://www.valoraanalitik.com/ley-rescate-reforma-inflacion-efectos/",
-        "resumen": "Combustibles y electricidad explicarían cerca del 60 % del efecto, que se concentraría en enero, mayo y julio.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Ley de Rescate tendría efecto en la inflación de 2027: estos son los cálculos",
-        "capturado": "2026-12-26T15:17:14-05:00"
-      },
-      {
-        "titulo": "Entrevista: Avon detalla su plan en Colombia para 2027 enfocado en belleza, cosméticos y comercio digital",
-        "url": "https://www.valoraanalitik.com/perfumes-maquillaje-entrevista-avon-2027/",
-        "resumen": "Más de la mitad de los pedidos de Natura y Avon en el país ya es impulsada por contenido digital y la red conjunta supera las 190.000 consultoras.",
-        "autor": "",
-        "subseccion": "Estilo de vida",
-        "publicacion": "",
-        "titulo_fuente": "Entrevista | Perfumes, maquillaje y venta digital: la estrategia de Avon para crecer en Colombia en 2027",
-        "capturado": "2026-12-26T11:07:59-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria en Colombia gravará con IVA las apuestas deportivas: detalles clave de la medida",
-        "url": "https://www.valoraanalitik.com/apuestas-deportivas-en-colombia-tendran-iva-por-cuenta-de-la-reforma-tributaria-esto-es-lo-que-debe-saber/",
-        "resumen": "Las apuestas deportivas en Colombia vienen creciendo con fuerza. Los principales equipos de fútbol del país tienen su patrocinio",
-        "autor": "",
-        "subseccion": "Valorasports",
-        "publicacion": "",
-        "titulo_fuente": "Apuestas deportivas en Colombia tendrán IVA por cuenta de la reforma tributaria: Esto es lo que debe saber",
-        "capturado": "2026-12-26T11:07:59-05:00"
-      },
-      {
-        "titulo": "Gobierno de Estados Unidos limita vuelos hacia Miami ante la creciente tensión diplomática con Cuba",
-        "url": "https://www.valoraanalitik.com/estados-unidos-trafico-aereo-miami-cuba/",
-        "resumen": "La orden coincide con la evaluación de Trump sobre una acción militar en Cuba y con ejercicios del Comando Sur cerca de Guantánamo.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Estados Unidos restringe el tráfico aéreo hacia Miami en medio de tensión con Cuba",
-        "capturado": "2026-12-26T11:07:59-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Muestran el estado de los trabajos del megaproyecto de expansión del túnel de Oriente entre Medellín y Rionegro",
+        "url": "https://www.valoraanalitik.com/asi-van-obras-del-megaproyecto-de-ampliacion-del-tunel-de-oriente-entre-medellin-y-rionegro/",
+        "resumen": "La conexión en doble calzada, a cargo de Odinsa Vías, ya supera el 30 % de avance, según datos de la Gobernación de Antioquia.",
+        "autor": "",
+        "subseccion": "Infraestructura",
+        "publicacion": "",
+        "titulo_fuente": "Revelan cómo van las obras del megaproyecto de ampliación del túnel de Oriente entre Medellín y Rionegro",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "DIAN expone magnitud del ataque informático de esta semana y avisa nuevo sistema de ciberseguridad para 2027",
+        "url": "https://www.valoraanalitik.com/dian-revela-gravedad-del-hackeo-que-sufrio-esta-semana-y-anuncia-nuevo-sistema-de-ciberseguridad-para-2027/",
+        "resumen": "Uno de los anuncios de la entidad es la intención de contratar un nuevo Centro de Operación de Seguridad (SOC).",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "DIAN revela gravedad del ‘hackeo’ que sufrió esta semana y anuncia nuevo sistema de ciberseguridad para 2027",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
+      {
+        "titulo": "Ecopetrol obtendrá 9,9 billones de pesos del FEPC por los tres primeros trimestres de 2026 y pagos serán en 2027",
+        "url": "https://www.valoraanalitik.com/ecopetrol-recibira-99-billones-del-fepc-por-los-tres-primeros-trimestres-de-2026-pagos-se-haran-en-2027/",
+        "resumen": "La compañía precisó que los desembolsos estarán sujetos a la disponibilidad de recursos del FEPC.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Ecopetrol recibirá $9,9 billones del FEPC por los tres primeros trimestres de 2026: pagos se harán en 2027",
+        "capturado": "2026-12-30T11:53:50-05:00"
+      },
       {
         "titulo": "Ejecutivo intenta posicionar en EE UU el huevo y el pollo nacionales",
         "url": "https://www.valoraanalitik.com/gobierno-busca-abrir-mercado-en-estados-unidos-para-el-pollo-y-el-huevo-colombiano/",
@@ -1174,36 +1204,6 @@
         "subseccion": "Política",
         "publicacion": "",
         "titulo_fuente": "Registrar una marca será más costoso en Colombia: estas son las nuevas tarifas de 2027",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "La Financiera de Desarrollo Nacional (FDN) designa a Esteban Botero Álvarez como su presidente",
-        "url": "https://www.valoraanalitik.com/esteban-botero-alvarez-nuevo-presidente-de-la-financiera-de-desarrollo-nacional/",
-        "resumen": "El ejecutivo liderará una de las entidades financieras más importantesen estructuración, asesoría y financiación de megaproyectos.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Esteban Botero Álvarez es el nuevo presidente de la Financiera de Desarrollo Nacional (FDN)",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Cantidad de peajes hacia la Feria de Cali y ahorro de tiempo en ellos usando un dispositivo electrónico",
-        "url": "https://www.valoraanalitik.com/cuantos-peajes-hay-para-llegar-a-la-feria-de-cali-y-como-ahorrar-tiempo-en-ellos-con-un-dispositivo-electronico/",
-        "resumen": "Flypass recuerda a conductores que con su tag pueden pagar peajes y parqueaderos sin detenerse.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "¿Cuántos peajes hay para llegar a la Feria de Cali y cómo ahorrar tiempo en ellos con un dispositivo electrónico?",
-        "capturado": "2026-12-22T13:09:33-05:00"
-      },
-      {
-        "titulo": "Gobierno lanza prueba piloto para cultivar 20.000 hectáreas de arroz en La Mojana y perdonará deudas",
-        "url": "https://www.valoraanalitik.com/gobierno-anuncia-piloto-para-sembrar-20-000-hectareas-de-arroz-en-la-mojana-y-condonara-deudas/",
-        "resumen": "Tras acuerdo con EE. UU., Gobierno anuncia piloto de 20.000 hectáreas de arroz en La Mojana.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno anuncia piloto para sembrar 20.000 hectáreas de arroz en La Mojana y condonará deudas",
         "capturado": "2026-12-22T13:09:33-05:00"
       }
     ]
