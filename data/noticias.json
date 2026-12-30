@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-29T20:28:57-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-30T03:30:26-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "El Ejecutivo elevará la proporción de etanol en el combustible para apoyar al gremio cañero del país",
+        "url": "https://www.valoraanalitik.com/gobierno-aumentara-la-mezcla-de-etanol-en-la-gasolina-para-impulsar-al-sector-de-la-cana-en-colombia/",
+        "resumen": "El aumento de la mezcla de etanol busca favorecer a los productores nacionales en medio de las negociaciones comerciales con Estados Unidos.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno aumentará la mezcla de etanol en la gasolina para impulsar al sector de la caña en Colombia",
+        "capturado": "2026-12-30T03:30:26-05:00"
+      },
+      {
+        "titulo": "De la Espriella pretende reducir el costo de traer abonos e insumos para el campo colombiano",
+        "url": "https://www.valoraanalitik.com/de-la-espriella-busca-abaratar-la-importacion-de-fertilizantes-y-maquinaria-agricola-en-colombia/",
+        "resumen": "El presidente dio un plazo de 15 días a varias entidades para presentar una propuesta que facilite la importación de insumos agropecuarios.",
+        "autor": "",
+        "subseccion": "Gobierno de la espriella",
+        "publicacion": "",
+        "titulo_fuente": "De la Espriella busca abaratar la importación de fertilizantes y maquinaria agrícola en Colombia",
+        "capturado": "2026-12-30T03:30:26-05:00"
+      },
       {
         "titulo": "Terpel formaliza la compra de su tercera planta solar en el país",
         "url": "https://www.valoraanalitik.com/terpel-concreta-la-adquisicion-de-su-tercera-planta-solar-en-colombia/",
@@ -583,26 +603,6 @@
         "publicacion": "",
         "titulo_fuente": "Estados Unidos restringe el tráfico aéreo hacia Miami en medio de tensión con Cuba",
         "capturado": "2026-12-26T11:07:59-05:00"
-      },
-      {
-        "titulo": "Tributaria en Colombia reduciría cerca de un 1 por ciento el ingreso disponible de los hogares",
-        "url": "https://www.valoraanalitik.com/con-reforma-tributaria-en-colombia-hogares-podrian-perder-un-1-de-su-ingreso-disponible/",
-        "resumen": "El Observatorio Fiscal de la Javeriana reveló que el impuesto al consumo y las contribuciones a la seguridad social golpean diferentes sectores.",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Con reforma tributaria en Colombia, hogares podrían perder un 1 % de su ingreso disponible",
-        "capturado": "2026-12-26T11:07:59-05:00"
-      },
-      {
-        "titulo": "Coomotor recibe 12 buses de dos pisos tras aporte superior a $20.000 millones de Scania en Colombia",
-        "url": "https://www.valoraanalitik.com/scania-invierte-mas-de-20-000-millones-en-colombia-con-entrega-de-12-buses-doble-piso-a-coomotor/",
-        "resumen": "La integración técnica del proyecto se realizó con los equipos de ingeniería de Scania y Marcopolo en Brasil.",
-        "autor": "",
-        "subseccion": "Vehiculos motores",
-        "publicacion": "",
-        "titulo_fuente": "Scania invierte más de $20.000 millones en Colombia con entrega de 12 buses doble piso a Coomotor",
-        "capturado": "2026-12-25T17:06:02-05:00"
       }
     ],
     "Empresariales": [
