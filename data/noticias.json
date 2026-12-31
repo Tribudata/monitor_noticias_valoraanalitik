@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-30T22:30:40-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-31T07:01:34-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Cotizaciones a salud y pensión de independientes en Colombia variarían por los pagos extras de diciembre",
+        "url": "https://www.valoraanalitik.com/trabajadores-independientes-en-colombia-pagos-adicionales-de-diciembre-podrian-cambiar-sus-aportes-a-seguridad-social/",
+        "resumen": "Los pagos de fin de año pueden traer una obligación que muchos trabajadores ignoran. Revise qué debe tener en cuenta antes de liquidar su próxima planilla.",
+        "autor": "",
+        "subseccion": "Finanzaspersonales",
+        "publicacion": "",
+        "titulo_fuente": "Trabajadores independientes en Colombia: pagos adicionales de diciembre podrían cambiar sus aportes a seguridad social",
+        "capturado": "2026-12-31T07:01:34-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio colombiana venció al dólar: encabezó alza en diciembre y única divisa local que subió en 2026",
+        "url": "https://www.valoraanalitik.com/peso-colombiano-desafio-al-dolar-lidero-las-ganancias-en-diciembre-y-fue-la-unica-moneda-regional-que-se-aprecio-en-2026/",
+        "resumen": "En el acumulado de 2026, la divisa colombiana fue la única de las grandes economías de la región que logró fortalecerse frente al billete verde.",
+        "autor": "",
+        "subseccion": "Monedas",
+        "publicacion": "",
+        "titulo_fuente": "Peso colombiano desafió al dólar: lideró las ganancias en diciembre y fue la única moneda regional que se apreció en 2026",
+        "capturado": "2026-12-31T07:01:34-05:00"
+      },
       {
         "titulo": "Superfinanciera certifica alza en precios del SOAT para 2027 y anuncia el porcentaje límite de incremento",
         "url": "https://www.valoraanalitik.com/superfinanciera-confirma-aumento-de-las-tarifas-del-soat-para-2027-este-sera-el-ajuste-maximo/",
@@ -582,26 +602,6 @@
         "subseccion": "Minería y energía",
         "publicacion": "",
         "titulo_fuente": "Canacol pide revocar fallo de SuperSociedades: dice que pone en riesgo reestructuración y 15 acuerdos de gas",
-        "capturado": "2026-12-28T22:55:29-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella daría fondos a transporte masivo para buses eléctricos y halló primera urbe",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-financiaria-a-sistemas-de-transporte-masivo-para-comprar-buses-electricos-ya-se-definio-cual-seria-la-primera-ciudad-beneficiada/",
-        "resumen": "El Gobierno De la Espriella explora una estrategia para renovar flotas de transporte público. Una ciudad ya comenzó las conversaciones y podría abrir el camino.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella financiaría a sistemas de transporte masivo para comprar buses eléctricos: ya se definió cuál sería la primera ciudad beneficiada",
-        "capturado": "2026-12-28T22:55:29-05:00"
-      },
-      {
-        "titulo": "Alerta | Canacol impedida para acabar dos contratos cruciales de gas en Colombia y recibe visto bueno",
-        "url": "https://www.valoraanalitik.com/juez-define-futuro-de-los-contratos-de-gas-de-canacol-en-colombia/",
-        "resumen": "La SuperSociedades negó la posibilidad de que la compañía liquide los contratos que tiene vigentes con Corex (Cerro Matoso) y Petromil Gas.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Atención | Canacol no podrá terminar dos contratos de gas clave en Colombia; recibe aval para acuerdos ya renegociados",
         "capturado": "2026-12-28T22:55:29-05:00"
       }
     ],
