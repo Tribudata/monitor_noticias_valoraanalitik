@@ -1,9 +1,59 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-31T07:01:34-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-31T15:06:02-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Entrevista a Efrén Martínez sobre la salud mental como reto compartido entre empresas y Estado en 2027",
+        "url": "https://www.valoraanalitik.com/entrevista-efren-martinez-salud-mental-estado-empresas/",
+        "resumen": "Valora Analitik conversó con Efrén Martínez, uno de los psicólogos más influyentes del país sobre los retos en materia de salud mental para 2027.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Efrén Martínez: La salud mental, una deuda pendiente que en 2027 compartirán el Estado y las empresas",
+        "capturado": "2026-12-31T15:06:02-05:00"
+      },
+      {
+        "titulo": "Ejecutivo dialoga para modificar la fórmula del diésel y bajar su tarifa de forma gradual",
+        "url": "https://www.valoraanalitik.com/gobierno-avanza-en-discusion-para-cambiar-formula-del-diesel-y-reducir-precio-gradualmente/",
+        "resumen": "El 10 de diciembre se instaló una mesa con participación de Transporte, Hacienda y Minas y Energía, Ecopetrol y representantes del sector.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno avanza en discusión para cambiar fórmula del diésel y reducir precio gradualmente",
+        "capturado": "2026-12-31T15:06:02-05:00"
+      },
+      {
+        "titulo": "MinSalud definió el alza de la UPC para 2027 y aplicó modificaciones metodológicas centrales",
+        "url": "https://www.valoraanalitik.com/ministerio-de-salud-fijo-el-incremento-de-la-upc-para-2027-e-introdujo-cambios-metodologicos-clave/",
+        "resumen": "La Andi reveló estimaciones que apuntaban a un incremento entre el 11,3 % y el 13,3 %, tomando como referencia una siniestralidad del 101,8 %.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Ministerio de Salud fijó el incremento de la UPC para 2027 e introdujo cambios metodológicos clave",
+        "capturado": "2026-12-31T15:06:02-05:00"
+      },
+      {
+        "titulo": "Desocupación en Colombia ascendió al 8,2 % en noviembre de 2026 y llegó a cifras de 2024",
+        "url": "https://www.valoraanalitik.com/atencion-desempleo-en-colombia-subio-al-82-en-noviembre-de-2026-y-se-ubico-en-niveles-de-2024/",
+        "resumen": "En noviembre de 2026, el número de personas ocupadas en el total nacional alcanzó los 24,3 millones de trabajadores.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "Atención | Desempleo en Colombia subió al 8,2 % en noviembre de 2026 y se ubicó en niveles de 2024",
+        "capturado": "2026-12-31T15:06:02-05:00"
+      },
+      {
+        "titulo": "ETB, Grupo Sura y Nutresa encabezaron el bienio de alza de dos dígitos en la Bolsa de Colombia",
+        "url": "https://www.valoraanalitik.com/etb-grupo-sura-y-nutresa-lideraron-el-segundo-ano-de-crecimiento-a-doble-digito-en-bolsa-de-colombia/",
+        "resumen": "En el balance acumulado de todo 2026, ETB, Grupo Sura y su acción preferencial encabezaron las mayores valorizaciones del mercado local.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "ETB, Grupo Sura y Nutresa lideraron el segundo año de crecimiento a doble dígito en Bolsa de Colombia",
+        "capturado": "2026-12-31T15:06:02-05:00"
+      },
       {
         "titulo": "Cotizaciones a salud y pensión de independientes en Colombia variarían por los pagos extras de diciembre",
         "url": "https://www.valoraanalitik.com/trabajadores-independientes-en-colombia-pagos-adicionales-de-diciembre-podrian-cambiar-sus-aportes-a-seguridad-social/",
@@ -553,59 +603,39 @@
         "publicacion": "",
         "titulo_fuente": "Madecentro supera $1 billón en ventas y alista su expansión para 2027 con una nueva planta en Cartagena",
         "capturado": "2026-12-28T22:55:29-05:00"
-      },
-      {
-        "titulo": "Aeropuerto de Miami reporta mínimo 150 vuelos anulados por tensión entre Estados Unidos y Cuba",
-        "url": "https://www.valoraanalitik.com/aeropuerto-de-miami-registra-al-menos-150-vuelos-cancelados-en-medio-de-la-crisis-entre-estados-unidos-y-cuba/",
-        "resumen": "El Aeropuerto de Miami también registró más de 300 vuelos retrasados en medio de las restricciones aéreas en el Caribe.",
-        "autor": "",
-        "subseccion": "Internacional",
-        "publicacion": "",
-        "titulo_fuente": "Aeropuerto de Miami registra al menos 150 vuelos cancelados en medio de la crisis entre Estados Unidos y Cuba",
-        "capturado": "2026-12-28T22:55:29-05:00"
-      },
-      {
-        "titulo": "Cámara de Comercio de Buga conmemora su centenario con actos en 2027 y mayor impulso mercantil",
-        "url": "https://www.valoraanalitik.com/camara-de-comercio-de-buga-celebra-100-anos-tendra-eventos-en-2027-y-mas-promocion-de-negocios/",
-        "resumen": "La entidad reúne más de 10.000 registros empresariales en ocho municipios del Valle del Cauca y prepara servicios de consultoría e inteligencia artificial.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Cámara de Comercio de Buga celebra 100 años: tendrá eventos en 2027 y más promoción de negocios",
-        "capturado": "2026-12-28T22:55:29-05:00"
-      },
-      {
-        "titulo": "Gobierno modificará cálculo de la UPC para 2027 y procurará desatar 9,6 billones retenidos en salud",
-        "url": "https://www.valoraanalitik.com/gobierno-cambiara-calculo-de-la-upc-para-2027-y-buscara-liberar-96-billones-embargados-en-salud/",
-        "resumen": "Uno de los cuestionamientos a la metodología anterior era que agrupaba en una misma categoría a todas las personas entre los 19 y los 44 años.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno cambiará cálculo de la UPC para 2027 y buscará liberar $9,6 billones embargados en salud",
-        "capturado": "2026-12-28T22:55:29-05:00"
-      },
-      {
-        "titulo": "Compras externas de gas en Colombia aumentaron 80,6 por ciento a noviembre de 2026",
-        "url": "https://www.valoraanalitik.com/importaciones-de-gas-en-colombia-se-dispararon-806-a-noviembre-de-2026/",
-        "resumen": "Ante el aumento de las importaciones de gas en Colombia, Acipet considera que 2027 será clave para recuperar la autosuficiencia y garantizar las reservas.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Importaciones de gas en Colombia se dispararon 80,6 % a noviembre de 2026",
-        "capturado": "2026-12-28T22:55:29-05:00"
-      },
-      {
-        "titulo": "Canacol solicita anular decisión de SuperSociedades por peligro a reestructuración y 15 pactos de gas",
-        "url": "https://www.valoraanalitik.com/canacol-pide-revocar-fallo-de-supersociedades/",
-        "resumen": "La compañía argumenta que la decisión desconoce los alcances del proceso de insolvencia transfronteriza que adelanta en Canadá.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Canacol pide revocar fallo de SuperSociedades: dice que pone en riesgo reestructuración y 15 acuerdos de gas",
-        "capturado": "2026-12-28T22:55:29-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Entrevista a Efrén Martínez sobre la salud mental como reto compartido entre Estado y empresas para 2027",
+        "url": "https://www.valoraanalitik.com/entrevista-efren-martinez-salud-mental-estado-empresas/",
+        "resumen": "Valora Analitik conversó con Efrén Martínez, uno de los psicólogos más influyentes del país sobre los retos en materia de salud mental para 2027.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Efrén Martínez: La salud mental, una deuda pendiente que en 2027 compartirán el Estado y las empresas",
+        "capturado": "2026-12-31T15:06:02-05:00"
+      },
+      {
+        "titulo": "Ejecutivo dialoga para modificar la fórmula del acpm y bajar su valor de manera paulatina",
+        "url": "https://www.valoraanalitik.com/gobierno-avanza-en-discusion-para-cambiar-formula-del-diesel-y-reducir-precio-gradualmente/",
+        "resumen": "El 10 de diciembre se instaló una mesa con participación de Transporte, Hacienda y Minas y Energía, Ecopetrol y representantes del sector.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Gobierno avanza en discusión para cambiar fórmula del diésel y reducir precio gradualmente",
+        "capturado": "2026-12-31T15:06:02-05:00"
+      },
+      {
+        "titulo": "ETB, Grupo Sura y Nutresa encabezaron el segundo año de alza de doble dígito en la Bolsa de Colombia",
+        "url": "https://www.valoraanalitik.com/etb-grupo-sura-y-nutresa-lideraron-el-segundo-ano-de-crecimiento-a-doble-digito-en-bolsa-de-colombia/",
+        "resumen": "En el balance acumulado de todo 2026, ETB, Grupo Sura y su acción preferencial encabezaron las mayores valorizaciones del mercado local.",
+        "autor": "",
+        "subseccion": "Mercados",
+        "publicacion": "",
+        "titulo_fuente": "ETB, Grupo Sura y Nutresa lideraron el segundo año de crecimiento a doble dígito en Bolsa de Colombia",
+        "capturado": "2026-12-31T15:06:02-05:00"
+      },
       {
         "titulo": "Definidos los montos oficiales de renta 2027 en Colombia por la Ley de Rescate Económico",
         "url": "https://www.valoraanalitik.com/confirmado-estos-son-los-valores-oficiales-para-declarar-renta-en-colombia-en-2027-tras-la-ley-de-rescate-economico/",
@@ -1174,36 +1204,6 @@
         "subseccion": "",
         "publicacion": "",
         "titulo_fuente": "Gobierno avanzará en reforma del Estado con facultades extraordinarias tras aprobación de Ley de Rescate",
-        "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Más de 30 firmas de Brasil irán a Medellín para potenciar negocios en Colombiatex 2027",
-        "url": "https://www.valoraanalitik.com/mas-de-30-empresas-brasilenas-llegaran-a-medellin-para-fortalecer-negocios-en-colombiatex-2027/",
-        "resumen": "Brasil cuenta con una de las cadenas textiles más integradas de Occidente y figura entre los cinco mayores productores del sector en el mundo.",
-        "autor": "",
-        "subseccion": "Conciertos eventos",
-        "publicacion": "",
-        "titulo_fuente": "Más de 30 empresas brasileñas llegarán a Medellín para fortalecer negocios en Colombiatex 2027",
-        "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Salario mínimo de 2027: empresas pagarán más de $3 millones por empleado según las cuentas",
-        "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-empresas-tendran-que-pagar-mas-de-3-millones-por-cada-trabajador-estas-son-las-cuentas/",
-        "resumen": "El salario mínimo de 2027 no será el único gasto de las empresas: aportes, prestaciones y otros costos elevan la cuenta mensual por trabajador.",
-        "autor": "",
-        "subseccion": "Salario minimo",
-        "publicacion": "",
-        "titulo_fuente": "Salario mínimo de 2027: empresas tendrán que pagar más de $3 millones por cada trabajador; estas son las cuentas",
-        "capturado": "2026-12-22T18:28:19-05:00"
-      },
-      {
-        "titulo": "Declaran estratégico el tungsteno para chips y su hallazgo en Caldas toma relevancia en Colombia",
-        "url": "https://www.valoraanalitik.com/el-tungsteno-clave-en-la-fabricacion-de-chips-colombia-lo-declara-estrategico-y-su-hallazgo-en-caldas-cobra-relevancia/",
-        "resumen": "Cada chip de última generación y cada servidor que sostiene la inteligencia artificial depende del tungsteno para poder fabricarse y operar sin fallas.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "El tungsteno, clave en la fabricación de chips: Colombia lo declara estratégico y su hallazgo en Caldas cobra relevancia",
         "capturado": "2026-12-22T18:28:19-05:00"
       }
     ]
