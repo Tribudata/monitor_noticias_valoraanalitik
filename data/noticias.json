@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2027-01-01T13:00:06-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2027-01-01T18:29:31-05:00",
+  "nuevos_en_esta_corrida": 12,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Cerca de 3850 motos diarias se comercializaron en Colombia durante 2026 y alcanzaron una cifra récord",
+        "url": "https://www.valoraanalitik.com/en-2026-se-vendieron-casi-3-850-motos-por-dia-en-colombia-hubo-record/",
+        "resumen": "Colombia registró 1.405.112 motos nuevas en 2026, un crecimiento del 27,72 % frente a 2025. Diciembre fue el mes de mayores matrículas del año.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "En 2026 se vendieron casi 3.850 motos por día en Colombia: hubo récord",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "Marcas líderes de carros en Colombia en 2026: Kia afianzó su primer puesto y Tesla subió al sexto",
+        "url": "https://www.valoraanalitik.com/las-marcas-de-carros-mas-vendidas-en-colombia-en-2026-kia-amplio-su-liderazgo-y-tesla-escalo-al-sexto-lugar/",
+        "resumen": "Kia, Renault y Toyota lideraron las ventas de carros nuevos en Colombia en 2026, en un mercado en el que Tesla alcanzó el sexto lugar.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Las marcas de carros más vendidas en Colombia en 2026: Kia amplió su liderazgo y Tesla escaló al sexto lugar",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "Cobre, litio y cobalto: quiénes controlan el mercado global de los minerales críticos",
+        "url": "https://www.valoraanalitik.com/quienes-dominan-el-mercado-de-minerales-criticos-en-el-mundo/",
+        "resumen": "Las reservas, la extracción y las exportaciones están concentradas en un grupo reducido de países, lo que supone retos para el comercio mundial.",
+        "autor": "",
+        "subseccion": "Minería y energía",
+        "publicacion": "",
+        "titulo_fuente": "Cobre, litio y cobalto: ¿quiénes dominan el mercado de minerales críticos en el mundo?",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "Incendio forestal en Soacha produce una amplia columna de humo visible en Bogotá",
+        "url": "https://www.valoraanalitik.com/incendio-forestal-en-soacha-genera-extensa-columna-de-humo-que-alcanza-bogota/",
+        "resumen": "Bomberos atienden un incendio forestal en Soacha, Cundinamarca, cuyo humo ha comenzado a llegar a diferentes sectores de Bogotá.",
+        "autor": "",
+        "subseccion": "Medio ambiente",
+        "publicacion": "",
+        "titulo_fuente": "Incendio forestal en Soacha genera extensa columna de humo que alcanza Bogotá",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "Inversión en startups 2026: por qué potenciar el branding resulta clave para captar capital",
+        "url": "https://www.valoraanalitik.com/inversion-en-startups-2026-por-que-reforzar-el-branding-es-indispensable-para-conseguir-capital/",
+        "resumen": "De las 3.032 startups latinoamericanas que han recibido capital de riesgo desde 2020, solo el 27 % logró conseguir nuevo financiamiento.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Inversión en startups 2026: ¿Por qué reforzar el branding es indispensable para conseguir capital?",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "Matrículas de vehículos eléctricos en Colombia crecieron en 2026 y ya llegan al 16 % del mercado",
+        "url": "https://www.valoraanalitik.com/venta-de-carros-electricos-en-colombia-se-disparo-en-2026-ya-alcanza-el-16-del-mercado-total/",
+        "resumen": "Colombia registró 57.032 vehículos eléctricos nuevos en 2026, casi tres veces la cifra de 2025, mientras que los híbridos crecieron un 68,3 %.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Venta de carros eléctricos en Colombia se disparó en 2026: ya alcanza el 16 % del mercado total",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "Nuevos tributos en Colombia para 2027: conozca el calendario de cobro y los sectores impactados",
+        "url": "https://www.valoraanalitik.com/nuevos-impuestos-en-colombia-para-2027-estas-son-las-fechas-en-que-comenzaran-a-cobrarlos-y-a-quienes-afectaran/",
+        "resumen": "Los nuevos impuestos en Colombia para 2027 comenzarán a cobrarse en distintas fechas. Conozca qué productos, servicios y sectores tendrán nuevos cobros.",
+        "autor": "",
+        "subseccion": "Impuestos",
+        "publicacion": "",
+        "titulo_fuente": "Nuevos impuestos en Colombia para 2027: estas son las fechas en que comenzarán a cobrarlos y a quiénes afectarán",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
       {
         "titulo": "Para el año 2026 el país logró la comercialización récord de vehículos nuevos",
         "url": "https://www.valoraanalitik.com/colombia-alcanzo-record-historico-en-venta-de-carros-nuevos-se-matricularon-358-795-vehiculos/",
@@ -533,79 +603,59 @@
         "publicacion": "",
         "titulo_fuente": "Gobierno De la Espriella interviene importante caja de compensación por problemas financieros: salen su director y miembros del Consejo Directivo",
         "capturado": "2026-12-29T15:19:49-05:00"
-      },
-      {
-        "titulo": "Vicepresidente Restrepo viaja a Estados Unidos con agenda de energía, tecnología, minerales e inversión",
-        "url": "https://www.valoraanalitik.com/vicepresidente-restrepo-lleva-ee-uu-agenda-energia-tecnologia-minerales-criticos-inversion/",
-        "resumen": "La participación de Colombia en el Escudo de las Américas responde a un compromiso en materia de seguridad y lucha contra la criminalidad y el narcotráfico.",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Vicepresidente Restrepo lleva a EE. UU. agenda de energía, tecnología, minerales críticos e inversión",
-        "capturado": "2026-12-29T15:19:49-05:00"
-      },
-      {
-        "titulo": "Deuda pública colombiana aumentó en noviembre y llegó al 63,6 por ciento del PIB",
-        "url": "https://www.valoraanalitik.com/deuda-publica-de-colombia-volvio-a-subir-a-noviembre-se-ubico-en-el-636-del-pib/",
-        "resumen": "La participación de la deuda interna dentro del total pasó del 69,75 % en enero de 2026 al 76,8 % en noviembre de 2026.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Deuda pública de Colombia volvió a subir a noviembre: se ubicó en el 63,6 % del PIB",
-        "capturado": "2026-12-29T15:19:49-05:00"
-      },
-      {
-        "titulo": "De la Espriella dispone recortar trámites para abaratar y facilitar la importación de paneles solares",
-        "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-importar-paneles-solares-sea-mas-barato-facil/",
-        "resumen": "La orden apunta a eliminar barreras que dificultan y encarecen la importación de paneles solares, inversores, baterías.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "De la Espriella ordena simplificar trámites para que importar paneles solares sea más barato y fácil",
-        "capturado": "2026-12-29T15:19:49-05:00"
-      },
-      {
-        "titulo": "San Cristóbal inaugura TransMiCable y surgen dudas sobre los planes en Soacha y La Calera",
-        "url": "https://www.valoraanalitik.com/bogota-estrena-transmicable-en-san-cristobal-y-estos-son-los-otros-proyectos-de-la-region/",
-        "resumen": "La nueva línea 2,87 kilómetros de recorrido, tres estaciones y proyecta movilizar a cerca de 35.000 pasajeros diarios.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "San Cristóbal estrena TransMiCable: ¿qué sigue para los proyectos de Soacha y La Calera?",
-        "capturado": "2026-12-29T15:19:49-05:00"
-      },
-      {
-        "titulo": "Colpensiones frena servicio físico y digital y clientes reportan trabas en gestiones prioritarias",
-        "url": "https://www.valoraanalitik.com/colpensiones-suspende-atencion-presencial-y-virtual-usuarios-denuncian-problemas-con-tramites-urgentes/",
-        "resumen": "Colpensiones cerró sus canales en plena temporada de fin de año y hay usuarios que no han podido avanzar con documentos clave para sus trámites.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Colpensiones suspende atención presencial y virtual: usuarios denuncian problemas con trámites urgentes",
-        "capturado": "2026-12-29T15:19:49-05:00"
-      },
-      {
-        "titulo": "Industria siderúrgica nacional solicita acciones prontas ante fuerte alza en tarifa del gas",
-        "url": "https://www.valoraanalitik.com/sector-del-acero-en-colombia-pide-medidas-urgentes-por-fuerte-aumento-del-precio-del-gas/",
-        "resumen": "El sector del acero en Colombia pide tener en cuenta el golpe al sector por cuenta de los nuevos acuerdos comerciales",
-        "autor": "",
-        "subseccion": "Macroeconomía",
-        "publicacion": "",
-        "titulo_fuente": "Sector del acero en Colombia pide medidas urgentes por fuerte aumento del precio del gas",
-        "capturado": "2026-12-29T15:19:49-05:00"
-      },
-      {
-        "titulo": "Metro de Bogotá multa por $2.626 millones al concesionario de la Línea 1 por fallas en datos técnicos",
-        "url": "https://www.valoraanalitik.com/metro-de-bogota-sanciona-con-2-626-millones-al-concesionario-de-la-linea-1-por-incumplimiento-en-informacion-tecnica/",
-        "resumen": "La observación comprende un corredor de 5,6 kilómetros de la Primera Línea del Metro de Bogotá.",
-        "autor": "",
-        "subseccion": "Infraestructura",
-        "publicacion": "",
-        "titulo_fuente": "Metro de Bogotá sanciona con $2.626 millones al concesionario de la Línea 1 por incumplimiento en información técnica",
-        "capturado": "2026-12-29T07:12:27-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Cerca de 3.850 motos diarias se comercializaron en Colombia durante 2026 y marcaron un hito",
+        "url": "https://www.valoraanalitik.com/en-2026-se-vendieron-casi-3-850-motos-por-dia-en-colombia-hubo-record/",
+        "resumen": "Colombia registró 1.405.112 motos nuevas en 2026, un crecimiento del 27,72 % frente a 2025. Diciembre fue el mes de mayores matrículas del año.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "En 2026 se vendieron casi 3.850 motos por día en Colombia: hubo récord",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "PepsiCo Colombia expuso ejes de su plan verde en 2026: impactó a más de 42.000 ciudadanos",
+        "url": "https://www.valoraanalitik.com/pepsico-colombia-revelo-frentes-de-su-estrategia-de-sostenibilidad-en-2026-mas-de-42-000-personas-se-beneficiaron/",
+        "resumen": "Con pep+, su estrategia de sostenibilidad, la compañía llegó a 10.729 beneficiarios directos y 31.938 indirectos.",
+        "autor": "",
+        "subseccion": "Valorasostenible",
+        "publicacion": "",
+        "titulo_fuente": "PepsiCo Colombia reveló frentes de su estrategia de sostenibilidad en 2026: más de 42.000 personas se beneficiaron",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "Marcas líderes de autos en Colombia 2026: Kia afianzó su primer puesto y Tesla subió al sexto",
+        "url": "https://www.valoraanalitik.com/las-marcas-de-carros-mas-vendidas-en-colombia-en-2026-kia-amplio-su-liderazgo-y-tesla-escalo-al-sexto-lugar/",
+        "resumen": "Kia, Renault y Toyota lideraron las ventas de carros nuevos en Colombia en 2026, en un mercado en el que Tesla alcanzó el sexto lugar.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Las marcas de carros más vendidas en Colombia en 2026: Kia amplió su liderazgo y Tesla escaló al sexto lugar",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "Capital de riesgo en 2026: razones por las cuales fortalecer la marca es clave para captar fondos",
+        "url": "https://www.valoraanalitik.com/inversion-en-startups-2026-por-que-reforzar-el-branding-es-indispensable-para-conseguir-capital/",
+        "resumen": "De las 3.032 startups latinoamericanas que han recibido capital de riesgo desde 2020, solo el 27 % logró conseguir nuevo financiamiento.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Inversión en startups 2026: ¿Por qué reforzar el branding es indispensable para conseguir capital?",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
+      {
+        "titulo": "Comercio de vehículos eléctricos en Colombia creció con fuerza en 2026 y ya abarca el 16 % del total",
+        "url": "https://www.valoraanalitik.com/venta-de-carros-electricos-en-colombia-se-disparo-en-2026-ya-alcanza-el-16-del-mercado-total/",
+        "resumen": "Colombia registró 57.032 vehículos eléctricos nuevos en 2026, casi tres veces la cifra de 2025, mientras que los híbridos crecieron un 68,3 %.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Venta de carros eléctricos en Colombia se disparó en 2026: ya alcanza el 16 % del mercado total",
+        "capturado": "2027-01-01T18:29:31-05:00"
+      },
       {
         "titulo": "Las ventas de vehículos nuevos en Colombia llegaron a su máximo histórico durante el año 2026",
         "url": "https://www.valoraanalitik.com/colombia-alcanzo-record-historico-en-venta-de-carros-nuevos-se-matricularon-358-795-vehiculos/",
@@ -1155,56 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Nutresa busca convertir acciones preferenciales en ordinarias y nueva recompra de títulos",
         "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Olas de calor: lo que se requiere para que baje la temperatura en el país",
-        "url": "https://www.valoraanalitik.com/alta-temperatura-esto-falta-para-que-se-modere-el-calor-en-colombia/",
-        "resumen": "Se prevén menos lluvias en el norte de Suramérica y temperaturas por encima de lo normal en casi todo el planeta.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Alta temperatura: esto falta para que se modere el calor en Colombia",
-        "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Acerías Paz del Río ofertará acciones hasta por $50.000 millones: valor, plazos y público",
-        "url": "https://www.valoraanalitik.com/acerias-paz-del-rio-emitira-acciones-por-hasta-50-000-millones-precio-destinatarios-y-plazos/",
-        "resumen": "La emisión se fijó en $10 porque el Código de Comercio impide colocar acciones por debajo de su valor nominal.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Acerías Paz del Río emitirá acciones por hasta $50.000 millones: precio, destinatarios y plazos",
-        "capturado": "2026-12-23T18:24:54-05:00"
-      },
-      {
-        "titulo": "Por esta razón la reforma tributaria amenazaría los empleos de profesionales en Colombia",
-        "url": "https://www.valoraanalitik.com/reforma-tributaria-pondria-en-riesgo-nuevos-empleos-para-profesionales-en-colombia-esta-es-la-razon/",
-        "resumen": "La reforma tributaria cambia las cuentas de las empresas al contratar personal calificado. Un nuevo costo laboral podría frenar vacantes y modificar salarios.",
-        "autor": "",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "",
-        "titulo_fuente": "Reforma tributaria pondría en riesgo nuevos empleos para profesionales en Colombia: esta es la razón",
-        "capturado": "2026-12-23T13:06:12-05:00"
-      },
-      {
-        "titulo": "Red Cloud aconseja comprar acciones de Denarius Metals y prevé un incremento del 285 por ciento",
-        "url": "https://www.valoraanalitik.com/denarius-metals-acciones-red-cloud-285/",
-        "resumen": "La firma mantiene un precio objetivo de 1,25 dólares canadienses para la minera de oro, que avanza en Zancudo, Antioquia, y en sus proyectos de España.",
-        "autor": "",
-        "subseccion": "Minería y energía",
-        "publicacion": "",
-        "titulo_fuente": "Acción de Denarius Metals recibe recomendación de compra: Red Cloud proyecta un salto de 285 %",
-        "capturado": "2026-12-23T13:06:12-05:00"
-      },
-      {
-        "titulo": "Éxito YA ofrece envíos sin costo, rebajas desde la aplicacion y entregas menores a 60 minutos",
-        "url": "https://www.valoraanalitik.com/exito-ya-la-alternativa-del-almacen-que-incluye-entregas-en-menos-de-60-minutos-envios-gratis-y-descuentos-desde-la-app/",
-        "resumen": "Facilita las compras de última hora, optimiza el tiempo y contribuye al ahorro de los hogares.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "Éxito YA, la alternativa del almacén que incluye entregas en menos de 60 minutos, envíos gratis y descuentos desde la app",
-        "capturado": "2026-12-23T13:06:12-05:00"
       }
     ]
   }
