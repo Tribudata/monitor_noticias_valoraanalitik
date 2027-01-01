@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2026-12-31T15:06:02-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-31T20:32:38-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Destacadas": [
       {
@@ -607,6 +607,16 @@
     ],
     "Empresariales": [
       {
+        "titulo": "Ventas del sector cosmético y de aseo en Colombia subirían un 3,4 % en 2026",
+        "url": "https://www.valoraanalitik.com/industria-cosmetica-y-de-aseo-en-colombia-creceria-34-en-ventas-durante-2026/",
+        "resumen": "La ANDI proyecta que el sector alcanzará los US$7.093,5 millones, aunque las exportaciones registraron una caída de 1,4 % hasta septiembre.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "Industria cosmética y de aseo en Colombia crecería 3,4 % en ventas durante 2026",
+        "capturado": "2026-12-31T20:32:38-05:00"
+      },
+      {
         "titulo": "Entrevista a Efrén Martínez sobre la salud mental como reto compartido entre Estado y empresas para 2027",
         "url": "https://www.valoraanalitik.com/entrevista-efren-martinez-salud-mental-estado-empresas/",
         "resumen": "Valora Analitik conversó con Efrén Martínez, uno de los psicólogos más influyentes del país sobre los retos en materia de salud mental para 2027.",
@@ -1195,16 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "La mega reforma a las fotomultas que alista el Gobierno De la Espriella: cambios en multas permitidas, avisos en vías y control del SOAT",
         "capturado": "2026-12-23T06:17:46-05:00"
-      },
-      {
-        "titulo": "Gobierno usará facultades extraordinarias para reformar el Estado tras aprobarse Ley de Rescate",
-        "url": "https://www.valoraanalitik.com/gobierno-avanzara-en-reforma-del-estado-con-facultades-extraordinarias-tras-aprobacion-de-ley-de-rescate/",
-        "resumen": "Gobierno alista recorte de cargos públicos y trámites con facultades extraordinarias.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno avanzará en reforma del Estado con facultades extraordinarias tras aprobación de Ley de Rescate",
-        "capturado": "2026-12-22T18:28:19-05:00"
       }
     ]
   }
