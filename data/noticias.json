@@ -1,9 +1,49 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2027-01-01T04:31:18-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2027-01-01T13:00:06-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Para el año 2026 el país logró la comercialización récord de vehículos nuevos",
+        "url": "https://www.valoraanalitik.com/colombia-alcanzo-record-historico-en-venta-de-carros-nuevos-se-matricularon-358-795-vehiculos/",
+        "resumen": "La venta de carros nuevos en Colombia creció un 41,1 % durante 2026, con 358.795 matrículas que marcaron un nuevo récord para el sector automotor.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "En 2026 Colombia alcanzó la venta más alta de carros nuevos en su historia",
+        "capturado": "2027-01-01T13:00:06-05:00"
+      },
+      {
+        "titulo": "Billeteras digitales son usadas por el 55 % de microempresas nacionales, mas el e-commerce va atorado",
+        "url": "https://www.valoraanalitik.com/el-55-de-las-microempresas-en-colombia-acepta-billeteras-digitales-pero-el-comercio-electronico-sigue-rezagado/",
+        "resumen": "Para Kuvasz Solutions, cerrar esta brecha requiere conectar las plataformas de comercio electrónico con los sistemas de procesamiento.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "El 55 % de las microempresas en Colombia acepta billeteras digitales, pero el comercio electrónico sigue rezagado",
+        "capturado": "2027-01-01T13:00:06-05:00"
+      },
+      {
+        "titulo": "Desde hoy rige incremento de $1.770 en el combustible colombiano y así quedó el costo por urbe",
+        "url": "https://www.valoraanalitik.com/precio-de-la-gasolina-en-colombia-sube-1-770-desde-hoy-asi-queda-el-galon-por-ciudades/",
+        "resumen": "Desde este 1 de enero de 2027, el precio de la gasolina aumenta un 10,8 % y el del ACPM un 2,8 %, principalmente por los cambios tributarios.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "Precio de la gasolina en Colombia sube $1.770 desde hoy: así queda el galón por ciudades",
+        "capturado": "2027-01-01T13:00:06-05:00"
+      },
+      {
+        "titulo": "Entrevista | De qué manera Getty Images rivaliza con fotos gratis y las creadas por IA",
+        "url": "https://www.valoraanalitik.com/entrevista-getty-images-inteligencia-artificial/",
+        "resumen": "Melanie Vélez Ham, investigadora visual de la compañía, habla del contenido licenciado, los riesgos legales para las marcas y los planes en Latinoamérica.",
+        "autor": "",
+        "subseccion": "Estilo de vida",
+        "publicacion": "",
+        "titulo_fuente": "Entrevista | Así compite Getty Images con las imágenes gratuitas y las generadas con inteligencia artificial",
+        "capturado": "2027-01-01T13:00:06-05:00"
+      },
       {
         "titulo": "Entrevista a Efrén Martínez sobre la salud mental como reto compartido entre empresas y Estado en 2027",
         "url": "https://www.valoraanalitik.com/entrevista-efren-martinez-salud-mental-estado-empresas/",
@@ -563,49 +603,29 @@
         "publicacion": "",
         "titulo_fuente": "Metro de Bogotá sanciona con $2.626 millones al concesionario de la Línea 1 por incumplimiento en información técnica",
         "capturado": "2026-12-29T07:12:27-05:00"
-      },
-      {
-        "titulo": "Premercado | Mercados prudentes antes del cierre de 2026: Asia, Europa y futuros de EE. UU. guían la jornada",
-        "url": "https://www.valoraanalitik.com/premercado-bolsas-con-cautela-previo-al-cierre-de-2026-asia-europa-y-futuros-de-ee-uu-marcan-el-pulso/",
-        "resumen": "Los inversionistas también tienen en el radar la publicación de las minutas de la última reunión de la Reserva Federal, prevista para el miércoles.",
-        "autor": "",
-        "subseccion": "Mercados",
-        "publicacion": "",
-        "titulo_fuente": "Premercado | Bolsas con cautela previo al cierre de 2026: Asia, Europa y futuros de EE. UU. marcan el pulso",
-        "capturado": "2026-12-29T07:12:27-05:00"
-      },
-      {
-        "titulo": "Alquileres de Airbnb en Colombia aumentarán notablemente por nueva tasa: Desde este momento regirá",
-        "url": "https://www.valoraanalitik.com/arriendos-de-airbnb-en-colombia-subiran-con-fuerza-por-nuevo-impuesto-desde-esta-fecha-aplicara/",
-        "resumen": "El precio de los arriendos en Airbnb también cambiará con la entrada en vigor de importantes disposiciones por la reforma tributaria",
-        "autor": "",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "",
-        "titulo_fuente": "Arriendos de Airbnb en Colombia subirán con fuerza por nuevo impuesto: Desde esta fecha aplicará",
-        "capturado": "2026-12-29T07:12:27-05:00"
-      },
-      {
-        "titulo": "A partir de julio de 2027 la factura de la luz en Colombia volverá a incrementar su costo",
-        "url": "https://www.valoraanalitik.com/desde-julio-de-2027-el-recibo-de-la-energia-en-colombia-va-a-volver-a-subir-de-precio/",
-        "resumen": "Además de los fenómenos climáticos por los temporales de calor, el precio del recibo de la energía en Colombia sube por otras causas",
-        "autor": "",
-        "subseccion": "Inflación",
-        "publicacion": "",
-        "titulo_fuente": "Desde julio de 2027 el recibo de la energía en Colombia va a volver a subir de precio",
-        "capturado": "2026-12-29T07:12:27-05:00"
-      },
-      {
-        "titulo": "Madecentro supera un billón en ventas y planea expansión a 2027 con nueva planta cartagenera",
-        "url": "https://www.valoraanalitik.com/madecentro-supera-1-billon-en-ventas-y-alista-su-expansion-para-2027-con-una-nueva-planta-en-cartagena/",
-        "resumen": "Madecentro alcanzó las 250 tiendas en Colombia, amplió su presencia internacional con su llegada a Miami y prepara nuevos proyectos de expansión para 2027.",
-        "autor": "",
-        "subseccion": "",
-        "publicacion": "",
-        "titulo_fuente": "Madecentro supera $1 billón en ventas y alista su expansión para 2027 con una nueva planta en Cartagena",
-        "capturado": "2026-12-28T22:55:29-05:00"
       }
     ],
     "Empresariales": [
+      {
+        "titulo": "Las ventas de vehículos nuevos en Colombia llegaron a su máximo histórico durante el año 2026",
+        "url": "https://www.valoraanalitik.com/colombia-alcanzo-record-historico-en-venta-de-carros-nuevos-se-matricularon-358-795-vehiculos/",
+        "resumen": "La venta de carros nuevos en Colombia creció un 41,1 % durante 2026, con 358.795 matrículas que marcaron un nuevo récord para el sector automotor.",
+        "autor": "",
+        "subseccion": "Macroeconomía",
+        "publicacion": "",
+        "titulo_fuente": "En 2026 Colombia alcanzó la venta más alta de carros nuevos en su historia",
+        "capturado": "2027-01-01T13:00:06-05:00"
+      },
+      {
+        "titulo": "Billeteras digitales son aceptadas por el 55 por ciento de microempresas colombianas, mas el e-commerce continúa atrasado",
+        "url": "https://www.valoraanalitik.com/el-55-de-las-microempresas-en-colombia-acepta-billeteras-digitales-pero-el-comercio-electronico-sigue-rezagado/",
+        "resumen": "Para Kuvasz Solutions, cerrar esta brecha requiere conectar las plataformas de comercio electrónico con los sistemas de procesamiento.",
+        "autor": "",
+        "subseccion": "",
+        "publicacion": "",
+        "titulo_fuente": "El 55 % de las microempresas en Colombia acepta billeteras digitales, pero el comercio electrónico sigue rezagado",
+        "capturado": "2027-01-01T13:00:06-05:00"
+      },
       {
         "titulo": "Ventas del sector cosmético y de aseo en Colombia subirían un 3,4 % en 2026",
         "url": "https://www.valoraanalitik.com/industria-cosmetica-y-de-aseo-en-colombia-creceria-34-en-ventas-durante-2026/",
@@ -1185,26 +1205,6 @@
         "publicacion": "",
         "titulo_fuente": "Éxito YA, la alternativa del almacén que incluye entregas en menos de 60 minutos, envíos gratis y descuentos desde la app",
         "capturado": "2026-12-23T13:06:12-05:00"
-      },
-      {
-        "titulo": "El primer plan de vivienda por Obras por Impuestos en Colombia fue viabilizado por Grupo Argos y el Gobierno",
-        "url": "https://www.valoraanalitik.com/grupo-argos-y-el-gobierno-viabilizaron-el-primer-proyecto-de-vivienda-de-reconstruccion-por-impuestos-en-colombia/",
-        "resumen": "Se prevé que las obras de construcción comiencen en el segundo semestre del año y tengan un plazo de ejecución de 12 meses.",
-        "autor": "",
-        "subseccion": "Grupo argos",
-        "publicacion": "",
-        "titulo_fuente": "Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción por Impuestos en Colombia",
-        "capturado": "2026-12-23T13:06:12-05:00"
-      },
-      {
-        "titulo": "El Gobierno De la Espriella prepara profunda reforma a las fotomultas sobre sanciones, señales y SOAT",
-        "url": "https://www.valoraanalitik.com/mega-reforma-a-las-fotomultas-del-gobierno-de-la-espriella-cambios-multas-avisos-vias-control-soat/",
-        "resumen": "El Gobierno priorizaría el control del SOAT y la revisión tecnomecánica, al tiempo que ajustaría la señalización de las cámaras en las vías.",
-        "autor": "",
-        "subseccion": "Finanzaspersonales",
-        "publicacion": "",
-        "titulo_fuente": "La mega reforma a las fotomultas que alista el Gobierno De la Espriella: cambios en multas permitidas, avisos en vías y control del SOAT",
-        "capturado": "2026-12-23T06:17:46-05:00"
       }
     ]
   }
