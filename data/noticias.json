@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.valoraanalitik.com/",
-  "actualizado": "2027-01-01T18:29:31-05:00",
-  "nuevos_en_esta_corrida": 12,
+  "actualizado": "2027-01-01T22:39:37-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Destacadas": [
+      {
+        "titulo": "Irán sufriría ataque de EE UU con bomba masiva y prevén crisis financiera y salto del crudo por tensión",
+        "url": "https://www.valoraanalitik.com/estados-unidos-habria-usado-la-madre-de-todas-las-bombas-sobre-iran-anticipan-crisis-economica-y-fuerte-alza-del-petroleo-por-nueva-escalada/",
+        "resumen": "El presidente Donald Trump dijo que el ataque sobre Irán fue uno de muy altas proporciones.",
+        "autor": "",
+        "subseccion": "Petróleo",
+        "publicacion": "",
+        "titulo_fuente": "Estados Unidos habría usado la ‘madre de todas las bombas’ sobre Irán: Anticipan “crisis económica” y fuerte alza del petróleo por nueva escalada del conflicto",
+        "capturado": "2027-01-01T22:39:37-05:00"
+      },
       {
         "titulo": "Cerca de 3850 motos diarias se comercializaron en Colombia durante 2026 y alcanzaron una cifra récord",
         "url": "https://www.valoraanalitik.com/en-2026-se-vendieron-casi-3-850-motos-por-dia-en-colombia-hubo-record/",
@@ -592,16 +602,6 @@
         "subseccion": "Infraestructura",
         "publicacion": "",
         "titulo_fuente": "Entrevista | Schrader Camargo apunta a nuevos negocios e inversiones tras alcanzar hito clave en Hidroituango",
-        "capturado": "2026-12-29T15:19:49-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella interviene clave caja de compensación por crisis y remueve a cúpula directiva",
-        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-interviene-importante-caja-de-compensacion-por-problemas-financieros-salen-su-director-y-miembros-del-consejo-directivo/",
-        "resumen": "El Gobierno De la Espriella detectó irregularidades en movimientos de recursos y fallas de control durante varios años en esta caja de compensación",
-        "autor": "",
-        "subseccion": "Política",
-        "publicacion": "",
-        "titulo_fuente": "Gobierno De la Espriella interviene importante caja de compensación por problemas financieros: salen su director y miembros del Consejo Directivo",
         "capturado": "2026-12-29T15:19:49-05:00"
       }
     ],
